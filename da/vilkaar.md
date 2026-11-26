@@ -3,7 +3,7 @@ layout: legal
 title: Vilkår & Betingelser
 lang: da
 lang_equivalent: /en/terms
-last_updated: 2026-10-15
+last_updated: 2026-11-26
 ---
 
 # Vilkår & Betingelser
@@ -58,6 +58,12 @@ Organisationens administratorer er ansvarlige for:
 ### 2.3 Kontosikkerhed
 
 Du er ansvarlig for at opretholde fortroligheden af dine kontooplysninger og for al aktivitet, der forekommer under din konto. Du skal straks underrette os på [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai), hvis du mistænker uautoriseret adgang.
+
+### 2.4 Sanktioner
+
+LogicNodes overholder Den Europæiske Unions restriktive foranstaltninger (sanktioner). Vi leverer ikke Tjenesterne til organisationer, der er registreret eller etableret i Rusland, eller til Ruslands regering, til personer eller organisationer, der er opført på EU's sanktionslister, eller som ejes eller kontrolleres af en sådan, eller til andre, som EU's sanktioner forbyder os at betjene.
+
+Du bekræfter, at ingen organisation på din Konto er blandt dem, og du giver os straks besked, hvis det ændrer sig. Vi spørger om det land, hver organisation er registreret i, og vi afviser Rusland. Hver dag screener vi navnene på din Konto og dens organisationer samt navn, land og momsnummer i dine faktureringsoplysninger mod EU's samlede liste over finansielle sanktioner og de russiske enheder, der er opført i bilag XIX til forordning (EU) nr. 833/2014. Finder en kontrol et muligt match, undersøger vi det, og imens kan vi suspendere adgangen eller tilbageholde betalinger efter §8.2. Bekræftes et match, fastholder vi suspenderingen, kan opsige disse Vilkår og indberetter til myndighederne, hvor loven kræver det. Vi udbetaler ikke refusioner eller andre beløb, hvor EU's sanktioner forbyder det.
 
 ---
 
@@ -193,15 +199,37 @@ Du bør ikke udelukkende basere dig på AI-genererede outputs til kritiske forre
 
 ---
 
-## 8. Tredjepartsintegrationer og Connectorer
+## 8. Tredjepartsintegrationer
 
 Platformen integrerer med tredjepartstjenester såsom regnskabssoftware, kommunikationsværktøjer og AI-udbydere. LogicNodes er ikke ansvarlig for tredjepartstjenesters tilgængelighed, ydeevne eller ændringer i disse tjenester og API'er. LogicNodes vil gøre rimelige bestræbelser på at opretholde integrationer og reagere på ændringer i tredjepartstjenester, men kan ikke garantere uafbrudt tilgængelighed af tredjepartstjenester.
 
-### 8.1 Connector-Compliance
+### 8.1 Overholdelse ved integrationer
 
-Ved at aktivere en connector til en tredjepartstjeneste accepterer du den pågældende tjenestes vilkår og privatlivspolitik. Data vil blive overført til og fra tjenesten på dine vegne, og du er udelukkende ansvarlig for, at adgangen til dine data er lovlig — herunder overholdelse af krav til datahåndtering, samtykke og anvendelsesbegrænsninger fastsat af udbyderen.
+Ved at aktivere en integration med en tredjepartstjeneste accepterer du den pågældende tjenestes vilkår og privatlivspolitik. Data vil blive overført til og fra tjenesten på dine vegne, og du er udelukkende ansvarlig for, at adgangen til dine data er lovlig — herunder overholdelse af krav til datahåndtering, samtykke og anvendelsesbegrænsninger fastsat af udbyderen.
 
-LogicNodes fungerer alene som teknisk formidler af forbindelsen og påtager sig intet ansvar for tredjepartstjenesters indhold, funktionalitet, tilgængelighed, compliance eller håndtering af de data, du overfører via deres connectorer. Den pågældende udbyders vilkår og privatlivspolitik regulerer enhver sådan dataoverførsel.
+LogicNodes fungerer alene som teknisk formidler af forbindelsen og påtager sig intet ansvar for tredjepartstjenesters indhold, funktionalitet, tilgængelighed, compliance eller håndtering af de data, du overfører via disse integrationer. Den pågældende udbyders vilkår og privatlivspolitik regulerer enhver sådan dataoverførsel.
+
+### 8.2 Betalinger fra din bankkonto (Bank Connect)
+
+Integrationen Bank Connect lader Logi AI læse din Organisations bankkonti, og integrationen Bank Connect Payments lader den sende betalinger fra dem, via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Adgang til begge gives efter anmodning: du anmoder om adgang i Logi AI, og Logi AI afgør, om adgangen gives. En organisation, der allerede bruger integrationen Bank Connect, beholder den. De er kun til erhvervskonti: en Organisation må kun bruge dem til sin egen virksomhed, aldrig til en forbrugers private konto.
+
+**Din bankaftale og dit certifikat.** Betalinger sendes under den aftale, din Organisation har med sin bank til dette formål, og signeres med din Organisations eget certifikat. Når du forbinder til integrationen med aktiveringskoden fra din bank, danner vi en signeringsnøgle, og din bank udsteder et certifikat til den til din Organisation under aftalen. Vi opbevarer nøglen krypteret og bruger den kun til at signere din Organisations egne betalinger og forespørgsler til banken. Når forbindelsen eller integrationen fjernes, slettes nøglen og certifikatet inden for 30 dage. Vi kan ikke spærre certifikatet i banken: for at afslutte det dér opsiger din Organisation aftalen med sin bank eller beder banken spærre certifikatet.
+
+**Godkendelse i Logi AI.** En betaling følger platformens almindelige godkendelse af handlinger, der ændrer data i et andet system; betalinger behandles ikke særskilt. Som udgangspunkt spørger Logi AI, før en agent sender en betaling. Er automatisk godkendelse slået til for samtalen, eller er agenten sat til ikke at spørge for dette værktøj, sendes betalinger uden at spørge, i samtaler og når agenten kører af sig selv. Betalinger, der bestilles fra en app, et script eller et eget værktøj, sendes uden at spørge, som enhver anden ændring fra kode. En agent i en offentlig app handler på sine besøgendes ønsker og spørger dem ikke, så alle, der kan bruge appen, kan få den til at sende betalinger.
+
+**Grænser og advarsler.** Før der kan sendes betalinger, fastsætter din Organisation et maksimum pr. betaling og pr. dag for integrationen; en betaling over et af dem afvises. En betaling med en advarsel (en ny konto for en kendt modtager, en mulig dublet eller samme beløb til samme konto samme dag) sendes alligevel, og din Organisations administratorer får en besked i Logi AI og pr. e-mail.
+
+**Din instruks.** Enhver betaling, der sendes via Logi AI under din Organisations indstillinger, uanset om den er godkendt, da der blev spurgt, sendt med automatisk godkendelse, bestilt fra kode eller bestilt via en offentlig app, er din Organisations instruks om at sende den og binder din Organisation. Du bestemmer, hvilke agenter, apps og hvilken kode der har integrationen, om de beder om godkendelse, og grænserne; du er ansvarlig for disse valg og for at kontrollere, hvad der vises, når du bliver spurgt. Ændrede bankoplysninger på en faktura bør bekræftes med modtageren, før en betaling foretages.
+
+**Godkendelse i netbanken.** Om en betaling også skal godkendes i netbanken, afgøres af din Organisations aftale med sin bank; Logi AI ændrer ikke på det. Som udgangspunkt holder banken hver betaling til godkendelse i netbanken. Har din Organisations aftale en automatisk godkender, betales en betaling fra Logi AI uden en ekstra kontrol dér.
+
+**Vi har aldrig pengene.** En betaling går direkte fra din Organisations konto i dens bank til modtageren. LogicNodes modtager eller besidder aldrig midlerne og udbyder ikke betalingstjenester. Banken gennemfører betalingen under din Organisations aftale med den; bankens gennemførelse, skæringstider og afvisninger er bankens.
+
+**Dubletter og uvisse udfald.** Vi afviser en betaling, mens en betaling af samme beløb til samme modtager endnu ikke er afklaret i banken. Bliver afsendelsen afbrudt, sender vi den aldrig igen af os selv: dens status forbliver ukendt, indtil bankens statusrapport eller kontoudtog afklarer den. En betaling regnes først for betalt, når bankens kontoudtog bogfører den.
+
+**Ansvar.** Over for banken er en betaling, der er signeret med din Organisations gyldige certifikat, en betaling, din Organisation har godkendt. Tab ved en betaling, der er sendt under din Organisations indstillinger, bæres af din Organisation, også hvor modtagerens oplysninger på en faktura var falske, en betaling blev sendt to gange, eller den blev bestilt via kode eller en offentlig app. LogicNodes' ansvar for fejl i selve integrationen reguleres af §9.
+
+**Tilbageholdelse og afvisning.** Vi afviser betalinger, så længe din Konto ikke har oplyst, hvilket land den er registreret i, og hvor §2.4 udelukker dem. Mens en sanktionskontrol efter §2.4 er åben, tilbageholdes en betaling i stedet: intet sendes til banken, og en person skal godkende den i Logi AI, når kontrollen er færdig. Er kontrollen ikke afklaret til den tid, sendes betalingen ikke.
 
 ---
 
@@ -226,6 +254,8 @@ Ansvarsbegrænsningen i dette afsnit finder ikke anvendelse på: (a) forpligtels
 Vi kan suspendere eller opsige din adgang til platformen, hvis du overtræder disse Vilkår eller udviser adfærd, vi med rimelighed vurderer at være skadelig for platformen, andre brugere eller LogicNodes ApS.
 
 Medmindre der er tale om ulovlig aktivitet, sikkerhedstrusler eller alvorlige overtrædelser af disse Vilkår, vil vi give mindst **14 dages skriftligt varsel** inden opsigelse.
+
+Hvor EU's sanktioner kræver det (§2.4), kan vi suspendere eller opsige adgangen straks og uden varsel.
 
 ### 10.2 Opsigelse af Dig
 
@@ -316,6 +346,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Dato | Afsnit |
 |---|---|
+| 2026-11-26 | §2.4 (ny); §8 og §8.1 (ordlyd); §8.2 (ny); §10.1 |
 | 2026-10-15 | §5.7 |
 | 2026-07-07 | §5.6; §5.8 |
 | 2026-05-18 | Første offentliggørelse |
