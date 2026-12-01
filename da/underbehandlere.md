@@ -3,7 +3,7 @@ layout: legal
 title: Underbehandlere
 lang: da
 lang_equivalent: /en/subprocessors
-last_updated: 2026-10-15
+last_updated: 2026-12-01
 description: "Komplet liste over tredjepartsunderbehandlere engageret af LogicNodes ApS til servicelevering. GDPR-kompatibel notifikationsside."
 ---
 
@@ -37,11 +37,13 @@ Kopier af alle underskrevne eller klikbaserede DPA'er opbevares internt og kan u
 | **OpenAI / Anthropic / Google / xAI** | AI-sprogmodelsinferens |
 | **Mistral AI** | AI-sprogmodelsinferens — kun ved databehandling udelukkende inden for EU (Frankrig) |
 | **Hugging Face, Inc.** | AI-modelhosting og inferens |
-| **Amazon Web Services (Bedrock)** | AI-sprogmodelsinferens — kun ved databehandling udelukkende inden for EU (eu-central-1, Frankfurt) |
+| **Google Cloud (Vertex AI)** | AI-sprogmodelsinferens: Anthropics Claude-modeller, leveret og drevet af Google — kun ved databehandling udelukkende inden for EU (Google Clouds EU-multiregion) |
 
 ElevenLabs og Pyannote engageres kun, når funktionerne til taletranskription, talaridentifikation eller beskedoplæsning anvendes. De anvendes ikke ved almindelige agentkørsler. Ved beskedoplæsning sendes kun beskedteksten — ikke lyd — til ElevenLabs, og lyden gemmes ikke af LogicNodes.
 
-> **Databehandling udelukkende inden for EU:** Når en organisation har aktiveret databehandling udelukkende inden for EU (jf. DPA §2.4), håndteres al AI-inferens udelukkende af EU-baserede modeller via Amazon Bedrock (Frankfurt), Mistral AI (Frankrig), Google Cloud Gemini (EU-region) eller Microsoft Azure OpenAI Service (EU-region). ElevenLabs-transskription og tekst-til-tale-oplæsning af beskeder er ikke tilgængelig i denne konfiguration. Data overføres ikke til US-baserede LLM-udbydere. Amazon Web Services (Bedrock) engageres kun i denne konfiguration; kontakt: aws-privacy@amazon.com.
+> **Databehandling udelukkende inden for EU:** Når en organisation har aktiveret databehandling udelukkende inden for EU (jf. DPA §2.4), håndteres al AI-inferens udelukkende af modeller, der behandles i EU: Anthropics Claude-modeller via Google Cloud Vertex AI (Google Clouds EU-multiregion; Google opbevarer og behandler data dér, og Anthropic modtager dem ikke), Mistral AI (Frankrig), Google Cloud Gemini (EU-region) eller Microsoft Azure OpenAI Service (EU-region). ElevenLabs-transskription og tekst-til-tale-oplæsning af beskeder er ikke tilgængelig i denne konfiguration. Data overføres ikke til US-baserede LLM-udbydere.
+>
+> **Ændring gældende fra 8. december 2026:** Claude under databehandling udelukkende inden for EU flytter fra Amazon Web Services (Bedrock, Frankfurt) til Google Cloud Vertex AI (EU-multiregion), og Amazon Web Services (Bedrock) er ikke længere underbehandler. Google Cloud er allerede underbehandler; behandlingen forbliver i EU.
 
 ---
 
@@ -79,6 +81,7 @@ Ingen underdatabehandler engageret af LogicNodes må anvende kundeindhold, outpu
 | OpenAI | Træning deaktiveret via API-aftale | ZDR tilgængelig på Enterprise; aktiveret for LogicNodes-administreret trafik |
 | Anthropic | Træning deaktiveret via API-aftale | Ingen træning på API-trafik som standard |
 | Google Cloud | Træning deaktiveret via API-aftale | Opt-out tilgængeligt per anmodning |
+| Google Cloud (Vertex AI, Claude) | Ingen træning på kundedata (Google Clouds vilkår) | Logning af forespørgsler og svar slået fra; prompts holdes i Googles prompt-cache, i EU, i højst én time |
 | xAI | Træning deaktiveret via DPA | I henhold til DPA |
 
 ---
@@ -113,7 +116,7 @@ Tilgængelig på partneranmodning. Tillægsgebyrer kan forekomme. Kontakt kontak
 Når partnere konfigurerer LLM-udbydere, kan databehandling finde sted i udbyderens globale infrastruktur (typisk USA for OpenAI, Anthropic, xAI; EU/globalt for Google). Partnere bør gennemgå den enkelte udbyders muligheder for datalokalitet.
 
 **Databehandling udelukkende inden for EU:**
-Når en organisation har aktiveret databehandling udelukkende inden for EU, er al AI-inferens begrænset til EU-baserede modeller. Data overføres ikke til US-baserede udbydere i denne konfiguration. Kontakt kontakt@logicnodes.ai for at aktivere funktionen.
+Når en organisation har aktiveret databehandling udelukkende inden for EU, er al AI-inferens begrænset til modeller, der behandles i EU. Data overføres ikke til US-baserede udbydere i denne konfiguration. Workspace-administratorer slår funktionen til i platformens indstillinger, for hele workspacet eller for én organisation, eller kontakter kontakt@logicnodes.ai.
 
 ---
 
@@ -207,7 +210,6 @@ Til direkte henvendelser til underbehandlere vedrørende deres databehandlingspr
 | xAI Corp. | privacy+enterprise@x.ai | [xAI Privatliv](https://x.ai/privacy/) |
 | Mistral AI SAS | privacy@mistral.ai | [Mistral AI Privatliv](https://mistral.ai/terms/#privacy-policy) |
 | Hugging Face, Inc. | privacy@huggingface.co | [Hugging Face Privatliv](https://huggingface.co/privacy) |
-| Amazon Web Services Inc. | aws-privacy@amazon.com | [AWS GDPR Center](https://aws.amazon.com/compliance/gdpr-center/) |
 | ElevenLabs Inc. | legal@elevenlabs.io | [ElevenLabs Trust Center](https://compliance.elevenlabs.io/) |
 | Pyannote SAS | support@pyannote.ai | [PyAnnoteAI](https://pyannote.ai/) |
 
@@ -215,8 +217,8 @@ Til direkte henvendelser til underbehandlere vedrørende deres databehandlingspr
 
 ---
 
-**Version:** 1.3
+**Version:** 1.4
 **Ikrafttrædelsesdato:** 23. april 2026
-**Sidst opdateret:** 15. oktober 2026
+**Sidst opdateret:** 1. december 2026 (ændringer gældende fra 8. december 2026)
 
 Denne underbehandlerliste opretholdes som en del af LogicNodes' GDPR-overholdelseforpligtelser i henhold til Artikel 28(3)(d).

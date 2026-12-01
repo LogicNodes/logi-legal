@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Sub-Processor List
-last_updated: 2026-10-15
+last_updated: 2026-12-01
 lang: en
 lang_equivalent: /da/underbehandlere
 description: "Complete list of third-party sub-processors engaged by LogicNodes ApS for service delivery. GDPR-compliant notification page."
@@ -37,11 +37,13 @@ Copies of all executed or click-through DPAs are maintained internally and can b
 | **OpenAI / Anthropic / Google / xAI** | AI language model inference |
 | **Mistral AI** | AI language model inference — EU-only data processing only (France) |
 | **Hugging Face, Inc.** | AI model hosting and inference |
-| **Amazon Web Services (Bedrock)** | AI language model inference — EU-only data processing only (eu-central-1, Frankfurt) |
+| **Google Cloud (Vertex AI)** | AI language model inference: Anthropic's Claude models, provided and operated by Google — EU-only data processing only (Google Cloud EU multi-region) |
 
 ElevenLabs and Pyannote are only engaged when the voice transcription, speaker identification, or message readout features are used. They are not used on standard agent runs. For message readout, only the message text — not audio — is sent to ElevenLabs, and the audio is not stored by LogicNodes.
 
-> **EU-only data processing:** When an organisation has activated EU-only data processing (see DPA §2.4), AI inference is handled exclusively by EU-based models via Amazon Bedrock (Frankfurt), Mistral AI (France), Google Cloud Gemini (EU region), or Microsoft Azure OpenAI Service (EU region). ElevenLabs transcription and text-to-speech message readout are not available in this configuration. No data is transferred to US-based LLM providers. Amazon Web Services (Bedrock) is only engaged in this configuration; contact: aws-privacy@amazon.com.
+> **EU-only data processing:** When an organisation has activated EU-only data processing (see DPA §2.4), AI inference is handled exclusively by models processed in the EU: Anthropic's Claude models through Google Cloud Vertex AI (Google Cloud's EU multi-region; Google stores and processes the data there, and Anthropic does not receive it), Mistral AI (France), Google Cloud Gemini (EU region), or Microsoft Azure OpenAI Service (EU region). ElevenLabs transcription and text-to-speech message readout are not available in this configuration. No data is transferred to US-based LLM providers.
+>
+> **Change effective 8 December 2026:** Claude under EU-only data processing moves from Amazon Web Services (Bedrock, Frankfurt) to Google Cloud Vertex AI (EU multi-region), and Amazon Web Services (Bedrock) is no longer a sub-processor. Google Cloud is already a sub-processor; the processing location stays in the EU.
 
 ---
 
@@ -79,6 +81,7 @@ No sub-processor engaged by LogicNodes may use Customer Content, Outputs, or any
 | OpenAI | Training disabled via API agreement | ZDR available on Enterprise; enabled for LogicNodes-managed traffic |
 | Anthropic | Training disabled via API agreement | No training on API traffic by default |
 | Google Cloud | Training disabled via API agreement | Per-request opt-out available |
+| Google Cloud (Vertex AI, Claude) | No training on customer data (Google Cloud terms) | Request-response logging disabled; prompts are held in Google's prompt cache, in the EU, for at most one hour |
 | xAI | Training disabled via DPA | Per DPA |
 
 ---
@@ -113,7 +116,7 @@ Available upon Partner request. Additional fees may apply. Contact kontakt@logic
 When partners configure LLM providers, data processing may occur in the provider's global infrastructure (typically USA for OpenAI, Anthropic, xAI; EU/Global for Google). Partners should review each provider's data residency options.
 
 **EU-only data processing:**
-When an organisation has activated EU-only data processing, all AI inference is restricted to EU-based models only. No data is transferred to US-based providers in this configuration. Contact kontakt@logicnodes.ai to activate.
+When an organisation has activated EU-only data processing, all AI inference is restricted to models processed in the EU. No data is transferred to US-based providers in this configuration. Workspace administrators turn it on in the platform's settings, for the whole workspace or for one organisation, or contact kontakt@logicnodes.ai.
 
 ---
 
@@ -207,7 +210,6 @@ For direct inquiries to sub-processors regarding their data processing practices
 | xAI Corp. | privacy+enterprise@x.ai | [xAI Privacy](https://x.ai/privacy/) |
 | Mistral AI SAS | privacy@mistral.ai | [Mistral AI Privacy](https://mistral.ai/terms/#privacy-policy) |
 | Hugging Face, Inc. | privacy@huggingface.co | [Hugging Face Privacy](https://huggingface.co/privacy) |
-| Amazon Web Services Inc. | aws-privacy@amazon.com | [AWS GDPR Centre](https://aws.amazon.com/compliance/gdpr-center/) |
 | ElevenLabs Inc. | legal@elevenlabs.io | [ElevenLabs Trust Center](https://compliance.elevenlabs.io/) |
 | Pyannote SAS | support@pyannote.ai | [PyAnnoteAI](https://pyannote.ai/) |
 
@@ -215,8 +217,8 @@ For direct inquiries to sub-processors regarding their data processing practices
 
 ---
 
-**Version:** 1.3
+**Version:** 1.4
 **Effective Date:** April 23, 2026
-**Last Updated:** October 15, 2026
+**Last Updated:** December 1, 2026 (changes effective December 8, 2026)
 
 This sub-processor list is maintained as part of LogicNodes' GDPR compliance obligations under Article 28(3)(d).

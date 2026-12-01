@@ -3,7 +3,7 @@ layout: legal
 title: GDPR Notice
 lang: en
 lang_equivalent: /da/gdpr-notice
-last_updated: 2026-10-15
+last_updated: 2026-12-01
 ---
 
 # GDPR Supplemental Notice
@@ -184,7 +184,7 @@ In addition to SCCs, LogicNodes implements supplementary technical measures incl
 
 ### 8.4 EU-Only Data Processing
 
-Partners and direct users who require that all personal data — including AI inference calls — stays within the European Union can request EU-only data processing by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to EU-based providers only (Mistral AI, Google Cloud EU region, Microsoft Azure OpenAI Service EU region, Amazon Bedrock Frankfurt). ElevenLabs transcription and text-to-speech message readout are not available in this configuration, and no personal data is transferred to providers outside the EU.
+Partners and direct users who require that all personal data — including AI inference calls — stays within the European Union can turn on EU-only data processing in the platform's settings (a workspace administrator, for the whole workspace or one organisation) or request it by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to models processed in the EU (Anthropic's Claude models through Google Cloud Vertex AI in Google Cloud's EU multi-region, Mistral AI, Google Cloud Gemini EU region, and Microsoft Azure OpenAI Service EU region). ElevenLabs transcription and text-to-speech message readout are not available in this configuration, and no personal data is transferred to providers outside the EU.
 
 ### 8.5 UK and Swiss Transfers
 
