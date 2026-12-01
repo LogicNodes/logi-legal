@@ -3,7 +3,7 @@ layout: legal
 title: Terms & Conditions
 lang: en
 lang_equivalent: /da/vilkaar
-last_updated: 2026-11-26
+last_updated: 2026-12-01
 ---
 
 # Terms & Conditions
@@ -145,7 +145,7 @@ We engage sub-processors to deliver our services. By using LogicNodes, you autho
 
 ### 5.7 EU-Only Data Processing
 
-If you require that all personal data — including AI inference calls — is processed exclusively within the European Union, you may request EU-only data processing by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to EU-based providers only (Mistral AI, Google Cloud EU, Microsoft Azure OpenAI EU, Amazon Bedrock Frankfurt), and voice transcription and text-to-speech message readout via ElevenLabs are not available.
+If you require that all personal data — including AI inference calls — is processed exclusively within the European Union, a workspace administrator may turn on EU-only data processing in the platform's settings, or you may request it by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to models processed in the EU (Anthropic's Claude models through Google Cloud Vertex AI in Google Cloud's EU multi-region, and Mistral AI), and voice transcription and text-to-speech message readout via ElevenLabs are not available.
 
 ### 5.5 AI Training Prohibition
 
@@ -346,6 +346,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Date | Section |
 |---|---|
+| 2026-12-01 | §5.7 |
 | 2026-11-26 | §0 and §5.5 (spelling: Organization); §2.4 (new); §8 and §8.1 (wording); §8.2 (new); §10.1 |
 | 2026-10-15 | §5.7 |
 | 2026-07-07 | §5.6; §5.8 |

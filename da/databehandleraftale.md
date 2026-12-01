@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Databehandleraftale
-last_updated: 2026-10-15
+last_updated: 2026-12-01
 lang: da
 lang_equivalent: /en/data-processing-agreement/
 ---
@@ -90,10 +90,10 @@ Denne DPA gælder for alle Personoplysninger, som behandles af LogicNodes på de
 
 ### 2.4 Databehandling udelukkende inden for EU
 
-Den Dataansvarlige kan anmode om databehandling udelukkende inden for EU for sin organisation ved at kontakte kontakt@logicnodes.ai. Når denne funktion er aktiveret, gælder følgende begrænsninger og garantier:
+Den Dataansvarliges workspace-administratorer kan slå databehandling udelukkende inden for EU til i platformens indstillinger, for hele workspacet eller for én organisation, eller den Dataansvarlige kan anmode om det ved at kontakte kontakt@logicnodes.ai. Når denne funktion er aktiveret, gælder følgende begrænsninger og garantier:
 
 - **Stemmetransskription og beskedoplæsning deaktiveret** — når databehandling udelukkende inden for EU er aktiveret, er stemmetransskription og den valgfrie tekst-til-tale-oplæsningsfunktion ikke tilgængelige. Stemmeoptagelser og beskedtekst transmitteres ikke til ElevenLabs (LogicNodes' transskriptions- og oplæsningsudbyder), da ElevenLabs ikke kan garantere, at behandling finder sted udelukkende inden for EU. Den Dataansvarlige, der har behov for stemmetransskription eller beskedoplæsning, må ikke aktivere databehandling udelukkende inden for EU.
-- **Valg af AI-model begrænset** — kun AI-modeller, hvor behandling finder sted udelukkende inden for EU, kan anvendes. Pr. ikrafttrædelsesdatoen for denne DPA omfatter dette: Mistral AI (Frankrig), Google Cloud Platform Gemini (EU-region), Microsoft Azure OpenAI Service (EU-region) og Amazon Bedrock (Frankfurt — eu-central-1).
+- **Valg af AI-model begrænset** — kun AI-modeller, hvor behandling finder sted udelukkende inden for EU, kan anvendes. Pr. 8. december 2026 er dette: Anthropics Claude-modeller leveret af Google Cloud via Vertex AI (Google Clouds EU-multiregion, hvor Google opbevarer og behandler data; Anthropic modtager dem ikke) og Mistral AI (Frankrig).
 - **EU-behandlingsgaranti** — når databehandling udelukkende inden for EU er aktiveret, bekræfter LogicNodes, at alle Personoplysninger behandles og opbevares udelukkende inden for Den Europæiske Union.
 
 Listen over AI-modeller, der er tilgængelige under databehandling udelukkende inden for EU, holdes opdateret og gennemgås løbende.
@@ -779,6 +779,7 @@ Den autoritative underdatabehandler-liste vedligeholdes på https://legal.logicn
 
 | Dato | Afsnit |
 |---|---|
+| 2026-12-01 (gældende fra 2026-12-08) | §2.4 |
 | 2026-10-15 | §2.4; §6.1 |
 | 2026-07-07 | §2.3; §3.3; §4.1; §4.2; §7.1; §7.3; §9.3; App. B §1; App. B §10; App. B §11; App. B §12 |
 | 2026-04-21 | Første offentliggørelse |
