@@ -211,7 +211,7 @@ LogicNodes acts solely as a technical intermediary for the connection and accept
 
 ### 8.2 Payments from Your Bank Account (Bank Connect)
 
-The Bank Connect integration lets Logi AI read your Organization's bank accounts, and the Bank Connect Payments integration lets it send payments from them, through Bank Connect, the Danish banks' shared channel for business systems. Access to both is given on request: you request access in Logi AI, and Logi AI decides whether to give it. An organization that already uses the Bank Connect integration keeps it. They are for business accounts only: an Organization may use them only for its own business, never for a consumer's personal account.
+The Bank Connect integration lets Logi AI send payments from your Organization's bank accounts and read them, through Bank Connect, the Danish banks' shared channel for business systems. Access to it is given on request: you request access in Logi AI, and Logi AI decides whether to give it. It is for business accounts only: an Organization may use it only for its own business, never for a consumer's personal account.
 
 **Your bank agreement and certificate.** Payments are sent under the agreement your Organization has with its bank for this purpose, and are signed with your Organization's own certificate. When you connect the integration with the activation code from your bank, we create a signing key, and your bank issues a certificate for it to your Organization under that agreement. We keep the key encrypted and use it only to sign your Organization's own payments and requests to its bank. When the connection or the integration is removed, the key and certificate are deleted within 30 days. We cannot revoke the certificate at the bank: to end it there, your Organization ends the agreement with its bank or asks its bank to revoke the certificate.
 
@@ -346,7 +346,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Date | Section |
 |---|---|
-| 2026-12-01 | §5.7 |
+| 2026-12-01 | §5.7; §8.2 (one Bank Connect integration that reads and pays) |
 | 2026-11-26 | §0 and §5.5 (spelling: Organization); §2.4 (new); §8 and §8.1 (wording); §8.2 (new); §10.1 |
 | 2026-10-15 | §5.7 |
 | 2026-07-07 | §5.6; §5.8 |

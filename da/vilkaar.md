@@ -211,7 +211,7 @@ LogicNodes fungerer alene som teknisk formidler af forbindelsen og påtager sig 
 
 ### 8.2 Betalinger fra din bankkonto (Bank Connect)
 
-Integrationen Bank Connect lader Logi AI læse din Organisations bankkonti, og integrationen Bank Connect Payments lader den sende betalinger fra dem, via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Adgang til begge gives efter anmodning: du anmoder om adgang i Logi AI, og Logi AI afgør, om adgangen gives. En organisation, der allerede bruger integrationen Bank Connect, beholder den. De er kun til erhvervskonti: en Organisation må kun bruge dem til sin egen virksomhed, aldrig til en forbrugers private konto.
+Integrationen Bank Connect lader Logi AI sende betalinger fra din Organisations bankkonti og læse dem, via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Adgang til den gives efter anmodning: du anmoder om adgang i Logi AI, og Logi AI afgør, om adgangen gives. Den er kun til erhvervskonti: en Organisation må kun bruge den til sin egen virksomhed, aldrig til en forbrugers private konto.
 
 **Din bankaftale og dit certifikat.** Betalinger sendes under den aftale, din Organisation har med sin bank til dette formål, og signeres med din Organisations eget certifikat. Når du forbinder til integrationen med aktiveringskoden fra din bank, danner vi en signeringsnøgle, og din bank udsteder et certifikat til den til din Organisation under aftalen. Vi opbevarer nøglen krypteret og bruger den kun til at signere din Organisations egne betalinger og forespørgsler til banken. Når forbindelsen eller integrationen fjernes, slettes nøglen og certifikatet inden for 30 dage. Vi kan ikke spærre certifikatet i banken: for at afslutte det dér opsiger din Organisation aftalen med sin bank eller beder banken spærre certifikatet.
 
@@ -346,7 +346,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Dato | Afsnit |
 |---|---|
-| 2026-12-01 | §5.7 |
+| 2026-12-01 | §5.7; §8.2 (én Bank Connect-integration, der læser og betaler) |
 | 2026-11-26 | §2.4 (ny); §8 og §8.1 (ordlyd); §8.2 (ny); §10.1 |
 | 2026-10-15 | §5.7 |
 | 2026-07-07 | §5.6; §5.8 |
