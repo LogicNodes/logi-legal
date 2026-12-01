@@ -145,7 +145,7 @@ Vi anvender underbehandlere til at levere vores services. Ved at bruge LogicNode
 
 ### 5.7 Databehandling udelukkende inden for EU
 
-Hvis du ønsker, at alle personoplysninger — herunder AI-inferenskald — behandles udelukkende inden for Den Europæiske Union, kan en workspace-administrator slå det til i platformens indstillinger, eller du kan anmode om det ved at kontakte kontakt@logicnodes.ai. Når funktionen er aktiv, er AI-inferens begrænset til modeller, der behandles i EU (Anthropics Claude-modeller via Google Cloud Vertex AI i Google Clouds EU-multiregion samt Mistral AI), og stemmetransskription samt tekst-til-tale-oplæsning af beskeder via ElevenLabs er ikke tilgængelig.
+Hvis du ønsker, at alle personoplysninger — herunder AI-inferenskald — behandles udelukkende inden for Den Europæiske Union, kan en workspace-administrator slå det til i platformens indstillinger, eller du kan anmode om det ved at kontakte kontakt@logicnodes.ai. Når funktionen er aktiv, er AI-inferens begrænset til modeller, der behandles i EU (Anthropics Claude-modeller via Google Cloud Vertex AI i Google Clouds EU-multiregion, Mistral AI, Google Cloud Gemini EU og Microsoft Azure OpenAI EU), og stemmetransskription samt tekst-til-tale-oplæsning af beskeder via ElevenLabs er ikke tilgængelig.
 
 ### 5.5 Forbud mod AI-træning
 

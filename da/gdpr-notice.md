@@ -184,7 +184,7 @@ Ud over standardkontraktbestemmelserne implementerer LogicNodes supplerende tekn
 
 ### 8.4 Databehandling udelukkende inden for EU
 
-Partnere og direkte brugere, der ønsker, at alle personoplysninger — herunder AI-inferenskald — behandles udelukkende inden for Den Europæiske Union, kan slå det til i platformens indstillinger (en workspace-administrator, for hele workspacet eller én organisation) eller anmode om det ved at kontakte kontakt@logicnodes.ai. Når funktionen er aktiv, er AI-inferens begrænset til modeller, der behandles i EU (Anthropics Claude-modeller via Google Cloud Vertex AI i Google Clouds EU-multiregion samt Mistral AI). ElevenLabs-transskription og tekst-til-tale-oplæsning af beskeder er ikke tilgængelig i denne konfiguration, og ingen personoplysninger overføres til udbydere uden for EU.
+Partnere og direkte brugere, der ønsker, at alle personoplysninger — herunder AI-inferenskald — behandles udelukkende inden for Den Europæiske Union, kan slå det til i platformens indstillinger (en workspace-administrator, for hele workspacet eller én organisation) eller anmode om det ved at kontakte kontakt@logicnodes.ai. Når funktionen er aktiv, er AI-inferens begrænset til modeller, der behandles i EU (Anthropics Claude-modeller via Google Cloud Vertex AI i Google Clouds EU-multiregion, Mistral AI, Google Cloud Gemini EU-region og Microsoft Azure OpenAI Service EU-region). ElevenLabs-transskription og tekst-til-tale-oplæsning af beskeder er ikke tilgængelig i denne konfiguration, og ingen personoplysninger overføres til udbydere uden for EU.
 
 ### 8.5 Overførsler underlagt britisk og schweizisk ret
 

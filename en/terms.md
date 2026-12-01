@@ -145,7 +145,7 @@ We engage sub-processors to deliver our services. By using LogicNodes, you autho
 
 ### 5.7 EU-Only Data Processing
 
-If you require that all personal data — including AI inference calls — is processed exclusively within the European Union, a workspace administrator may turn on EU-only data processing in the platform's settings, or you may request it by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to models processed in the EU (Anthropic's Claude models through Google Cloud Vertex AI in Google Cloud's EU multi-region, and Mistral AI), and voice transcription and text-to-speech message readout via ElevenLabs are not available.
+If you require that all personal data — including AI inference calls — is processed exclusively within the European Union, a workspace administrator may turn on EU-only data processing in the platform's settings, or you may request it by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to models processed in the EU (Anthropic's Claude models through Google Cloud Vertex AI in Google Cloud's EU multi-region, Mistral AI, Google Cloud Gemini EU, and Microsoft Azure OpenAI EU), and voice transcription and text-to-speech message readout via ElevenLabs are not available.
 
 ### 5.5 AI Training Prohibition
 
