@@ -1,288 +1,40 @@
 ---
 layout: legal
-title: Partner Dokumentationshub
-last_updated: 2026-10-15
+title: Dokumentation om sikkerhed og compliance
+last_updated: 2026-12-02
 lang: da
 lang_equivalent: /en/partner-docs/
 ---
 
-# Partner Dokumentationshub
+# Dokumentation om sikkerhed og compliance
 
 <p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%-d. %B %Y" }}</p>
 
-**Omfattende sikkerheds-, privatlivs- og integrationsressourcer**
+Logi AI leveres af LogicNodes ApS, Danmark. Siden er det faste udgangspunkt for de juridiske dokumenter og sikkerhedsdokumenter, som kunder, deres sikkerheds- og juridiske teams samt vores partnere og leverandører har brug for til at vurdere Logi AI og besvare spørgeskemaer.
 
----
+## Dokumentationsindeks
 
-## Velkommen partnere!
+### Sikkerhed
 
-Dette dokumentationshub giver dig alt, hvad du har brug for til at evaluere, integrere og vedligeholde LogicNodes i dit miljø. Uanset om du gennemfører sikkerhedsevaluering, integrerer vores API eller sikrer compliance, finder du ressourcerne her.
+- **[Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }})**: login og adgang, adskillelse mellem organisationer, [kryptering]({{ '/da/sikkerhedsarkitektur/' | relative_url }}#encryption) og hemmeligheder, [medarbejderes adgang]({{ '/da/sikkerhedsarkitektur/' | relative_url }}#staff-access), sikkerhedskopier, certificeringer.
+- **[Underdatabehandlere]({{ '/da/underbehandlere/' | relative_url }})**: alle underdatabehandlere og de data, de modtager; [hvor behandlingen sker]({{ '/da/underbehandlere/' | relative_url }}#where-processing-happens), og hvilke valg der flytter den uden for EU; hvordan [ændringer]({{ '/da/underbehandlere/' | relative_url }}#changes) varsles.
 
----
+### Privatliv og compliance
 
-## 📋 Dokumentationsindeks
+- **[Databehandleraftale]({{ '/da/databehandleraftale/' | relative_url }})**: aftalen efter GDPR artikel 28 på Kommissionens standardkontraktbestemmelser (2021/915), herunder [roller]({{ '/da/databehandleraftale/' | relative_url }}#roles), [følsomme personoplysninger]({{ '/da/databehandleraftale/' | relative_url }}#sensitive-data) og [supportbesøg]({{ '/da/databehandleraftale/' | relative_url }}#staff-access). I behøver ikke underskrive den: den [indgås sammen med Vilkårene]({{ '/da/databehandleraftale/' | relative_url }}#acceptance), og et underskrevet eksemplar kan fås efter anmodning.
+- **[Privatlivspolitik]({{ '/da/privatlivspolitik/' | relative_url }})**: hvornår LogicNodes er [dataansvarlig]({{ '/da/privatlivspolitik/' | relative_url }}#controller), og hvornår [databehandler]({{ '/da/privatlivspolitik/' | relative_url }}#customer-data); [behandlingsgrundlag]({{ '/da/privatlivspolitik/' | relative_url }}#legal-bases), [overførsler]({{ '/da/privatlivspolitik/' | relative_url }}#transfers), [dine rettigheder]({{ '/da/privatlivspolitik/' | relative_url }}#your-rights), og hvordan du [klager]({{ '/da/privatlivspolitik/' | relative_url }}#complaint).
+- **[Dataopbevaring og sletning]({{ '/da/data-retention/' | relative_url }})**: [opbevaringsperioder]({{ '/da/data-retention/' | relative_url }}#periods), eksport, [sletning]({{ '/da/data-retention/' | relative_url }}#deletion), [logge]({{ '/da/data-retention/' | relative_url }}#logs) og [sikkerhedskopier]({{ '/da/data-retention/' | relative_url }}#backups).
+- **[Cookiepolitik]({{ '/da/cookie-notice/' | relative_url }})**: cookies og lagring i browseren på platformen og i apps.
+- **[Vilkår & Betingelser]({{ '/da/vilkaar/' | relative_url }})** (definitioner i §2) og **[Politik for acceptabel brug]({{ '/da/acceptable-use-policy/' | relative_url }})**: aftalen, planer, fakturering og opsigelse; tilladt og forbudt brug.
 
-### 🔒 Sikkerhedsdokumentation
+### Sikkerhedsrapportering
 
-#### [Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }})
-**Målgruppe:** Tekniske beslutningstagere, sikkerhedsteams, compliance-ansvarlige
+- **[Politik for ansvarlig offentliggørelse]({{ '/da/ansvarlig-offentliggorelse/' | relative_url }})**: omfang, safe harbor, hvordan man rapporterer (med vores [PGP-nøgle]({{ '/da/pgp/' | relative_url }})), og hvordan vi reagerer.
 
-**Nøgleemner:**
-- Autentificering & autorisation (JWT, API-nøgler, skyggebrugere)
-- Multi-tenant sikkerhedsarkitektur (tredobbelt forsvarslag)
-- Hemmelighedsadministration (Supabase Vault-kryptering)
-- Dataopbevaring & automatiseret oprydning
-- Revisionslogning (5 år)
-- Partneradministrationskapaciteter (organisations-/brugeradministration)
-- Infrastruktursikkerhed (kryptering, RLS, hastighedsbegrænsning)
-- Compliance-status (GDPR, SOC 2-køreplan)
+## Kontakt og dokumentopdateringer
 
-**Hvornår bruges det:**
-- Svar på sikkerhedsspørgeskemaer
-- Teknisk due diligence
-- Integrationsplanlægning
-- Sikkerhedsteamsevaluering
+Kontakter og svartider står på siden [Support]({{ '/da/support/' | relative_url }}#contact). Hvordan ændringer af dokumenterne varsles, fremgår af [Vilkårene]({{ '/da/vilkaar/' | relative_url }}) §15 og [databehandleraftalen]({{ '/da/databehandleraftale/' | relative_url }}#amendments) B.22.
 
-### 🛡️ Privatliv & Compliance
+## Licens og brug
 
-#### [Privatlivspolitik]({{ '/da/privatlivspolitik/' | relative_url }})
-**Målgruppe:** Juridiske teams, compliance-ansvarlige, slutbrugere
-
-**Nøgleemner:**
-- Dataansvarlig vs. databehandlerroller
-- Hvilke data vi indsamler (og ikke indsamler)
-- Hvordan vi bruger, deler og beskytter data
-- Dataopbevaring & sletningspolitikker
-- GDPR-rettigheder (adgang, sletning, portabilitet)
-- CCPA-overholdelse (Californien-beboere)
-- Internationale dataoverførsler (SCC'er)
-
-**Hvornår bruges det:**
-- GDPR-compliance gennemgang
-- Konsekvensanalyser vedrørende databeskyttelse (DPIA)
-- Slutbrugeres privatlivsoplysninger
-- Juridisk teams evaluering
-
-#### [Databehandleraftale]({{ '/da/databehandleraftale/' | relative_url }})
-**Målgruppe:** Juridiske teams, indkøb
-
-**Nøgleemner:**
-- DPA i overensstemmelse med GDPR Artikel 28
-- Behandlingsdetaljer (genstand, varighed, datatyper)
-- LogicNodes' forpligtelser (sikkerhed, brudvarsel, registreredes rettigheder)
-- Underbehandlerautorisering & varsel
-- Internationale dataoverførsler (SCC'er)
-- Revisionsrettigheder & certificeringer
-- Ansvar & skadesløsholdelse
-
-**Hvornår bruges det:**
-- Kontraktforhandling
-- GDPR-compliance (påkrævet for EU-data)
-- Juridisk gennemgang inden integration
-- Indkøbsproces
-
-### 🐛 Sikkerhedsrapportering
-
-#### [Ansvarlig Offentliggørelsespolitik]({{ '/da/ansvarlig-offentliggorelse/' | relative_url }})
-**Målgruppe:** Sikkerhedsforskere, penetrationstestere
-
-**Nøgleemner:**
-- Omfang (omfattede systemer, sårbarheds typer)
-- Testretningslinjer (hvad man skal og ikke skal gøre)
-- Safe harbor (juridisk beskyttelse)
-- Rapporteringsproces (format, tidslinje)
-- Responsproces (24-timers bekræftelse, 90-dages embargo)
-- Anerkendelse & belønninger
-
-**Hvornår bruges det:**
-- Autorisering af sikkerhedsforskning
-- Sårbarhedsrapportering
-- Definition af omfang for penetrationstest
-- Bug bounty reference (ved lancering)
-
----
-
-## 🎯 Hurtig start efter rolle
-
-### For sikkerhedsteams
-**Begynd her:**
-1. [Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }}) - Fuld teknisk sikkerhedsoversigt
-2. [Privatlivspolitik]({{ '/da/privatlivspolitik/' | relative_url }}) - Datahåndtering & privatliv
-3. [Ansvarlig offentliggørelsespolitik]({{ '/da/ansvarlig-offentliggorelse/' | relative_url }}) - Sikkerhedsrapportering
-
-**Vigtige spørgsmål besvaret:**
-- Hvordan håndhæves multi-tenant isolering? → Sikkerhedsarkitektur (afsnit 2)
-- Hvordan krypteres hemmeligheder? → Sikkerhedsarkitektur (afsnit 4)
-- Hvad er jeres GDPR-compliance-status? → Privatlivspolitik + Sikkerhedsarkitektur (afsnit 9)
-- Har I SOC 2? → Sikkerhedsarkitektur (afsnit 8)
-
----
-
-### For juridiske/compliance-teams
-**Begynd her:**
-1. [Privatlivspolitik]({{ '/da/privatlivspolitik/' | relative_url }}) - GDPR/CCPA-overholdelse
-2. [Databehandleraftale]({{ '/da/databehandleraftale/' | relative_url }}) - DPA-skabelon
-3. [Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }}) - Tekniske sikkerhedsforanstaltninger
-
-**Vigtige spørgsmål besvaret:**
-- Er I GDPR-kompatible? → Ja (se Privatlivspolitik)
-- Kan vi underskrive en DPA? → Ja (se DPA-skabelon)
-- Hvor opbevares data? → EU (AWS eu-central-1, Frankfurt)
-- Hvor længe opbevares data? → 1-90 dage (konfigurerbar), revisionslogfiler 5 år
-
----
-
-### For udviklere
-**Begynd her:**
-1. Widget-integrationsguide - Frontend-integration (Kommer snart)
-2. Secret Management API - Backend-integration (Kommer snart)
-3. [Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }}) - Bedste praksis
-
-**Vigtige spørgsmål besvaret:**
-- Hvordan integrerer jeg widgetten? → Widget-integrationsguide
-- Hvordan provisionerer jeg hemmeligheder? → Secret Management API
-- Hvordan genererer jeg JWTs? → Widget-integrationsguide
-- Hvad er bedste sikkerhedspraksis? → Sikkerhedsarkitektur (afsnit 10)
-
----
-
-### For direktører/beslutningstagere
-**Begynd her:**
-1. [Sikkerhedsarkitektur]({{ '/da/sikkerhedsarkitektur/' | relative_url }}) - Resumé
-2. [Privatlivspolitik]({{ '/da/privatlivspolitik/' | relative_url }}) - Introduktion
-
-**Vigtige spørgsmål besvaret:**
-- Er LogicNodes sikkert? → Ja (arkitektur af virksomhedsklasse)
-- Er vi GDPR-kompatible, hvis vi bruger LogicNodes? → Ja (DPA tilgængelig)
-- Hvilke certificeringer har I? → Klar til SOC 2-certificering, penetrationstest planlagt 1. kvartal 2027
-- Kan vi slette brugerdata on-demand? → Ja (API-drevet sletning, 24-timers tidslinje)
-
----
-
-## 🛠️ Brug af disse dokumenter
-
-### Sikkerhedsspørgeskemaer
-
-De fleste sikkerhedsspørgeskemaer kan besvares ved hjælp af disse dokumenter:
-
-**Hyppige spørgsmål → Dokumentafsnit:**
-
-| Spørgsmål | Dokument | Afsnit |
-|----------|----------|---------|
-| "Beskriv jeres autentificeringsmekanisme" | Sikkerhedsarkitektur | Autentificering |
-| "Hvordan håndhæver I multi-tenancy?" | Sikkerhedsarkitektur | Datasikkerhed |
-| "Krypterer I data i hvile?" | Sikkerhedsarkitektur | Infrastruktur |
-| "Hvad er jeres dataopbevaringspolitik?" | Privatlivspolitik | Dataopbevaring |
-| "Har I SOC 2?" | Sikkerhedsarkitektur | Compliance |
-| "Er I GDPR-kompatible?" | Privatlivspolitik | Alle afsnit |
-| "Kan I underskrive en DPA?" | DPA-skabelon | Alle afsnit |
-| "Hvilke underbehandlere bruger I?" | DPA | Underbehandlere |
-
-### Leverandørsikkerhedsvurderinger
-
-**Almindelige vurderingsrammer:**
-
-**CAIQ (Consensus Assessments Initiative Questionnaire):**
-- Primært dokument: Sikkerhedsarkitektur
-- Supplement: Privatlivspolitik, DPA
-
-**SIG (Standardized Information Gathering):**
-- Primært dokument: Sikkerhedsarkitektur
-- Supplement: Privatlivspolitik, DPA, Ansvarlig Offentliggørelse
-
-**VSA (Vendor Security Assessment):**
-- Tilpassede spørgeskemaer: Brug alle dokumenter som reference
-- Kontakt kontakt@logicnodes.ai for assistance
-
-## 🔄 Dokumentopdateringer
-
-Alle dokumenter er versionsstyrede og opdateres regelmæssigt:
-
-**Opdateringsfrekvens:**
-- Sikkerhedsarkitektur: Kvartalsvis (eller efter større ændringer)
-- Privatlivspolitik: Efter behov (30 dages varsel ved væsentlige ændringer)
-- DPA: Efter behov (i sync med Privatlivspolitik)
-- Ansvarlig Offentliggørelse: Årligt (eller i takt med bug bounty-programmets udvikling)
-
-**Underretning:**
-Partnere underrettes via e-mail om væsentlige ændringer til:
-- Privatlivspolitik (7 dages forudgående varsel)
-- DPA (7 dages forudgående varsel)
-- Underbehandlerliste (7 dages forudgående varsel)
-
-## 📄 Licens & Brug
-
-**Brugsrettigheder:**
-- Del med interne teams (juridisk, sikkerhed, teknik)
-- Henvis til i sikkerhedsspørgeskemaer (med korrekt kildehenvisning)
-- Medtag i intern compliance-dokumentation
-- Offentlig distribution uden tilladelse er ikke tilladt
-- Ændring eller oprettelse af afledte værker er ikke tilladt
-
-**Spørgsmål:** Kontakt [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) for brugsrettigheder.
-
-## 📞 Kontaktinformation
-
-### Sikkerhedsteam
-**E-mail:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Formål:** Sikkerhedsspørgsmål, sårbarhedsrapporter, hændelsesrespons
-**Svartid:** 24 timer
-
-### Privatlivs-/Compliance-team
-**E-mail:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Formål:** GDPR/CCPA-anmodninger, DPA-udførelse, privatlivsspørgsmål
-**Svartid:** 5 hverdage
-
-### Salg & Partnerskaber
-**E-mail:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Formål:** Kontraktspørgsmål, tilpassede aftaler, sikkerhedsspørgeskemaer
-**Svartid:** 2 hverdage
-
-### Teknisk support
-**E-mail:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Formål:** Integrationshjælp, API-spørgsmål, fejlfinding
-**Svartid:** 4 timer
-
----
-
-## 📚 Yderligere ressourcer
-
-### Eksterne links
-
-**Supabase (infrastrukturudbyder):**
-- [SOC 2-rapport](https://supabase.com/security)
-- [Sikkerhedsdokumentation](https://supabase.com/docs/guides/security)
-
-**GDPR-ressourcer:**
-- [Officiel tekst](https://gdpr-info.eu/)
-- [Artikel 28 (DPA-krav)](https://gdpr-info.eu/art-28-gdpr/)
-
-**Sikkerhedsstandarder:**
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [CWE Top 25](https://cwe.mitre.org/top25/)
-
----
-
-## 🎓 Ordliste
-
-**Skyggebruger:** Syntetisk brugerkonto oprettet under partnerautentificering (ingen adgangskode; anvender syntetiske, ikke-routable e-mailadresser genereret ud fra bruger- og partneridentifikatorer)
-
-**RLS (Row-Level Security):** Databasesikkerhedspolitikker, der håndhæver multi-tenant isolation på rækkeniveau
-
-**JWT (JSON Web Token):** Underskrevet token brugt til autentificering, der indeholder brugeridentitetskrav
-
-**Vault:** Supabase krypteret hemmelighedslagring (til API-nøgler, legitimationsoplysninger)
-
-**DPA (Data Processing Agreement):** GDPR Artikel 28-kontrakt mellem dataansvarlig og databehandler
-
-**SCC (Standard Contractual Clauses):** EU-godkendt kontrakt til internationale dataoverførsler
-
-**Underbehandler:** Tredjepart engageret af databehandler til at behandle persondata (f.eks. Supabase, AWS)
-
-**Dataansvarlig:** Enhed, der bestemmer formål og midler til behandling (partneren)
-
-**Databehandler:** Enhed, der behandler data på vegne af dataansvarlig (LogicNodes)
-
----
-
-**For det komplette partnerdokumentationsrepository, kontakt [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)**
+I må dele disse dokumenter i jeres organisation og henvise til dem med kildeangivelse i sikkerhedsspørgeskemaer og intern compliance-dokumentation. Offentlig videredistribution og ændrede versioner kræver vores skriftlige tilladelse: spørg på [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai), hvor I også kan bede om yderligere dokumentation.

@@ -9,19 +9,19 @@ lang: da
     <div class="legal-docs">
         <div class="doc-card">
             <h2>Privatlivspolitik</h2>
-            <p>Hvordan vi indsamler, bruger og beskytter dine personoplysninger — med minimal dataindsamling.</p>
+            <p>Hvordan vi indsamler, bruger og beskytter dine personoplysninger, vores behandlingsgrundlag, dine rettigheder efter GDPR, og hvordan du udøver dem.</p>
             <a href="{{ '/da/privatlivspolitik/' | relative_url }}" class="btn">Læs Privatlivspolitik</a>
         </div>
 
         <div class="doc-card">
             <h2>Vilkår & Betingelser</h2>
-            <p>De vilkår der regulerer brugen af LogicNodes-platformen og tilhørende services.</p>
+            <p>De vilkår, der gælder for brugen af Logi AI, som leveres af LogicNodes ApS.</p>
             <a href="{{ '/da/vilkaar/' | relative_url }}" class="btn">Læs Vilkår</a>
         </div>
 
         <div class="doc-card">
             <h2>Politik for Acceptabel Brug</h2>
-            <p>Tilladte og forbudte anvendelser af LogicNodes-platformen, herunder restriktioner for højrisikoanvendelse.</p>
+            <p>Tilladte og forbudte anvendelser af Logi AI, herunder restriktioner for højrisikoanvendelse.</p>
             <a href="{{ '/da/acceptable-use-policy/' | relative_url }}" class="btn">Læs AUP</a>
         </div>
 
@@ -32,12 +32,6 @@ lang: da
         </div>
 
         <div class="doc-card">
-            <h2>GDPR-meddelelse</h2>
-            <p>Fuld forklaring af retsgrundlag, dine rettigheder under GDPR, og hvordan du udøver dem.</p>
-            <a href="{{ '/da/gdpr-notice/' | relative_url }}" class="btn">Læs GDPR-meddelelse</a>
-        </div>
-
-        <div class="doc-card">
             <h2>Dataopbevaring og sletning</h2>
             <p>Hvor længe vi opbevarer dine data, hvordan du eksporterer dem, og hvordan du anmoder om sletning.</p>
             <a href="{{ '/da/data-retention/' | relative_url }}" class="btn">Læs Dataopbevaringspolitik</a>
@@ -45,30 +39,30 @@ lang: da
 
         <div class="doc-card">
             <h2>Support</h2>
-            <p>Få hjælp med LogicNodes. Kontakt vores supportteam for teknisk support eller kontorelaterede problemer.</p>
+            <p>Få hjælp med Logi AI. Kontakt vores supportteam for teknisk support eller spørgsmål om din konto.</p>
             <a href="{{ '/da/support/' | relative_url }}" class="btn">Kontakt Support</a>
         </div>
     </div>
 </section>
 
 <section class="docs-section">
-    <h3 class="section-title">For Partnere</h3>
+    <h3 class="section-title">For kunder</h3>
     <div class="legal-docs">
         <div class="doc-card">
             <h2>Databehandleraftale</h2>
-            <p>GDPR Artikel 28-kompatibel DPA for partnere der behandler EU-persondata via LogicNodes.</p>
+            <p>Aftalen efter GDPR artikel 28 mellem LogicNodes ApS og kunder. Den bygger på Europa-Kommissionens standardkontraktbestemmelser og indgås sammen med Vilkårene.</p>
             <a href="{{ '/da/databehandleraftale/' | relative_url }}" class="btn">Se DPA</a>
         </div>
 
         <div class="doc-card">
-            <h2>Underbehandlere</h2>
-            <p>Komplet liste over tredjepartsunderbehandlere engageret af LogicNodes, med DPA-status og datalokaliseringsdetaljer.</p>
-            <a href="{{ '/da/underbehandlere/' | relative_url }}" class="btn">Se Underbehandlere</a>
+            <h2>Underdatabehandlere</h2>
+            <p>Alle underdatabehandlere, LogicNodes bruger, hvad hver gør, og hvor den behandler data: standard-AI-modellen i EU, og hvilke valg der flytter behandlingen uden for EU.</p>
+            <a href="{{ '/da/underbehandlere/' | relative_url }}" class="btn">Se Underdatabehandlere</a>
         </div>
 
         <div class="doc-card">
-            <h2>Partner Dokumentation</h2>
-            <p>Integrationsguides, API'er, compliance-ressourcer og FAQ'er for LogicNodes-partnere.</p>
+            <h2>Dokumentation om sikkerhed og compliance</h2>
+            <p>En guide til alle sikkerhedsdokumenter og juridiske dokumenter for kunders sikkerheds- og juridiske teams, partnere og leverandører.</p>
             <a href="{{ '/da/partner-dokumentation/' | relative_url }}" class="btn">Gennemse Dokumentation</a>
         </div>
     </div>

@@ -1,224 +1,128 @@
 ---
 layout: legal
 title: Sub-Processor List
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 lang: en
 lang_equivalent: /da/underbehandlere
-description: "Complete list of third-party sub-processors engaged by LogicNodes ApS for service delivery. GDPR-compliant notification page."
+description: "Complete list of third-party sub-processors engaged by LogicNodes ApS to deliver Logi AI. GDPR notification page."
 ---
 
-# LogicNodes – Authorized Sub-Processors
+# Logi AI – Authorized Sub-Processors
 
-**Effective Date:** April 23, 2026
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-This page lists all third-party sub-processors engaged by **LogicNodes ApS** (CVR: DK45318362) in connection with providing the LogicNodes platform and related services.
+This is the live list of the sub-processors that **LogicNodes ApS** (CVR: DK45318362) engages to provide Logi AI, referred to in Annex IV of the [Data Processing Agreement](/en/data-processing-agreement/#annex-iv). The agreed list is Annex IV as updated by notice under [Changes](#changes); if this page and the DPA differ, the DPA prevails.
 
-Each sub-processor is bound by a valid **Data Processing Agreement (DPA)** that includes appropriate GDPR safeguards (e.g., Standard Contractual Clauses, SOC 2, ISO 27001).
+Each sub-processor is bound by data processing terms with GDPR safeguards; its name links to them, and copies are available on request. The transfer rules are in [DPA B.13](/en/data-processing-agreement/#transfer-terms).
 
-Copies of all executed or click-through DPAs are maintained internally and can be provided to partners upon request.
-
----
-
-## Primary Sub-Processors
-
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
-
-### What Each Sub-Processor Does
-
-| Sub-Processor | Service |
-|---|---|
-| **Supabase** | Database, authentication, and file storage |
-| **Vercel** | Web application hosting and edge delivery |
-| **Hetzner** | Backend API hosting |
-| **Mailgun** | Transactional email delivery |
-| **ElevenLabs** | Speech-to-text transcription; optional text-to-speech readout of agent messages |
-| **Pyannote** | Speaker identification (optional; involves biometric data — GDPR Art. 9) |
-| **OpenAI / Anthropic / Google / xAI** | AI language model inference |
-| **Mistral AI** | AI language model inference — EU-only data processing only (France) |
-| **Hugging Face, Inc.** | AI model hosting and inference |
-| **Google Cloud (Vertex AI)** | AI language model inference: Anthropic's Claude models, provided and operated by Google — EU-only data processing only (Google Cloud EU multi-region) |
-
-ElevenLabs and Pyannote are only engaged when the voice transcription, speaker identification, or message readout features are used. They are not used on standard agent runs. For message readout, only the message text — not audio — is sent to ElevenLabs, and the audio is not stored by LogicNodes.
-
-> **EU-only data processing:** When an organisation has activated EU-only data processing (see DPA §2.4), AI inference is handled exclusively by models processed in the EU: Anthropic's Claude models through Google Cloud Vertex AI (Google Cloud's EU multi-region; Google stores and processes the data there, and Anthropic does not receive it), Mistral AI (France), Google Cloud Gemini (EU region), or Microsoft Azure OpenAI Service (EU region). ElevenLabs transcription and text-to-speech message readout are not available in this configuration. No data is transferred to US-based LLM providers.
->
-> **Change effective 8 December 2026:** Claude under EU-only data processing moves from Amazon Web Services (Bedrock, Frankfurt) to Google Cloud Vertex AI (EU multi-region), and Amazon Web Services (Bedrock) is no longer a sub-processor. Google Cloud is already a sub-processor; the processing location stays in the EU.
+Only the services listed here are LogicNodes' sub-processors. Services the Customer connects (integrations, banks, the workspace's own AI accounts, outside AI assistants) process data under the Customer's own agreement with them and are not LogicNodes' sub-processors ([DPA B.8](/en/data-processing-agreement/#integrations)).
 
 ---
 
-## LLM Provider Data Handling
+## Where processing happens {#where-processing-happens}
 
-**Default Configuration:**
-By default, LogicNodes provides API keys for LLM services (OpenAI, Anthropic, Google, xAI). In this configuration:
-- LogicNodes is the **Data Processor** (on behalf of Partner, the Data Controller)
-- LLM providers are **Sub-Processors** of LogicNodes
-- LogicNodes maintains DPAs with all LLM providers
-- LogicNodes disables provider-side training and retention where configurable
-- All data processing is covered under LogicNodes' DPA with the Partner
+**By default (standard processing), conversation content goes to Claude through Google Cloud Vertex AI in the EU**, and Logi AI's data is stored in the EU, by the sub-processors in the first table. Some EU-hosted providers are US-owned or give support from the USA; each row names its transfer mechanism. Push notifications to the phone app pass through Apple and Google in the USA, which receive only the push token and a fixed text under either setting, never names, the organization's name, approval titles or content.
 
-**Optional: Partner-Provided API Keys**
-Partners may choose to provide their own API keys for LLM services. In this configuration:
-- Partner contracts directly with the LLM provider
-- LLM provider becomes Partner's **Direct Processor** (not LogicNodes' sub-processor)
-- Partner is responsible for their own DPA with the LLM provider
-- Partners should review LLM provider privacy policies and enforce no-training, no-retention settings
-- LogicNodes is not responsible for LLM provider data handling in this configuration
+**Under standard processing, the choices in the second table are also available:** web search (Brave, USA) and the voice features (ElevenLabs: transcription, live dictation and read-aloud) are on by default, and a Workspace Admin can turn them off in the workspace settings; and the Customer can choose an AI provider outside the EU (Anthropic's own API, OpenAI, Gemini API, xAI). Using these choices is the Customer's documented instruction to use these sub-processors whenever someone in the workspace uses one, and to transfer the data to them. The Customer is responsible for keeping special category and criminal-offence data out of them (below), for not sending documents or personal data that the chosen provider's terms do not allow, and it accepts that the data may be processed in the USA under the EU-US Data Privacy Framework or the SCCs ([DPA B.5](/en/data-processing-agreement/#processing-modes)).
 
-**Partner Control:**
-Partners can specify which LLM provider(s) to use. This flexibility allows Partners to:
-- Use LogicNodes-managed keys (default, covered under this sub-processor list)
-- Provide their own keys (Partner's direct relationship with LLM provider)
-- Disable specific LLM providers
-- Use only EU-based providers (e.g., Google Cloud EU regions)
+**EU processing.** A Workspace Admin can switch on **EU processing** for the workspace or for one organization, in the platform's settings, or by writing to kontakt@logicnodes.ai from their own address (which can turn it on, but never off). It applies to an organization when either its workspace or the organization itself is set to it, so a workspace on standard processing can keep single organizations on EU processing, but never the other way round. Under EU processing:
 
-### AI Training Prohibition
+- only the EU AI providers in the first table are used: the EU models are Claude Haiku, Sonnet and Opus through Google Cloud Vertex AI (EU multi-region), and Mistral Small and Mistral Medium through Mistral AI (France)<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->; a model call with no EU route is refused, never moved outside the EU; a conversation that reads another organization's content kept under EU processing runs on an EU route;
+- the workspace's own AI accounts ([DPA B.12](/en/data-processing-agreement/#sub-processor-terms)) are used only where the account is set to an EU region;
+- outside AI assistants that connect into Logi AI (such as Claude.ai or ChatGPT) are refused;
+- web search and the voice features are off.
 
-No sub-processor engaged by LogicNodes may use Customer Content, Outputs, or any data derived from them for the purpose of training, fine-tuning, benchmarking, or evaluating any AI or machine learning model. Where LLM providers offer zero data retention (ZDR) or equivalent no-training options, LogicNodes enables these settings.
+**Special category and criminal-offence data (Art. 9 and 10 GDPR) belong only in organizations under EU processing, and never in e-mail through Logi AI** ([DPA B.6](/en/data-processing-agreement/#sensitive-data)): never send them through the choices in the second table. E-mail runs through Mailgun, which gives support from the USA, so it is not covered by the EU processing promise for such data. In particular, **ElevenLabs' terms do not allow such data**: do not record, dictate or have read aloud content containing it. As with any web search, the people using web search must keep sensitive and special category data out of search queries; this is the Customer's responsibility. LogicNodes does not inspect content, so these rules are the Customer's to keep.
 
-| Provider | Training Prevention | Zero Data Retention |
+### Used under either setting (EU/EEA, except push notifications) {#eu-processing}
+
+| Sub-processor (entity) | Purpose | Personal data | Location | Transfer mechanism |
+|---|---|---|---|---|
+| [**Supabase Inc.**](https://supabase.com/security) | Database, sign-in, file storage (recordings, attachments, exports) | All personal data in the platform | EU (AWS eu-central-1, Frankfurt, Germany); company domiciled outside the EEA | GDPR DPA, SCC (EU 2021/914) |
+| [**Vercel Inc.**](https://vercel.com/legal/dpa) | Hosting and edge delivery of the web app (app.logicnodes.ai) and the apps customers build; Vercel Web Analytics and Speed Insights (page views and page speed) | Technical and session data: IP address, request data, page views | EU (functions in Frankfurt, Germany); global edge network | Vercel DPA (LogicNodes is on Vercel's Pro plan, which it covers); EU-US Data Privacy Framework (Vercel Inc. is certified) |
+| [**Hetzner Online GmbH**](https://www.hetzner.com/AV/DPA_en.pdf) | Backend servers; backup host and Storage Box (nightly encrypted database backups); build servers | All personal data in the platform | Nuremberg, Germany (production); Helsinki, Finland (backups); Germany or Finland (build servers) | GDPR DPA (EU entity, no transfer to third countries) |
+| [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (part of Sinch AB) | All e-mail to and from the platform: platform mail (sign-in e-mails, Inbox notices, invitations, billing); agents' outgoing e-mail; incoming e-mail to agent addresses and customers' own mail domains, passed on to the platform (mail to customers' own domains is also kept at Mailgun for up to 3 days); app sign-in codes; delivery events (delivered, failed, complaint, unsubscribe) | E-mail addresses, names, message content and attachments | EU region (hosted on Google Cloud in Belgium); support and operations from the USA | Sinch Data Processing Agreement (version 8, 29 October 2025), part of the Mailgun Terms; EU-US Data Privacy Framework (Mailgun Technologies, Inc. is certified) |
+| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI models (Anthropic's Claude), provided and run by Google: the EU route for Claude. Under Google's terms, Anthropic does not receive the data | Conversation content (prompts and responses) | Google Cloud's EU multi-region | Google Cloud's data processing terms. Processed and stored in Google Cloud's EU multi-region; any onward transfer (for example for support) is Google's under its own mechanism (Google LLC is DPF-certified) |
+| [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI models (Mistral) | Conversation content (prompts and responses) | France (EU) | GDPR DPA (EU entity, no transfer to third countries) |
+| [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push notifications to the iPhone app, when a person switches them on | Push token and a fixed text, under either setting. Never names, the organization's name, approval titles or content | USA | No transfer agreement: Apple Inc. is not DPF-certified and offers no data processing terms or SCCs for APNs. An undelivered notification is kept for at most 24 hours. Governed by the Apple Developer Program License Agreement |
+| [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push notifications to the Android app, when a person switches them on | As for Apple | USA | Firebase data processing terms; EU-US Data Privacy Framework (Google LLC is certified) |
+
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| [**Microsoft Ireland Operations Limited**](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) (Azure OpenAI Service, EU region) | AI models (OpenAI's models) on an EU route | Conversation content (prompts and responses) | EU region | Microsoft's data protection terms; none in normal use (EU region); for remote access, EU-US Data Privacy Framework (Microsoft Corporation is certified) |
+-->
+
+Logi AI's own stored data and hosting stay in the EU whatever is chosen; the platform has one production database, in Frankfurt. Several of these providers are US-owned companies. Backup retention is on the [Data Retention](/en/data-retention/#backups) page.
+
+Staff use Claude Code through Anthropic only for platform work, never with customer data or production logs, so Anthropic is not a sub-processor for it; where support needs customer data, staff use Claude Code through Google Cloud Vertex AI in the EU, listed above ([DPA B.11](/en/data-processing-agreement/#staff-access)).
+
+### Available only under standard processing {#global-processing}
+
+Never for Art. 9 or 10 data (see above). Where LogicNodes contracts with a provider's entity in Ireland, LogicNodes makes no transfer itself; that entity transfers onward under the mechanism shown.
+
+| Choice | Sub-processor (entity) | Where | Transfer mechanism |
+|---|---|---|---|
+| Claude through Anthropic's own API (conversation content) | [**Anthropic Ireland, Limited**](https://www.anthropic.com/legal/data-processing-addendum), with Anthropic, PBC (USA) as recipient | USA / global | Anthropic Commercial Terms and Data Processing Addendum; onward transfer under SCC in that addendum. Not DPF-certified. |
+| OpenAI (conversation content) | [**OpenAI Ireland Ltd**](https://openai.com/policies/data-processing-addendum/), with OpenAI OpCo, LLC (USA) as recipient | USA | OpenAI Data Processing Addendum, part of the OpenAI Services Agreement; onward transfer under SCC (EU 2021/914). Not DPF-certified. |
+| Google Gemini through the Gemini API (conversation content) | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Gemini API), with Google LLC (USA) as recipient | USA and other countries where Google has facilities | Gemini API Additional Terms and Google's data processing terms; EU-US Data Privacy Framework (Google LLC is certified). |
+| xAI's Grok (conversation content) | [**SpaceX Super Intelligence LLC**](https://x.ai/legal/data-processing-addendum) (xAI; formerly X.AI LLC) | USA (no processing-region guarantee) | xAI Data Processing Addendum (effective 22 September 2026), part of xAI's Enterprise Terms; SCC (EU 2021/914), Module 3. Not DPF-certified. The addendum allows personal data only through xAI's zero-data-retention API, which LogicNodes uses. |
+| Web search for Logi and agents (an agent with the web search tool, or a person asking Logi to search the web). Personal data: search queries, which the AI writes from the conversation and which can contain personal data; Brave keeps a record of them for up to 90 days (billing, troubleshooting and abuse prevention) | [**Brave Software, Inc.**](https://trust.brave.app/resources) | USA | Brave Search API Data Processing Addendum (last updated 21 April 2026), incorporated by the Search API Terms of Use (1 September 2026); SCC (EU 2021/914) in Brave's Search API data processing addendum, which Brave states does not cover search queries. Not DPF-certified. |
+| Voice features: transcription of recordings (fetched through a time-limited signed link, returned with speaker segments), live dictation from the browser, and read-aloud of messages (only the message text is sent). Not used in ordinary conversations. ElevenLabs also narrates the platform's own guides, which hold no customer data. Personal data: audio recordings and live microphone audio; transcripts with speaker segments; message text for read-aloud | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | ElevenLabs Data Processing Addendum (8 April 2026); EU-US Data Privacy Framework (Eleven Labs Inc. is certified). ElevenLabs' terms do not allow special category or criminal-offence data (Art. 9 and 10 GDPR) ([DPA B.6](/en/data-processing-agreement/#sensitive-data)). |
+
+---
+
+## AI Training
+
+LogicNodes does not use Customer Content to train AI models. The table shows each provider's handling of traffic on LogicNodes' accounts.
+
+| Provider | Training prevention | Zero data retention |
 |---|---|---|
-| OpenAI | Training disabled via API agreement | ZDR available on Enterprise; enabled for LogicNodes-managed traffic |
-| Anthropic | Training disabled via API agreement | No training on API traffic by default |
-| Google Cloud | Training disabled via API agreement | Per-request opt-out available |
-| Google Cloud (Vertex AI, Claude) | No training on customer data (Google Cloud terms) | Request-response logging disabled; prompts are held in Google's prompt cache, in the EU, for at most one hour |
-| xAI | Training disabled via DPA | Per DPA |
+| OpenAI | Not used for training (OpenAI Services Agreement) | Enabled for LogicNodes: prompts and responses are not kept for abuse monitoring |
+| Anthropic (API) | Not used for training (Anthropic Commercial Terms) | Deleted within 30 days by default; zero data retention only by agreement |
+| Google (Gemini API) | Not used to improve Google's products on the paid tier, which LogicNodes uses | Prompts and responses kept up to 55 days for abuse monitoring |
+| Google Cloud (Vertex AI, Claude) | No training on customer data (Google Cloud terms) | Request-response logging off; prompts held in Google's prompt cache, in the EU, for at most one hour |
+| Brave (web search) | Queries used only for billing, troubleshooting and abuse prevention (Brave Search API privacy notice) | Not set: queries are kept up to 90 days; zero data retention is an Enterprise-plan option |
+| xAI | Not used for training (xAI Enterprise Terms) | Enabled for LogicNodes (required by xAI's DPA for personal data): content deleted within an hour |
+| Mistral AI | Not used for training (opt-out set in LogicNodes' account) | Inputs and outputs kept for 30 rolling days for abuse monitoring, unless zero data retention is activated (Mistral's privacy policy) |
+| ElevenLabs | Not used to improve ElevenLabs' services (opt-out set in LogicNodes' accounts) | Not set: no zero-retention option is set on our requests |
+
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| Microsoft (Azure OpenAI, EU) | Not used for training (Microsoft's product terms) | Abuse monitoring as set out in Microsoft's terms |
+-->
 
 ---
 
-## Sub-Processor of Sub-Processors
+## Sub-Processors of Sub-Processors
 
-Each sub-processor may use their own infrastructure providers to deliver their service. Known examples:
+Known infrastructure providers of our sub-processors:
 
 | Sub-Processor | Infrastructure | Purpose |
 |---|---|---|
 | Supabase | AWS (eu-central-1, Frankfurt) | Managed database and object storage |
 | Vercel | AWS, Google Cloud | Edge network and CDN delivery |
-| Hetzner | Own EU data centres (Falkenstein/Nuremberg) | Dedicated server infrastructure |
-| Mailgun | Various email delivery networks | Email routing and delivery |
+| Hetzner | Own data centres in Nuremberg (Germany) and Helsinki (Finland) | Dedicated servers and backup storage |
+| Mailgun | Google Cloud (EU hosting, Belgium); Mailgun Technologies, Inc. (USA: support and operations); Atlassian, Zendesk, Stripe | Hosting, support and billing for e-mail routing and delivery |
 
-These relationships are governed under each vendor's own DPA and are publicly documented on their trust and legal pages (see the appendix for links). The DPA between LogicNodes ApS and each sub-processor covers that sub-processor's use of its own sub-processors.
-
----
-
-## Data Location & Residency
-
-**Default Configuration:**
-- Primary data storage: **EU (AWS eu-central-1, Frankfurt via Supabase)**
-- Web hosting: **EU (Frankfurt via Vercel)**
-- Backend services: **EU (Falkenstein/Nuremberg via Hetzner)**
-- Email delivery: **EU/USA routing-dependent (via Mailgun)**
-
-**US Data Residency:**
-Available upon Partner request. Additional fees may apply. Contact kontakt@logicnodes.ai.
-
-**LLM Processing:**
-When partners configure LLM providers, data processing may occur in the provider's global infrastructure (typically USA for OpenAI, Anthropic, xAI; EU/Global for Google). Partners should review each provider's data residency options.
-
-**EU-only data processing:**
-When an organisation has activated EU-only data processing, all AI inference is restricted to models processed in the EU. No data is transferred to US-based providers in this configuration. Workspace administrators turn it on in the platform's settings, for the whole workspace or for one organisation, or contact kontakt@logicnodes.ai.
+The DPA between LogicNodes ApS and each sub-processor covers that sub-processor's use of its own sub-processors, which each vendor documents on the pages linked from its name above.
 
 ---
 
-## Security & Compliance
+## Review & Verification
 
-All sub-processors meet or exceed LogicNodes' security requirements, including GDPR compliance, appropriate transfer mechanisms (SCCs or adequacy decisions), and encryption in transit and at rest.
-
----
-
-## Review & Verification Process
-
-**Internal Governance:**
-- LogicNodes reviews and re-verifies all sub-processor DPAs **at least annually**
-- DPAs are re-reviewed whenever a vendor updates their legal terms
-- All DPAs are timestamped and archived in our internal legal repository
-- Security certifications (SOC 2, ISO 27001) are verified annually
-
-**Last Full Review:** April 2026
-**Next Scheduled Review:** October 2026
+LogicNodes reviews each sub-processor's DPA and security at least annually and whenever its terms change, against the requirements in [DPA B.12](/en/data-processing-agreement/#sub-processor-terms). **Last full review:** December 2026.
 
 ---
 
-## Notification of Changes
+## Changes {#changes}
 
-**7-Day Advance Notice:**
-LogicNodes ApS will update this page at least **7 days prior** to:
-- Adding a new sub-processor
-- Materially changing an existing sub-processor relationship
-- Changing data processing locations
+At least **14 days before** adding a sub-processor, materially changing one or changing where data is processed, LogicNodes ApS updates this page with the change and its effective date and e-mails the workspace admins and billing contact of every workspace. Acceptance, and closing the workspace, are set out in [DPA B.12](/en/data-processing-agreement/#sub-processor-terms). The full version history is in the public GitHub repository of this site.
 
-**Notification Method:**
-1. Update this page with the change and effective date
-2. Email notification to all active partners' security contacts
-3. Version history tracked via GitHub Pages commit log
-
-**Partner Objection Rights:**
-Partners may object to new sub-processors on reasonable data protection grounds by notifying LogicNodes within 7 days. See your Data Processing Agreement (DPA) for full details.
+| Date | Change |
+|---|---|
+| 2026-12-03 | Full rewrite; restructured. |
 
 ---
 
-## Related Documentation
+## Contact
 
-**Core Legal Documents:**
-- [Data Processing Agreement (DPA)](/en/data-processing-agreement/) – GDPR Art. 28 compliant processor agreement
-- [Responsible Disclosure Policy](/en/responsible-disclosure/) – Security vulnerability reporting
-- **Security Architecture** – Available on request (contact kontakt@logicnodes.ai)
+Questions about this list: legal@logicnodes.ai. All contacts and response times are on the [Support](/en/support/#contact) page.
 
-**Partner Resources:**
-- **Partner Documentation** – Integration guides and API documentation available on request at kontakt@logicnodes.ai
-- [Security Questionnaires](mailto:kontakt@logicnodes.ai) – Request completed security assessments
-
----
-
-## Contact Information
-
-**Privacy & Compliance:**
-- **Email:** kontakt@logicnodes.ai
-- **Response Time:** 5 business days
-
-**Security Team:**
-- **Email:** kontakt@logicnodes.ai
-- **PGP Key:** /en/pgp
-- **Response Time:** 24 hours for critical issues
-
-**Sales & Partnerships:**
-- **Email:** kontakt@logicnodes.ai
-- **Purpose:** DPA execution, custom agreements, US data residency requests
-
-**Mailing Address:**
-LogicNodes ApS
-Sletvej 2D
-8310 Tranbjerg
-Denmark
-CVR: DK45318362
-
----
-
-## Appendix: Sub-Processor Contact Information
-
-For direct inquiries to sub-processors regarding their data processing practices:
-
-| Sub-Processor | Privacy Contact | DPA Information |
-|---------------|-----------------|-----------------|
-| Supabase Inc. | privacy@supabase.com | [Supabase Trust Center](https://supabase.com/security) |
-| Vercel Inc. | privacy@vercel.com | [Vercel DPA](https://vercel.com/legal/dpa) |
-| Hetzner Online GmbH | datenschutz@hetzner.com | [Hetzner Privacy](https://www.hetzner.com/legal/privacy-policy/) |
-| Mailgun / Sinch | privacy@mailgun.com | [Mailgun Privacy](https://www.mailgun.com/legal/privacy-policy/) |
-| OpenAI LLC | privacy@openai.com | [OpenAI Privacy](https://openai.com/privacy/) |
-| Anthropic PBC | privacy@anthropic.com | [Anthropic Privacy](https://www.anthropic.com/legal/privacy) |
-| Google Cloud | cloud-privacy@google.com | [Google Cloud Privacy](https://cloud.google.com/privacy) |
-| xAI Corp. | privacy+enterprise@x.ai | [xAI Privacy](https://x.ai/privacy/) |
-| Mistral AI SAS | privacy@mistral.ai | [Mistral AI Privacy](https://mistral.ai/terms/#privacy-policy) |
-| Hugging Face, Inc. | privacy@huggingface.co | [Hugging Face Privacy](https://huggingface.co/privacy) |
-| ElevenLabs Inc. | legal@elevenlabs.io | [ElevenLabs Trust Center](https://compliance.elevenlabs.io/) |
-| Pyannote SAS | support@pyannote.ai | [PyAnnoteAI](https://pyannote.ai/) |
-
-**Note:** Contact information is provided for reference only. All sub-processor relationships are managed by LogicNodes ApS. Partners should direct all inquiries to kontakt@logicnodes.ai.
-
----
-
-**Version:** 1.4
-**Effective Date:** April 23, 2026
-**Last Updated:** December 1, 2026 (changes effective December 8, 2026)
-
-This sub-processor list is maintained as part of LogicNodes' GDPR compliance obligations under Article 28(3)(d).

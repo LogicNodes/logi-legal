@@ -1,14 +1,12 @@
 ---
 layout: legal
 title: Responsible Disclosure Policy
-last_updated: 2026-06-17
+last_updated: 2026-12-02
 lang: en
 lang_equivalent: /da/ansvarlig-offentliggorelse/
 ---
 
-# LogicNodes — Responsible Disclosure Policy
-
-**Effective Date:** November 3, 2025
+# Logi AI — Responsible Disclosure Policy
 
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
@@ -16,9 +14,7 @@ lang_equivalent: /da/ansvarlig-offentliggorelse/
 
 ## 1. Introduction
 
-LogicNodes is committed to protecting the security and privacy of our partners and their users. We welcome responsible disclosure of security vulnerabilities from the security research community.
-
-This policy defines what researchers may test, how to report findings, and how LogicNodes will respond. By submitting a report, you agree to the terms of this policy.
+LogicNodes ApS, which provides Logi AI, welcomes reports of security vulnerabilities. This policy sets out what you may test, how to report and how we respond. By submitting a report, you agree to it.
 
 ---
 
@@ -31,15 +27,19 @@ The following systems are authorized for security testing:
 | System | Target |
 |--------|--------|
 | Web Application | https://app.logicnodes.ai |
-| API | https://api.logicnodes.ai/api/v1/* |
-| Staging (on request) | https://staging.logicnodes.ai |
-| Demo accounts | Request via kontakt@logicnodes.ai |
+| API | https://api.logicnodes.ai |
+| Apps built on Logi AI | https://&lt;app id&gt;.logiusercontent.ai (only apps you built in your own account) |
+| Phone app | The Logi AI app, signed in to your own account |
+
+A vulnerability in a third-party dependency is in scope if it affects Logi AI; report it to us and to the upstream vendor.
 
 ### 2.2 Out-of-Scope Systems
 
 The following are **not authorized** for testing:
 
-- Third-party services (Supabase, AWS, Mailgun — report directly to them)
+- Third-party services (for example Supabase, Vercel, Hetzner, Mailgun, Stripe and the AI providers — report directly to them)
+- Customers' own domains connected to their apps or e-mail
+- Bank Connect itself and the banks' systems (report to your bank or to Bank Connect). The Bank Connect integration inside Logi AI is in scope, on your own organization and agreement only
 - Physical security (offices, data centers)
 - Social engineering (phishing, vishing, pretexting)
 - Denial of Service (DoS/DDoS)
@@ -50,46 +50,22 @@ The following are **not authorized** for testing:
 
 ## 3. Vulnerability Classification
 
-### 3.1 Critical
+### 3.1 Severity and Fix Targets
 
-- Authentication bypass — access systems without valid credentials
-- Cross-tenant data leak — access another organization's data
-- Remote Code Execution (RCE)
-- SQL injection with data access or modification
-- Exposure of API keys, signing secrets, or vault secrets
+| Severity | Examples | Fix target |
+|---|---|---|
+| Critical (P0) | Authentication bypass; access to another organization's data; remote code execution (RCE); SQL injection with data access or modification; exposure of API keys, signing secrets or vault secrets | Within 24 hours of confirmation |
+| High (P1) | Cross-site scripting (XSS: reflected, stored or DOM-based); CSRF on authenticated actions; IDOR bypassing authorization; SSRF; XXE | Within 7 days of confirmation |
+| Medium (P2) | Privilege escalation (e.g. member → admin); disclosure of sensitive information (stack traces, internal config); weak cryptography or short keys; session fixation or insecure session storage; subdomain takeover with demonstrated impact | Within 30 days |
+| Low (P3) | Missing security headers (HSTS, CSP, X-Frame-Options); clickjacking; open redirects; verbose errors exposing versions or paths; mixed content or insecure cookies | Within 90 days |
+| Informational | Version disclosure | Backlog |
 
-### 3.2 High
-
-- Cross-Site Scripting (XSS) — reflected, stored, or DOM-based
-- Cross-Site Request Forgery (CSRF) on authenticated actions
-- Insecure Direct Object References (IDOR) bypassing authorization
-- Server-Side Request Forgery (SSRF)
-- XML External Entity injection (XXE)
-
-### 3.3 Medium
-
-- Privilege escalation (e.g., member → admin)
-- Sensitive information disclosure (stack traces, internal config)
-- Weak cryptography or insufficient key lengths
-- Session fixation or insecure session storage
-- Subdomain takeover
-
-### 3.4 Low
-
-- Missing security headers (HSTS, CSP, X-Frame-Options)
-- Clickjacking
-- Open redirects
-- Verbose error messages exposing software versions or paths
-- Mixed content or insecure cookies
-
-### 3.5 Out-of-Scope Vulnerability Types
+### 3.2 Out-of-Scope Vulnerability Types
 
 The following will not be accepted as valid reports:
 
-- Denial of Service (DoS/DDoS)
+- The activities excluded in section 2.2 (DoS, social engineering, physical attacks)
 - Brute force attacks
-- Social engineering
-- Physical attacks
 - SPF/DKIM/DMARC misconfigurations (unless they lead to account compromise)
 - Rate limiting absence (unless it enables DoS or brute force)
 - Software version disclosure in headers (informational only)
@@ -111,7 +87,7 @@ The following will not be accepted as valid reports:
 
 - Access, modify, or delete other users' data
 - Perform DoS/DDoS attacks or load testing
-- Use automated scanners without prior approval
+- Use automated scanners without prior approval (ask at kontakt@logicnodes.ai)
 - Exploit vulnerabilities beyond proof-of-concept
 - Publicly disclose vulnerabilities before the 90-day embargo expires
 - Demand payment or issue ransom for a disclosure
@@ -122,14 +98,7 @@ The following will not be accepted as valid reports:
 
 ### 5.1 Contact
 
-| Channel | Details |
-|---------|---------|
-| Email | kontakt@logicnodes.ai |
-| PGP encryption (optional) | [/en/pgp](/en/pgp) |
-| Acknowledgment | Within 24 hours |
-| Initial assessment | Within 72 hours |
-
-PGP encryption is optional. Plain email is acceptable.
+Email **kontakt@logicnodes.ai**, encrypted with our [PGP key](/en/pgp/) if you wish; plain email is fine. Response times are in section 6.1, and our other contacts on the [Support](/en/support/#contact) page.
 
 ### 5.2 Report Format
 
@@ -150,7 +119,7 @@ PGP encryption is optional. Plain email is acceptable.
 
 ### 5.3 Anonymous Reporting
 
-Use ProtonMail or Tutanota for anonymous submission. Indicate in your report if you wish to remain anonymous and we will not publish your identity.
+You may report from an anonymous mailbox (such as Proton Mail or Tutanota). If you say in your report that you wish to remain anonymous, we will not publish your identity.
 
 ---
 
@@ -159,26 +128,13 @@ Use ProtonMail or Tutanota for anonymous submission. Indicate in your report if 
 ### 6.1 Timeline
 
 | Milestone | Target |
-|-----------|--------|
+|---|---|
 | Acknowledgment | Within 24 hours |
 | Severity assessment & validation | Within 72 hours |
-| Remediation (Critical) | Within 24 hours of confirmation |
-| Remediation (High) | Within 7 days of confirmation |
-| Remediation (Medium) | Within 30 days |
-| Remediation (Low) | Within 90 days |
-| Public disclosure | After remediation, by mutual agreement |
+| Fix | By severity (section 3.1) |
+| Public disclosure | After remediation, by mutual agreement (section 6.2) |
 
-### 6.2 Severity & Remediation Targets
-
-| Severity | Example | Fix Target |
-|----------|---------|------------|
-| Critical (P0) | RCE, auth bypass, cross-tenant leak | 24 hours |
-| High (P1) | Stored XSS, IDOR, SSRF | 7 days |
-| Medium (P2) | Reflected XSS, session issues | 30 days |
-| Low (P3) | Missing headers, verbose errors | 90 days |
-| Informational | Version disclosure | Backlog |
-
-### 6.3 Communication
+### 6.2 Communication
 
 During investigation we will provide weekly progress updates on Critical and High findings. After remediation we will notify you, offer an optional re-test window, and coordinate public disclosure.
 
@@ -196,7 +152,7 @@ During investigation we will provide weekly progress updates on Critical and Hig
 
 Researchers who report valid, in-scope vulnerabilities are listed below (with permission). We publish name or handle, severity, and month/year — never exploit details.
 
-To opt out, indicate in your report that you prefer to remain anonymous.
+Anonymous reporters are not listed (section 5.3). A duplicate report is acknowledged but gets no additional credit.
 
 | Researcher | Handle | Severity | Month |
 |------------|--------|----------|-------|
@@ -206,18 +162,7 @@ To opt out, indicate in your report that you prefer to remain anonymous.
 
 ### 7.2 Bug Bounty Program
 
-**Current status:** No bug bounty program. Planned launch: **Q2 2027**, subject to revenue milestones.
-
-**Planned structure:**
-- Platform: HackerOne or Bugcrowd
-- Rewards: $500–$5,000 depending on severity
-
-**Until launch, we offer:**
-- Public acknowledgment in the Hall of Fame (with permission)
-- Direct communication with the engineering team
-- Priority handling for severe reports
-
-For exceptional findings (0-day, Critical severity), contact kontakt@logicnodes.ai to discuss recognition.
+There is no bug bounty program yet. One is planned, on HackerOne or Bugcrowd with rewards of $500–$5,000 depending on severity, subject to revenue milestones. Until then we offer the Hall of Fame, direct communication with the engineering team and priority handling for severe reports; for exceptional findings (0-day, Critical) write to us to discuss recognition.
 
 ---
 
@@ -225,23 +170,17 @@ For exceptional findings (0-day, Critical severity), contact kontakt@logicnodes.
 
 LogicNodes will not initiate legal action against researchers who:
 
-1. Comply with this policy (testing rules, disclosure timeline)
+1. Comply with this policy, including the testing rules (section 4) and the embargo (section 6.2)
 2. Make a good-faith effort to avoid harm (no data theft, DoS, privacy violations)
-3. Report vulnerabilities promptly (within 24 hours of discovery)
-4. Do not publicly disclose before the 90-day embargo or mutual agreement
 
 **What safe harbor covers:**
 - Accessing in-scope systems for testing purposes
 - Creating test accounts for vulnerability research
 - Viewing your own data or publicly accessible data
 
-**What safe harbor does not cover:**
-- Accessing other users' data (even if technically possible)
-- Causing damage or disruption (DoS, data deletion)
-- Violating third-party terms of service (Supabase, AWS)
-- Using vulnerabilities for personal gain
+It does not cover breaking the testing rules (section 4), violating third-party terms of service (for example Supabase, Vercel, Stripe) or using vulnerabilities for personal gain.
 
-This safe harbor does not grant permission to violate third-party terms of service. You are responsible for compliance with all applicable laws.
+You are responsible for compliance with all applicable laws.
 
 ---
 
@@ -261,62 +200,10 @@ The following are not eligible to participate:
 
 ---
 
-## 11. Known Limitations
+## 11. Policy Updates
 
-| Item | Status |
-|------|--------|
-| Bug bounty program | Not yet active — planned Q2 2027 |
-| SOC 2 certification | In progress — targeted 2026/2027 |
-| Forced logout | Not yet available — sessions expire after 1 hour |
+LogicNodes may update this policy. Material changes are announced on this page at least 14 days before they take effect, and by email to past reporters. Minor changes take effect when posted and are reflected in the "Last Updated" date. Existing reports are governed by the policy version in effect at the time of submission.
 
 ---
-
-## 12. Frequently Asked Questions
-
-**Do you have a bug bounty program?**
-Not yet. Planned for Q2 2027 on HackerOne or Bugcrowd. Currently we offer public acknowledgment.
-
-**Can I use automated scanners?**
-Request permission first at kontakt@logicnodes.ai. Scanners may trigger rate limits or DoS protections.
-
-**Can I test on production systems?**
-Yes, but only on your own accounts. Request test accounts via kontakt@logicnodes.ai for safer testing.
-
-**Can I disclose before 90 days?**
-Only with mutual agreement. We prefer coordinated disclosure.
-
-**Is subdomain takeover in scope?**
-Yes, if you can demonstrate impact (e.g., phishing, cookie theft).
-
-**Are third-party dependencies in scope?**
-Yes, if the vulnerability affects LogicNodes. Report to us and to the upstream vendor.
-
-**What if my report is a duplicate?**
-We will notify you. Duplicates receive acknowledgment but not additional Hall of Fame credit.
-
-**When will bug bounty launch?**
-Estimated Q2 2027, subject to revenue milestones.
-
----
-
-## 13. Contact
-
-| Purpose | Contact |
-|---------|---------|
-| Security reports | kontakt@logicnodes.ai |
-| PGP key | [/en/pgp](/en/pgp) |
-| Safe harbor / legal questions | kontakt@logicnodes.ai |
-| General inquiries | kontakt@logicnodes.ai |
-
-Response time: within 24 hours for security reports.
-
----
-
-## 14. Policy Updates
-
-LogicNodes may update this policy at any time. Material changes will be announced via blog post and email to past reporters. Minor changes are reflected in the "Last Updated" date. Policy changes take effect immediately upon posting. Existing reports are governed by the policy version in effect at the time of submission.
-
----
-
 
 LogicNodes ApS · Sletvej 2D, 8310 Tranbjerg, Denmark · CVR: DK45318362

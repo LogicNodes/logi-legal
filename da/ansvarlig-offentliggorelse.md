@@ -1,24 +1,21 @@
 ---
 layout: legal
 title: Politik for Ansvarlig Offentliggørelse
-last_updated: 2026-06-17
+last_updated: 2026-12-02
 lang: da
 lang_equivalent: /en/responsible-disclosure/
 ---
 
-# LogicNodes — Politik for Ansvarlig Offentliggørelse
+# Logi AI — Politik for ansvarlig offentliggørelse
 
-**Ikrafttrædelsesdato:** 3. november 2025
 
-<p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
+<p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%-d. %B %Y" }}</p>
 
 ---
 
 ## 1. Introduktion
 
-LogicNodes er forpligtet til at beskytte sikkerheden og privatlivet for vores partnere og deres brugere. Vi byder velkomne til ansvarlig offentliggørelse af sikkerhedssårbarheder fra sikkerhedsforskningssamfundet.
-
-Denne politik definerer hvad forskere må teste, hvordan fund rapporteres, og hvordan LogicNodes reagerer. Ved at indsende en rapport accepterer du vilkårene i denne politik.
+LogicNodes ApS, som leverer Logi AI, tager gerne imod rapporter om sikkerhedssårbarheder. Politikken fastlægger, hvad du må teste, hvordan du rapporterer, og hvordan vi reagerer. Ved at indsende en rapport accepterer du den.
 
 ---
 
@@ -31,15 +28,19 @@ Følgende systemer er autoriseret til sikkerhedstest:
 | System | Adresse |
 |--------|---------|
 | Webapplikation | https://app.logicnodes.ai |
-| API | https://api.logicnodes.ai/api/v1/* |
-| Staging (på anmodning) | https://staging.logicnodes.ai |
-| Demo-konti | Anmod via kontakt@logicnodes.ai |
+| API | https://api.logicnodes.ai |
+| Apps bygget på Logi AI | https://&lt;app-id&gt;.logiusercontent.ai (kun apps, du selv har bygget på din egen konto) |
+| Telefonapp | Logi AI-appen, logget ind på din egen konto |
+
+En sårbarhed i en tredjeparts-afhængighed er omfattet, hvis den påvirker Logi AI; rapportér den til os og til den pågældende leverandør.
 
 ### 2.2 Systemer uden for anvendelsesområdet
 
 Følgende er **ikke autoriseret** til test:
 
-- Tredjepartstjenester (Supabase, AWS, Mailgun — rapporter direkte til dem)
+- Tredjepartstjenester (for eksempel Supabase, Vercel, Hetzner, Mailgun, Stripe og AI-udbyderne — rapporter direkte til dem)
+- Kunders egne domæner, der er koblet til deres apps eller e-mail
+- Bank Connect selv og bankernes systemer (rapportér til din bank eller til Bank Connect). Bank Connect-integrationen i Logi AI er omfattet, men kun på din egen organisation og aftale
 - Fysisk sikkerhed (kontorer, datacentre)
 - Social engineering (phishing, vishing, pretexting)
 - Denial of Service (DoS/DDoS)
@@ -50,46 +51,22 @@ Følgende er **ikke autoriseret** til test:
 
 ## 3. Klassificering af sårbarheder
 
-### 3.1 Kritisk
+### 3.1 Sværhedsgrad og mål for afhjælpning
 
-- Authentication bypass — adgang til systemer uden gyldige legitimationsoplysninger
-- Cross-tenant datalækage — adgang til en anden organisations data
-- Remote Code Execution (RCE)
-- SQL-injektion med dataadgang eller -ændring
-- Eksponering af API-nøgler, signeringssecrets eller vault-secrets
+| Sværhedsgrad | Eksempler | Mål for afhjælpning |
+|---|---|---|
+| Kritisk (P0) | Authentication bypass; adgang til en anden organisations data; remote code execution (RCE); SQL-injektion med dataadgang eller -ændring; eksponering af API-nøgler, signeringssecrets eller vault-secrets | Inden for 24 timer efter bekræftelse |
+| Høj (P1) | Cross-site scripting (XSS: reflected, stored eller DOM-based); CSRF på autentificerede handlinger; IDOR, der omgår autorisation; SSRF; XXE | Inden for 7 dage efter bekræftelse |
+| Mellem (P2) | Privilege escalation (f.eks. medlem → admin); eksponering af følsomme oplysninger (stack traces, intern konfiguration); svag kryptografi eller korte nøgler; session fixation eller usikker sessionsopbevaring; subdomain takeover med påvist konsekvens | Inden for 30 dage |
+| Lav (P3) | Manglende sikkerhedsheadere (HSTS, CSP, X-Frame-Options); clickjacking; åbne omdirigeringer; verbøse fejlmeddelelser, der afslører versioner eller stier; blandet indhold eller usikre cookies | Inden for 90 dage |
+| Informativ | Versionsoffentliggørelse | Backlog |
 
-### 3.2 Høj
-
-- Cross-Site Scripting (XSS) — reflected, stored eller DOM-based
-- Cross-Site Request Forgery (CSRF) på autentificerede handlinger
-- Insecure Direct Object References (IDOR) der omgår autorisation
-- Server-Side Request Forgery (SSRF)
-- XML External Entity-injektion (XXE)
-
-### 3.3 Mellem
-
-- Privilege escalation (f.eks. medlem → admin)
-- Følsom informationseksponering (stack traces, intern konfiguration)
-- Svag kryptografi eller utilstrækkelige nøglelængder
-- Session fixation eller usikker sessionopbevaring
-- Subdomain takeover
-
-### 3.4 Lav
-
-- Manglende sikkerhedsheadere (HSTS, CSP, X-Frame-Options)
-- Clickjacking
-- Åbne omdirigeringer
-- Verbøse fejlmeddelelser der afslører softwareversioner eller stier
-- Blandet indhold eller usikre cookies
-
-### 3.5 Sårbarheder uden for anvendelsesområdet
+### 3.2 Sårbarheder uden for anvendelsesområdet
 
 Følgende accepteres ikke som gyldige rapporter:
 
-- Denial of Service (DoS/DDoS)
+- De aktiviteter, der er udelukket i afsnit 2.2 (DoS, social engineering, fysiske angreb)
 - Brute force-angreb
-- Social engineering
-- Fysiske angreb
 - SPF/DKIM/DMARC-fejlkonfigurationer (medmindre de fører til kontokompromittering)
 - Fravær af rate limiting (medmindre det muliggør DoS eller brute force)
 - Softwareversion i headers (kun informativt)
@@ -111,7 +88,7 @@ Følgende accepteres ikke som gyldige rapporter:
 
 - Tilgå, ændre eller slette andre brugeres data
 - Udføre DoS/DDoS-angreb eller belastningstest
-- Bruge automatiserede scannere uden forudgående godkendelse
+- Bruge automatiserede scannere uden forudgående godkendelse (spørg på kontakt@logicnodes.ai)
 - Udnytte sårbarheder ud over proof-of-concept
 - Offentliggøre sårbarheder før 90-dages embargoens udløb
 - Kræve betaling eller løsesum for en offentliggørelse
@@ -122,14 +99,7 @@ Følgende accepteres ikke som gyldige rapporter:
 
 ### 5.1 Kontakt
 
-| Kanal | Detaljer |
-|-------|---------|
-| Email | kontakt@logicnodes.ai |
-| PGP-kryptering (valgfrit) | [/da/pgp](/da/pgp) |
-| Bekræftelse | Inden for 24 timer |
-| Indledende vurdering | Inden for 72 timer |
-
-PGP-kryptering er valgfrit. Almindelig email er acceptabel.
+Skriv til **kontakt@logicnodes.ai**, gerne krypteret med vores [PGP-nøgle](/da/pgp/); almindelig e-mail er også fint. Svartiderne står i afsnit 6.1 og vores øvrige kontakter på siden [Support](/da/support/#contact).
 
 ### 5.2 Rapportformat
 
@@ -150,7 +120,7 @@ PGP-kryptering er valgfrit. Almindelig email er acceptabel.
 
 ### 5.3 Anonym rapportering
 
-Brug ProtonMail eller Tutanota til anonym indsendelse. Angiv i rapporten hvis du ønsker at forblive anonym — vi offentliggør ikke din identitet.
+Du kan rapportere fra en anonym postkasse (for eksempel Proton Mail eller Tutanota). Skriver du i rapporten, at du ønsker at forblive anonym, offentliggør vi ikke din identitet.
 
 ---
 
@@ -159,26 +129,13 @@ Brug ProtonMail eller Tutanota til anonym indsendelse. Angiv i rapporten hvis du
 ### 6.1 Tidslinje
 
 | Milepæl | Mål |
-|---------|-----|
+|---|---|
 | Bekræftelse | Inden for 24 timer |
 | Sværhedsgrads-vurdering og validering | Inden for 72 timer |
-| Afhjælpning (Kritisk) | Inden for 24 timer efter bekræftelse |
-| Afhjælpning (Høj) | Inden for 7 dage efter bekræftelse |
-| Afhjælpning (Mellem) | Inden for 30 dage |
-| Afhjælpning (Lav) | Inden for 90 dage |
-| Offentlig offentliggørelse | Efter afhjælpning, ved gensidig aftale |
+| Afhjælpning | Efter sværhedsgrad (afsnit 3.1) |
+| Offentlig offentliggørelse | Efter afhjælpning, ved gensidig aftale (afsnit 6.2) |
 
-### 6.2 Sværhedsgrad og afhjælpningsmål
-
-| Sværhedsgrad | Eksempel | Fix-mål |
-|--------------|---------|---------|
-| Kritisk (P0) | RCE, auth bypass, cross-tenant lækage | 24 timer |
-| Høj (P1) | Stored XSS, IDOR, SSRF | 7 dage |
-| Mellem (P2) | Reflected XSS, sessionsproblemer | 30 dage |
-| Lav (P3) | Manglende headers, verbøse fejl | 90 dage |
-| Informativ | Versionsoffentliggørelse | Backlog |
-
-### 6.3 Kommunikation
+### 6.2 Kommunikation
 
 Under undersøgelse giver vi ugentlige statusopdateringer på Kritiske og Høje fund. Efter afhjælpning underretter vi dig, tilbyder et valgfrit gen-testvindue og koordinerer offentlig offentliggørelse.
 
@@ -196,7 +153,7 @@ Under undersøgelse giver vi ugentlige statusopdateringer på Kritiske og Høje 
 
 Forskere der rapporterer gyldige, in-scope sårbarheder er listet nedenfor (med tilladelse). Vi offentliggør navn eller handle, sværhedsgrad og måned/år — aldrig exploit-detaljer.
 
-Angiv i din rapport hvis du ønsker at forblive anonym.
+Anonyme rapportører listes ikke (afsnit 5.3). En dubleret rapport bekræftes, men giver ikke yderligere kredit.
 
 | Forsker | Handle | Sværhedsgrad | Måned |
 |---------|--------|-------------|-------|
@@ -206,18 +163,7 @@ Angiv i din rapport hvis du ønsker at forblive anonym.
 
 ### 7.2 Bug bounty-program
 
-**Aktuel status:** Intet bug bounty-program. Planlagt lancering: **Q2 2027**, afhængig af indtægtsmilepæle.
-
-**Planlagt struktur:**
-- Platform: HackerOne eller Bugcrowd
-- Belønninger: $500–$5.000 afhængig af sværhedsgrad
-
-**Indtil lancering tilbyder vi:**
-- Offentlig anerkendelse i Hall of Fame (med tilladelse)
-- Direkte kommunikation med ingeniørteamet
-- Prioriteret håndtering af alvorlige rapporter
-
-For ekstraordinære fund (0-day, Kritisk sværhedsgrad) kan du kontakte kontakt@logicnodes.ai for at drøfte anerkendelse.
+Der er endnu intet bug bounty-program. Et er planlagt på HackerOne eller Bugcrowd med belønninger på $500–$5.000 afhængigt af sværhedsgrad; det afhænger af indtægtsmilepæle. Indtil da tilbyder vi Hall of Fame, direkte kommunikation med ingeniørteamet og prioriteret håndtering af alvorlige rapporter; ved ekstraordinære fund (0-day, Kritisk) kan du skrive til os for at drøfte anerkendelse.
 
 ---
 
@@ -225,23 +171,17 @@ For ekstraordinære fund (0-day, Kritisk sværhedsgrad) kan du kontakte kontakt@
 
 LogicNodes vil ikke indlede retssag mod forskere der:
 
-1. Overholder denne politik (testregler, offentliggørelsestidslinje)
+1. Overholder denne politik, herunder testreglerne (afsnit 4) og embargoen (afsnit 6.2)
 2. Gør en god-faith indsats for at undgå skade (ingen datatyveri, DoS, privatlivskrænkelser)
-3. Rapporterer sårbarheder hurtigt (inden for 24 timer efter opdagelse)
-4. Ikke offentliggør før 90-dages embargoen eller gensidig aftale
 
 **Hvad safe harbor dækker:**
 - Adgang til in-scope systemer til testformål
 - Oprettelse af testkonti til sårbarheds-forskning
 - Visning af egne data eller offentligt tilgængelige data
 
-**Hvad safe harbor ikke dækker:**
-- Adgang til andre brugeres data (selv hvis det teknisk er muligt)
-- Forårsage skade eller forstyrrelser (DoS, datasletning)
-- Overtræde tredjeparters servicevilkår (Supabase, AWS)
-- Udnytte sårbarheder til personlig vinding
+Den dækker ikke brud på testreglerne (afsnit 4), overtrædelse af tredjeparters servicevilkår (for eksempel Supabase, Vercel, Stripe) eller udnyttelse af sårbarheder til personlig vinding.
 
-Dette safe harbor giver ikke tilladelse til at overtræde tredjeparters servicevilkår. Du er ansvarlig for overholdelse af alle gældende love.
+Du er ansvarlig for overholdelse af alle gældende love.
 
 ---
 
@@ -261,62 +201,10 @@ Følgende er ikke berettiget til at deltage:
 
 ---
 
-## 11. Kendte begrænsninger
+## 11. Politikopdateringer
 
-| Emne | Status |
-|------|--------|
-| Bug bounty-program | Ikke aktivt endnu — planlagt Q2 2027 |
-| SOC 2-certificering | Under udvikling — målrettet 2026/2027 |
-| Tvunget logout | Ikke tilgængeligt endnu — session tokens udløber efter 1 time |
+LogicNodes kan opdatere denne politik. Væsentlige ændringer annonceres på denne side mindst 14 dage, før de træder i kraft, og pr. e-mail til tidligere rapportører. Mindre ændringer træder i kraft ved offentliggørelse og afspejles i datoen "Senest opdateret". Eksisterende rapporter er underlagt den politikversion der var gældende på tidspunktet for indsendelse.
 
 ---
-
-## 12. Ofte stillede spørgsmål
-
-**Har I et bug bounty-program?**
-Ikke endnu. Planlagt til Q2 2027 på HackerOne eller Bugcrowd. Vi tilbyder i øjeblikket offentlig anerkendelse.
-
-**Kan jeg bruge automatiserede scannere?**
-Anmod om tilladelse først via kontakt@logicnodes.ai. Scannere kan udløse rate limits eller DoS-beskyttelser.
-
-**Kan jeg teste på produktionssystemer?**
-Ja, men kun på egne konti. Anmod om testkonti via kontakt@logicnodes.ai for sikrere test.
-
-**Kan jeg offentliggøre før 90 dage?**
-Kun ved gensidig aftale. Vi foretrækker koordineret offentliggørelse.
-
-**Er subdomain takeover inden for anvendelsesområdet?**
-Ja, hvis du kan demonstrere konsekvens (f.eks. phishing, cookie-tyveri).
-
-**Er tredjeparts-afhængigheder inden for anvendelsesområdet?**
-Ja, hvis sårbarheden påvirker LogicNodes. Rapporter til os og til den pågældende leverandør.
-
-**Hvad hvis min rapport er en duplikat?**
-Vi underretter dig. Duplikater modtager anerkendelse men ikke yderligere Hall of Fame-kredit.
-
-**Hvornår lanceres bug bounty?**
-Estimeret Q2 2027, afhængig af indtægtsmilepæle.
-
----
-
-## 13. Kontakt
-
-| Formål | Kontakt |
-|--------|---------|
-| Sikkerhedsrapporter | kontakt@logicnodes.ai |
-| PGP-nøgle | [/da/pgp](/da/pgp) |
-| Safe harbor / juridiske spørgsmål | kontakt@logicnodes.ai |
-| Generelle henvendelser | kontakt@logicnodes.ai |
-
-Svartid: inden for 24 timer for sikkerhedsrapporter.
-
----
-
-## 14. Politikopdateringer
-
-LogicNodes kan opdatere denne politik når som helst. Væsentlige ændringer annonceres via blog post og email til tidligere rapportører. Mindre ændringer afspejles i datoen "Senest opdateret". Ændringer træder i kraft øjeblikkeligt ved offentliggørelse. Eksisterende rapporter er underlagt den politikversion der var gældende på tidspunktet for indsendelse.
-
----
-
 
 LogicNodes ApS · Sletvej 2D, 8310 Tranbjerg, Danmark · CVR: DK45318362

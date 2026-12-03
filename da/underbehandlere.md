@@ -1,224 +1,128 @@
 ---
 layout: legal
-title: Underbehandlere
+title: Underdatabehandlere
 lang: da
 lang_equivalent: /en/subprocessors
-last_updated: 2026-12-01
-description: "Komplet liste over tredjepartsunderbehandlere engageret af LogicNodes ApS til servicelevering. GDPR-kompatibel notifikationsside."
+last_updated: 2026-12-02
+description: "Komplet liste over tredjepartsunderdatabehandlere, som LogicNodes ApS anvender til at levere Logi AI. GDPR-notifikationsside."
 ---
 
-# LogicNodes – Autoriserede Underbehandlere
+# Logi AI – godkendte underdatabehandlere
 
-**Ikrafttrædelsesdato:** 23. april 2026
 <p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-Denne side viser alle tredjepartsunderbehandlere engageret af **LogicNodes ApS** (CVR: DK45318362) i forbindelse med levering af LogicNodes-platformen og relaterede services.
+Dette er den aktuelle liste over de underdatabehandlere, som **LogicNodes ApS** (CVR: DK45318362) anvender til at levere Logi AI, og som bilag IV til [databehandleraftalen](/da/databehandleraftale/#annex-iv) henviser til. Den aftalte liste er bilag IV, som opdateret ved varsel efter [Ændringer](#changes); er denne side og databehandleraftalen ikke enige, går databehandleraftalen forud.
 
-Alle underbehandlere er bundet af en gyldig **Databehandleraftale (DPA)** med passende GDPR-sikkerhedsforanstaltninger (f.eks. standardkontraktbestemmelser, SOC 2, ISO 27001).
+Alle underdatabehandlere er bundet af databehandlingsvilkår med GDPR-garantier; navnet linker til dem, og kopier kan udleveres på anmodning. Reglerne for overførsler står i [databehandleraftalen B.13](/da/databehandleraftale/#transfer-terms).
 
-Kopier af alle underskrevne eller klikbaserede DPA'er opbevares internt og kan udleveres til partnere på anmodning.
-
----
-
-## Primære Underbehandlere
-
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
-
-### Hvad hver underbehandler bruges til
-
-| Underbehandler | Service |
-|---|---|
-| **Supabase** | Database, brugergodkendelse og fillagring |
-| **Vercel** | Hosting af webapplikation og edge-levering |
-| **Hetzner** | Hosting af backend-API |
-| **Mailgun** | Transaktionel e-maillevering |
-| **ElevenLabs** | Tale-til-tekst transskription; valgfri oplæsning af agentbeskeder (tekst-til-tale) |
-| **Pyannote** | Talaridentifikation (valgfrit; involverer biometriske data — GDPR Art. 9) |
-| **OpenAI / Anthropic / Google / xAI** | AI-sprogmodelsinferens |
-| **Mistral AI** | AI-sprogmodelsinferens — kun ved databehandling udelukkende inden for EU (Frankrig) |
-| **Hugging Face, Inc.** | AI-modelhosting og inferens |
-| **Google Cloud (Vertex AI)** | AI-sprogmodelsinferens: Anthropics Claude-modeller, leveret og drevet af Google — kun ved databehandling udelukkende inden for EU (Google Clouds EU-multiregion) |
-
-ElevenLabs og Pyannote engageres kun, når funktionerne til taletranskription, talaridentifikation eller beskedoplæsning anvendes. De anvendes ikke ved almindelige agentkørsler. Ved beskedoplæsning sendes kun beskedteksten — ikke lyd — til ElevenLabs, og lyden gemmes ikke af LogicNodes.
-
-> **Databehandling udelukkende inden for EU:** Når en organisation har aktiveret databehandling udelukkende inden for EU (jf. DPA §2.4), håndteres al AI-inferens udelukkende af modeller, der behandles i EU: Anthropics Claude-modeller via Google Cloud Vertex AI (Google Clouds EU-multiregion; Google opbevarer og behandler data dér, og Anthropic modtager dem ikke), Mistral AI (Frankrig), Google Cloud Gemini (EU-region) eller Microsoft Azure OpenAI Service (EU-region). ElevenLabs-transskription og tekst-til-tale-oplæsning af beskeder er ikke tilgængelig i denne konfiguration. Data overføres ikke til US-baserede LLM-udbydere.
->
-> **Ændring gældende fra 8. december 2026:** Claude under databehandling udelukkende inden for EU flytter fra Amazon Web Services (Bedrock, Frankfurt) til Google Cloud Vertex AI (EU-multiregion), og Amazon Web Services (Bedrock) er ikke længere underbehandler. Google Cloud er allerede underbehandler; behandlingen forbliver i EU.
+Kun de tjenester, der står her, er LogicNodes' underdatabehandlere. Tjenester, som Kunden forbinder (integrationer, banker, workspacets egne AI-konti, eksterne AI-assistenter), behandler data under Kundens egen aftale med dem og er ikke LogicNodes' underdatabehandlere ([databehandleraftalen B.8](/da/databehandleraftale/#integrations)).
 
 ---
 
-## LLM-udbyderes Datahåndtering
+## Hvor behandlingen sker {#where-processing-happens}
 
-**Standardkonfiguration:**
-Som standard leverer LogicNodes API-nøgler til LLM-services (OpenAI, Anthropic, Google, xAI). I denne konfiguration:
-- LogicNodes er **Databehandler** (på vegne af Partner, den Dataansvarlige)
-- LLM-udbydere er **Underbehandlere** af LogicNodes
-- LogicNodes opretholder DPA'er med alle LLM-udbydere
-- LogicNodes deaktiverer udbyderbaseret træning og lagring, hvor det er muligt at konfigurere
-- Al databehandling er dækket under LogicNodes' DPA med Partneren
+**Som standard (standardbehandling) går samtaleindhold til Claude via Google Cloud Vertex AI i EU**, og Logi AI's data opbevares i EU, hos underdatabehandlerne i den første tabel. Nogle udbydere, der hoster i EU, er amerikanskejede eller yder support fra USA; hver række nævner sit overførselsgrundlag. Push-beskeder til telefonappen går gennem Apple og Google i USA, som under begge indstillinger kun modtager push-tokenet og en fast tekst, aldrig navne, organisationens navn, titler på godkendelser eller indhold.
 
-**Valgfrit: Partner-leverede API-nøgler**
-Partnere kan vælge at levere egne API-nøgler til LLM-services. I denne konfiguration:
-- Partneren indgår direkte aftale med LLM-udbyderen
-- LLM-udbyderen bliver Partnerens **Direkte Databehandler** (ikke LogicNodes' underbehandler)
-- Partneren er ansvarlig for sin egen DPA med LLM-udbyderen
-- Partnere bør gennemgå LLM-udbydernes privatlivspolitikker og håndhæve indstillinger om ingen træning og ingen lagring
-- LogicNodes er ikke ansvarlig for LLM-udbyderes datahåndtering i denne konfiguration
+**Under standardbehandling er valgene i den anden tabel også tilgængelige:** websøgning (Brave, USA) og stemmefunktionerne (ElevenLabs: transskription, livediktering og oplæsning) er slået til som standard, og en workspace-admin kan slå dem fra i workspacets indstillinger; og Kunden kan vælge en AI-udbyder uden for EU (Anthropics eget API, OpenAI, Gemini API, xAI). Brugen af disse valg er Kundens dokumenterede instruks om at bruge disse underdatabehandlere, hver gang nogen i workspacet bruger en af dem, og om at overføre data til dem. Kunden har ansvaret for at holde særlige kategorier af personoplysninger og oplysninger om strafbare forhold ude af dem (se nedenfor) og for ikke at sende dokumenter eller personoplysninger, som den valgte udbyders vilkår ikke tillader, og Kunden accepterer, at data kan blive behandlet i USA efter EU-US Data Privacy Framework eller SCC ([databehandleraftalen B.5](/da/databehandleraftale/#processing-modes)).
 
-**Partnerkontrol:**
-Partnere kan specificere hvilke LLM-udbydere der anvendes. Denne fleksibilitet giver Partnere mulighed for at:
-- Anvende LogicNodes-administrerede nøgler (standard, dækket under denne underbehandlerliste)
-- Levere egne nøgler (Partnerens direkte relation til LLM-udbyderen)
-- Deaktivere specifikke LLM-udbydere
-- Udelukkende anvende EU-baserede udbydere (f.eks. Google Cloud EU-regioner)
+**EU-behandling.** En workspace-admin kan slå **EU-behandling** til for workspacet eller for én organisation i platformens indstillinger eller ved at skrive til kontakt@logicnodes.ai fra sin egen adresse (som kan slå den til, men aldrig fra). Den gælder for en organisation, når enten workspacet eller organisationen selv er sat til det, så et workspace med standardbehandling kan holde enkelte organisationer på EU-behandling, men aldrig omvendt. Under EU-behandling:
 
-### Forbud mod AI-træning
+- bruges kun AI-udbyderne i EU i den første tabel: EU-modellerne er Claude Haiku, Sonnet og Opus via Google Cloud Vertex AI (EU-multiregion) samt Mistral Small og Mistral Medium via Mistral AI (Frankrig)<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->; et modelkald uden EU-rute afvises, det flyttes aldrig uden for EU; en samtale, der læser en anden organisations indhold under EU-behandling, kører på en EU-rute;
+- bruges workspacets egne AI-konti ([databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms)) kun, hvor kontoen er sat til en EU-region;
+- afvises eksterne AI-assistenter, der forbinder sig til Logi AI (f.eks. Claude.ai eller ChatGPT);
+- er websøgning og stemmefunktionerne slået fra.
 
-Ingen underdatabehandler engageret af LogicNodes må anvende kundeindhold, output eller data afledt heraf til træning, finjustering, benchmarking eller evaluering af AI- eller maskinlæringsmodeller. Hvor LLM-udbydere tilbyder nul-datalagring (ZDR) eller tilsvarende funktioner uden træning, aktiverer LogicNodes disse indstillinger.
+**Særlige kategorier af personoplysninger og oplysninger om strafbare forhold (GDPR art. 9 og 10) hører kun hjemme i organisationer med EU-behandling og aldrig i e-mail gennem Logi AI** ([databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)): send dem aldrig gennem valgene i den anden tabel. E-mail går gennem Mailgun, som yder support fra USA, så den er ikke omfattet af løftet om EU-behandling for sådanne data. Især **tillader ElevenLabs' vilkår ikke sådanne data**: optag, dikter eller få ikke indhold med sådanne data læst op. Som ved enhver websøgning skal de personer, der bruger websøgning, holde følsomme oplysninger og særlige kategorier af personoplysninger ude af søgeforespørgsler; det er Kundens ansvar. LogicNodes kontrollerer ikke indholdet, så det er Kunden, der skal overholde reglerne.
+
+### Bruges under begge indstillinger (EU/EØS, undtagen push-beskeder) {#eu-processing}
+
+| Underdatabehandler (enhed) | Formål | Personoplysninger | Placering | Overførselsgrundlag |
+|---|---|---|---|---|
+| [**Supabase Inc.**](https://supabase.com/security) | Database, login og fillagring (optagelser, vedhæftede filer, eksporter) | Alle personoplysninger på platformen | EU (AWS eu-central-1, Frankfurt, Tyskland); selskabet har hjemsted uden for EØS | GDPR DPA, SCC (EU 2021/914) |
+| [**Vercel Inc.**](https://vercel.com/legal/dpa) | Hosting og edge-levering af webappen (app.logicnodes.ai) og de apps, kunderne bygger; Vercel Web Analytics og Speed Insights (sidevisninger og sidehastighed) | Tekniske data og sessionsdata: IP-adresse, forespørgselsdata, sidevisninger | EU (funktioner i Frankfurt, Tyskland); globalt edge-netværk | Vercels databehandleraftale (LogicNodes er på Vercels Pro-plan, som den dækker); EU-US Data Privacy Framework (Vercel Inc. er certificeret) |
+| [**Hetzner Online GmbH**](https://www.hetzner.com/AV/DPA_en.pdf) | Backend-servere; backupserver og Storage Box (natlige krypterede sikkerhedskopier af databasen); byggeservere | Alle personoplysninger på platformen | Nürnberg, Tyskland (produktion); Helsinki, Finland (backup); Tyskland eller Finland (byggeservere) | GDPR DPA (EU-enhed, ingen overførsel til tredjelande) |
+| [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (del af Sinch AB) | Al e-mail til og fra platformen: platformsmails (login-mails, meddelelser fra Indbakken, invitationer, fakturering); agenters udgående e-mail; indgående e-mail til agentadresser og kunders egne maildomæner, som sendes videre til platformen (e-mail til kunders egne domæner opbevares desuden hos Mailgun i op til 3 dage); login-koder til apps; leveringshændelser (leveret, fejlet, klage, afmeldt) | E-mailadresser, navne, beskedindhold og vedhæftede filer | EU-region (hostet på Google Cloud i Belgien); support og drift fra USA | Sinchs databehandleraftale (version 8, 29. oktober 2025), som er en del af Mailguns vilkår; EU-US Data Privacy Framework (Mailgun Technologies, Inc. er certificeret) |
+| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI-modeller (Anthropics Claude), leveret og drevet af Google: EU-ruten for Claude. Efter Googles vilkår modtager Anthropic ikke data | Samtaleindhold (prompter og svar) | Google Clouds EU-multiregion | Google Clouds databehandlingsvilkår. Behandles og opbevares i Google Clouds EU-multiregion; en eventuel videreoverførsel (f.eks. til support) er Googles under Googles eget grundlag (Google LLC er DPF-certificeret) |
+| [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI-modeller (Mistral) | Samtaleindhold (prompter og svar) | Frankrig (EU) | GDPR DPA (EU-enhed, ingen overførsel til tredjelande) |
+| [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push-beskeder til iPhone-appen, når en person slår dem til | Push-token og en fast tekst under begge indstillinger. Aldrig navne, organisationens navn, titler på godkendelser eller indhold | USA | Ingen overførselsaftale: Apple Inc. er ikke DPF-certificeret og tilbyder hverken databehandlingsvilkår eller SCC for APNs. En ikke-leveret besked opbevares højst 24 timer. Reguleret af Apple Developer Program License Agreement |
+| [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push-beskeder til Android-appen, når en person slår dem til | Som for Apple | USA | Firebases databehandlingsvilkår; EU-US Data Privacy Framework (Google LLC er certificeret) |
+
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| [**Microsoft Ireland Operations Limited**](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) (Azure OpenAI Service, EU-region) | AI-modeller (OpenAIs modeller) via en EU-rute | Samtaleindhold (prompter og svar) | EU-region | Microsofts databeskyttelsesvilkår; ingen ved normal brug (EU-region); ved fjernadgang EU-US Data Privacy Framework (Microsoft Corporation er certificeret) |
+-->
+
+Logi AI's egne lagrede data og hosting bliver i EU, uanset hvad der vælges; platformen har én produktionsdatabase, i Frankfurt. Flere af disse udbydere er amerikanskejede virksomheder. Opbevaring af sikkerhedskopier fremgår af siden om [dataopbevaring](/da/data-retention/#backups).
+
+Medarbejderne bruger kun Claude Code via Anthropic til arbejde på platformen, aldrig med kundedata eller produktionslogge, så Anthropic er ikke underdatabehandler for det; hvor support kræver kundedata, bruger medarbejderne Claude Code via Google Cloud Vertex AI i EU, som står ovenfor ([databehandleraftalen B.11](/da/databehandleraftale/#staff-access)).
+
+### Kun tilgængelige under standardbehandling {#global-processing}
+
+Aldrig til art. 9- eller art. 10-oplysninger (se ovenfor). Hvor LogicNodes har aftale med en udbyders enhed i Irland, foretager LogicNodes ikke selv en overførsel; den enhed videreoverfører efter det viste grundlag.
+
+| Valg | Underdatabehandler (enhed) | Hvor | Overførselsgrundlag |
+|---|---|---|---|
+| Claude via Anthropics eget API (samtaleindhold) | [**Anthropic Ireland, Limited**](https://www.anthropic.com/legal/data-processing-addendum), med Anthropic, PBC (USA) som modtager | USA / globalt | Anthropics kommercielle vilkår og databehandleraftale; videreoverførsel efter SCC i den aftale. Ikke DPF-certificeret. |
+| OpenAI (samtaleindhold) | [**OpenAI Ireland Ltd**](https://openai.com/policies/data-processing-addendum/), med OpenAI OpCo, LLC (USA) som modtager | USA | OpenAIs databehandlertillæg, som er en del af OpenAI Services Agreement; videreoverførsel efter SCC (EU 2021/914). Ikke DPF-certificeret. |
+| Google Gemini via Gemini API (samtaleindhold) | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Gemini API), med Google LLC (USA) som modtager | USA og andre lande, hvor Google har faciliteter | Gemini API Additional Terms og Googles databehandlingsvilkår; EU-US Data Privacy Framework (Google LLC er certificeret). |
+| xAIs Grok (samtaleindhold) | [**SpaceX Super Intelligence LLC**](https://x.ai/legal/data-processing-addendum) (xAI; tidligere X.AI LLC) | USA (ingen garanti for behandlingsregion) | xAIs databehandlertillæg (gældende fra 22. september 2026), som er en del af xAIs Enterprise-vilkår; SCC (EU 2021/914), modul 3. Ikke DPF-certificeret. Tillægget tillader kun personoplysninger via xAIs API med nul-datalagring, som LogicNodes bruger. |
+| Websøgning for Logi og agenter (en agent med værktøjet til websøgning, eller en person, der beder Logi søge på nettet). Personoplysninger: søgeforespørgsler, som AI'en skriver ud fra samtalen, og som kan indeholde personoplysninger; Brave opbevarer en registrering af dem i op til 90 dage (fakturering, fejlfinding og forebyggelse af misbrug) | [**Brave Software, Inc.**](https://trust.brave.app/resources) | USA | Brave Search API's databehandlertillæg (senest opdateret 21. april 2026), som indgår i Search API's brugsvilkår (1. september 2026); SCC (EU 2021/914) i Braves databehandlertillæg for Search API, som efter Braves oplysninger ikke omfatter søgeforespørgsler. Ikke DPF-certificeret. |
+| Stemmefunktioner: transskription af optagelser (hentes via et tidsbegrænset signeret link og returneres med talersegmenter), livediktering fra browseren og oplæsning af beskeder (kun beskedteksten sendes). Bruges ikke i almindelige samtaler. ElevenLabs indtaler også platformens egne vejledninger, som ikke indeholder kundedata. Personoplysninger: lydoptagelser og live mikrofonlyd; transskriptioner med talersegmenter; beskedtekst til oplæsning | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | ElevenLabs' databehandlertillæg (8. april 2026); EU-US Data Privacy Framework (Eleven Labs Inc. er certificeret). ElevenLabs' vilkår tillader ikke særlige kategorier af personoplysninger eller oplysninger om strafbare forhold (GDPR art. 9 og 10) ([databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)). |
+
+---
+
+## AI-træning
+
+LogicNodes bruger ikke Kundeindhold til at træne AI-modeller. Tabellen viser den enkelte udbyders håndtering af trafik på LogicNodes' konti.
 
 | Udbyder | Forebyggelse af træning | Nul-datalagring (ZDR) |
 |---|---|---|
-| OpenAI | Træning deaktiveret via API-aftale | ZDR tilgængelig på Enterprise; aktiveret for LogicNodes-administreret trafik |
-| Anthropic | Træning deaktiveret via API-aftale | Ingen træning på API-trafik som standard |
-| Google Cloud | Træning deaktiveret via API-aftale | Opt-out tilgængeligt per anmodning |
-| Google Cloud (Vertex AI, Claude) | Ingen træning på kundedata (Google Clouds vilkår) | Logning af forespørgsler og svar slået fra; prompts holdes i Googles prompt-cache, i EU, i højst én time |
-| xAI | Træning deaktiveret via DPA | I henhold til DPA |
+| OpenAI | Bruges ikke til træning (OpenAI Services Agreement) | Slået til for LogicNodes: prompter og svar opbevares ikke til misbrugsovervågning |
+| Anthropic (API) | Bruges ikke til træning (Anthropics kommercielle vilkår) | Slettes som standard inden for 30 dage; nul-datalagring kun efter aftale |
+| Google (Gemini API) | Bruges ikke til at forbedre Googles produkter på den betalte plan, som LogicNodes bruger | Prompter og svar opbevares i op til 55 dage til misbrugsovervågning |
+| Google Cloud (Vertex AI, Claude) | Ingen træning på kundedata (Google Clouds vilkår) | Logning af forespørgsler og svar slået fra; prompter holdes i Googles prompt-cache, i EU, i højst én time |
+| Brave (websøgning) | Forespørgsler bruges kun til fakturering, fejlfinding og forebyggelse af misbrug (Brave Search API's privatlivserklæring) | Ikke valgt: forespørgsler opbevares i op til 90 dage; nul-datalagring er en mulighed på Enterprise-planen |
+| xAI | Bruges ikke til træning (xAIs Enterprise-vilkår) | Slået til for LogicNodes (kræves af xAIs databehandleraftale for personoplysninger): indhold slettes inden for en time |
+| Mistral AI | Bruges ikke til træning (fravalg sat i LogicNodes' konto) | Input og output opbevares i 30 løbende dage til misbrugsovervågning, medmindre nul-datalagring er slået til (Mistrals privatlivspolitik) |
+| ElevenLabs | Bruges ikke til at forbedre ElevenLabs' tjenester (fravalg sat i LogicNodes' konti) | Ikke valgt: der er ikke valgt nul-datalagring på vores forespørgsler |
+
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| Microsoft (Azure OpenAI, EU) | Bruges ikke til træning (Microsofts produktvilkår) | Misbrugsovervågning som beskrevet i Microsofts vilkår |
+-->
 
 ---
 
-## Underbehandleres Underbehandlere
+## Underdatabehandleres underdatabehandlere
 
-Hver underbehandler kan benytte egne infrastrukturudbydere til at levere deres tjeneste. Kendte eksempler:
+Kendte infrastrukturudbydere hos vores underdatabehandlere:
 
-| Underbehandler | Infrastruktur | Formål |
+| Underdatabehandler | Infrastruktur | Formål |
 |---|---|---|
 | Supabase | AWS (eu-central-1, Frankfurt) | Administreret database og objektlagring |
 | Vercel | AWS, Google Cloud | Edge-netværk og CDN-levering |
-| Hetzner | Egne EU-datacentre (Falkenstein/Nürnberg) | Dedikeret serverinfrastruktur |
-| Mailgun | Diverse e-mailleveringsnetværk | E-mailrouting og -levering |
+| Hetzner | Egne datacentre i Nürnberg (Tyskland) og Helsinki (Finland) | Dedikerede servere og lagring af sikkerhedskopier |
+| Mailgun | Google Cloud (hosting i EU, Belgien); Mailgun Technologies, Inc. (USA: support og drift); Atlassian, Zendesk, Stripe | Hosting, support og fakturering for e-mailrouting og -levering |
 
-Disse relationer er reguleret under den respektive leverandørs DPA og er offentligt dokumenteret på deres trust- og juridiske sider (se appendiks for links). DPA'en mellem LogicNodes ApS og den enkelte underbehandler dækker underbehandlerens brug af egne underbehandlere.
-
----
-
-## Datalokalisering
-
-**Standardkonfiguration:**
-- Primær datalagring: **EU (AWS eu-central-1, Frankfurt via Supabase)**
-- Webhosting: **EU (Frankfurt via Vercel)**
-- Backend-services: **EU (Falkenstein/Nürnberg via Hetzner)**
-- E-maillevering: **EU/USA afhængigt af routing (via Mailgun)**
-
-**Amerikansk datalokalisering:**
-Tilgængelig på partneranmodning. Tillægsgebyrer kan forekomme. Kontakt kontakt@logicnodes.ai.
-
-**LLM-behandling:**
-Når partnere konfigurerer LLM-udbydere, kan databehandling finde sted i udbyderens globale infrastruktur (typisk USA for OpenAI, Anthropic, xAI; EU/globalt for Google). Partnere bør gennemgå den enkelte udbyders muligheder for datalokalitet.
-
-**Databehandling udelukkende inden for EU:**
-Når en organisation har aktiveret databehandling udelukkende inden for EU, er al AI-inferens begrænset til modeller, der behandles i EU. Data overføres ikke til US-baserede udbydere i denne konfiguration. Workspace-administratorer slår funktionen til i platformens indstillinger, for hele workspacet eller for én organisation, eller kontakter kontakt@logicnodes.ai.
+Databehandleraftalen mellem LogicNodes ApS og den enkelte underdatabehandler dækker dennes brug af egne underdatabehandlere, som hver leverandør dokumenterer på de sider, dens navn ovenfor linker til.
 
 ---
 
-## Sikkerhed & Compliance
+## Gennemgang og verificering
 
-Alle underbehandlere opfylder eller overstiger LogicNodes' sikkerhedskrav, herunder GDPR-overensstemmelse, passende overførselsmekanismer (SCC'er eller tilstrækkeligheds­afgørelser) samt kryptering under overførsel og i hvile.
-
----
-
-## Gennemgangs- og Verificeringsproces
-
-**Intern styring:**
-- LogicNodes gennemgår og reverificerer alle underbehandleres DPA'er **mindst én gang årligt**
-- DPA'er gennemgås på ny, når en leverandør opdaterer sine juridiske vilkår
-- Alle DPA'er er tidsstemplede og arkiveret i vores interne juridiske register
-- Sikkerhedscertificeringer (SOC 2, ISO 27001) verificeres årligt
-
-**Seneste fuld gennemgang:** April 2026
-**Næste planlagte gennemgang:** Oktober 2026
+LogicNodes gennemgår hver underdatabehandlers databehandleraftale og sikkerhed mindst én gang årligt, og når dens vilkår ændres, efter kravene i [databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms). **Seneste fulde gennemgang:** december 2026.
 
 ---
 
-## Meddelelse om Ændringer
+## Ændringer {#changes}
 
-**7 dages forudgående varsel:**
-LogicNodes ApS opdaterer denne side mindst **7 dage forud** for:
-- Tilføjelse af en ny underbehandler
-- Væsentlig ændring af en eksisterende underbehandlerrelation
-- Ændring af databehandlingslokationer
+Mindst **14 dage før** en underdatabehandler tilføjes eller ændres væsentligt, eller det ændres, hvor data behandles, opdaterer LogicNodes ApS denne side med ændringen og ikrafttrædelsesdatoen og sender e-mail til workspace-admins og faktureringskontakten i hvert workspace. Accept, og lukning af workspacet, er beskrevet i [databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms). Den fulde versionshistorik findes i denne sides offentlige GitHub-repository.
 
-**Underretningsmetode:**
-1. Opdatering af denne side med ændringen og ikrafttrædelsesdatoen
-2. E-mailunderretning til alle aktive partneres sikkerhedskontakter
-3. Versionshistorik spores via GitHub Pages-commit-log
-
-**Partnerens indsigelsesret:**
-Partnere kan gøre indsigelse mod nye underbehandlere på rimelige databeskyttelsesgrunde ved at underrette LogicNodes inden for 7 dage. Se din Databehandleraftale (DPA) for fulde detaljer.
+| Dato | Ændring |
+|---|---|
+| 2026-12-03 | Fuld omskrivning; omstruktureret. |
 
 ---
 
-## Relateret Dokumentation
+## Kontakt
 
-**Centrale juridiske dokumenter:**
-- [Databehandleraftale (DPA)](/da/databehandleraftale/) – GDPR Art. 28-kompatibel databehandleraftale
-- [Ansvarlig Offentliggørelse](/da/ansvarlig-offentliggorelse/) – Retningslinjer for sikkerhedssårbarhedsrapportering
-- **Sikkerhedsarkitektur** – Tilgængelig på anmodning (kontakt kontakt@logicnodes.ai)
+Spørgsmål om listen: legal@logicnodes.ai. Alle kontakter og svartider står på siden [Support](/da/support/#contact).
 
-**Partnerressourcer:**
-- **Partnerdokumentation** – Integrationsvejledninger fås på anmodning via kontakt@logicnodes.ai
-- [Sikkerhedsspørgeskemaer](mailto:kontakt@logicnodes.ai) – Anmod om udfyldte sikkerhedsvurderinger
-
----
-
-## Kontaktoplysninger
-
-**Privatliv & Compliance:**
-- **E-mail:** kontakt@logicnodes.ai
-- **Svartid:** 5 arbejdsdage
-
-**Sikkerhedsteam:**
-- **E-mail:** kontakt@logicnodes.ai
-- **PGP-nøgle:** /en/pgp
-- **Svartid:** 24 timer for kritiske problemer
-
-**Salg & Partnerskaber:**
-- **E-mail:** kontakt@logicnodes.ai
-- **Formål:** DPA-eksekvering, tilpassede aftaler, anmodninger om amerikansk datalokalisering
-
-**Postadresse:**
-LogicNodes ApS
-Sletvej 2D
-8310 Tranbjerg
-Danmark
-CVR: DK45318362
-
----
-
-## Appendiks: Underbehandleres Kontaktoplysninger
-
-Til direkte henvendelser til underbehandlere vedrørende deres databehandlingspraksis:
-
-| Underbehandler | Privatlivskontakt | DPA-information |
-|---------------|-----------------|-----------------|
-| Supabase Inc. | privacy@supabase.com | [Supabase Trust Center](https://supabase.com/security) |
-| Vercel Inc. | privacy@vercel.com | [Vercel DPA](https://vercel.com/legal/dpa) |
-| Hetzner Online GmbH | datenschutz@hetzner.com | [Hetzner Privatliv](https://www.hetzner.com/legal/privacy-policy/) |
-| Mailgun / Sinch | privacy@mailgun.com | [Mailgun Privatliv](https://www.mailgun.com/legal/privacy-policy/) |
-| OpenAI LLC | privacy@openai.com | [OpenAI Privatliv](https://openai.com/privacy/) |
-| Anthropic PBC | privacy@anthropic.com | [Anthropic Privatliv](https://www.anthropic.com/legal/privacy) |
-| Google Cloud | cloud-privacy@google.com | [Google Cloud Privatliv](https://cloud.google.com/privacy) |
-| xAI Corp. | privacy+enterprise@x.ai | [xAI Privatliv](https://x.ai/privacy/) |
-| Mistral AI SAS | privacy@mistral.ai | [Mistral AI Privatliv](https://mistral.ai/terms/#privacy-policy) |
-| Hugging Face, Inc. | privacy@huggingface.co | [Hugging Face Privatliv](https://huggingface.co/privacy) |
-| ElevenLabs Inc. | legal@elevenlabs.io | [ElevenLabs Trust Center](https://compliance.elevenlabs.io/) |
-| Pyannote SAS | support@pyannote.ai | [PyAnnoteAI](https://pyannote.ai/) |
-
-**Bemærk:** Kontaktoplysninger er alene til reference. Alle underbehandlerrelationer administreres af LogicNodes ApS. Partnere bør rette alle henvendelser til kontakt@logicnodes.ai.
-
----
-
-**Version:** 1.4
-**Ikrafttrædelsesdato:** 23. april 2026
-**Sidst opdateret:** 1. december 2026 (ændringer gældende fra 8. december 2026)
-
-Denne underbehandlerliste opretholdes som en del af LogicNodes' GDPR-overholdelseforpligtelser i henhold til Artikel 28(3)(d).
