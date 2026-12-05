@@ -97,7 +97,7 @@ Logge står i [afsnit 6](#logs) og sikkerhedskopier i [afsnit 7](#backups).
 
 En oprydning kører hver nat kl. **02:00 UTC** og fjerner data, der har nået slutningen af deres periode i afsnit 2. Forfalder usædvanligt meget på én gang, kan det tage flere nætter.
 
-**Indstilling af opbevaringsperioden.** Workspace-admins indstiller **Opbevaring af samtaler** for hver organisation eller beder Logi om at ændre den. Logi beder om bekræftelse, før perioden forkortes. En ændret periode gælder for gemte samtaler fra den næste natlige oprydning: en kortere periode sletter dem, der er ældre end den, og det kan ikke fortrydes; en længere periode opbevarer dem, der endnu ikke er slettet, længere. Alle, der kan styre en samtale, kan **Beholde** den (afsnit 2.1).
+**Indstilling af opbevaringsperioden.** Workspace-admins indstiller **Opbevaring af samtaler** for hver organisation eller beder Logi om at ændre den. En ændret periode gælder for gemte samtaler fra den næste natlige oprydning: en kortere periode sletter dem, der er ældre end den, og det kan ikke fortrydes; en længere periode opbevarer dem, der endnu ikke er slettet, længere. Alle, der kan styre en samtale, kan **Beholde** den (afsnit 2.1).
 
 ---
 

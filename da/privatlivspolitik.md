@@ -32,7 +32,7 @@ Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er D
 - **Biometrisk oplåsning** - en genvej ved siden af e-mail og adgangskode: slår du det til, gemmes din e-mail og adgangskode på telefonen, kan kun læses, når dit fingeraftryk eller ansigt er genkendt, og bruges kun til at logge dig ind. Fejler den biometriske kontrol, eller er du logget ud, logger du ind med e-mail og adgangskode.
 - **Optagelse** - appen kan optage og uploade i baggrunden. Optagelser er Kundens indhold ([afsnit 6](#customer-data)).
 - **Din telefon** - push-token, telefonmodel, styresystem og appversion, registreret, når du tillader beskeder.
-- **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
+- **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
 - **Skrifttyper** - følger med appen og hentes ikke fra Google.
 
 ### 2.2 Cookies, og hvad vi ikke indsamler
@@ -125,7 +125,7 @@ Vi opbevarer personoplysninger i EU og overfører dem ikke ud af EØS med henbli
 
 Hvor en udbyder behandler oplysninger, vi er dataansvarlige for, uden for EØS, bygger overførslen på **EU-US Data Privacy Framework** (tilstrækkelighedsafgørelsen af 10. juli 2023), hvor udbyderen er certificeret, og ellers på **standardkontraktbestemmelserne** (afgørelse (EU) 2021/914), modul 2. Faktureringsoplysninger, som Stripe, LLC behandler i USA, bygger på Data Privacy Framework, som Stripe, LLC er certificeret under. Kundeindhold, som et valg fra Kunden under standardbehandling sender ud af EØS, overføres efter det grundlag, der står for valget i [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) og i [databehandleraftalen om overførsler](/da/databehandleraftale/#transfers). Kopi af bestemmelserne udleveres på anmodning.
 
-**To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element, aldrig indhold. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
+**To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig indhold. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
 
 Efter britisk ret bruger vi den britiske internationale dataoverførselsaftale (IDTA) eller UK-tillægget til EU's standardkontraktbestemmelser; efter schweizisk FADP gælder bestemmelserne, idet henvisninger til GDPR læses som FADP og schweizisk ret.
 

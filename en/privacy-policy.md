@@ -30,7 +30,7 @@ We are established in Denmark and subject to the GDPR; our lead supervisory auth
 - **Biometric unlock** - a convenience alongside e-mail and password: if you turn it on, your e-mail and password are kept on your phone, readable only after your fingerprint or face is recognised, and used only to sign you in. If the biometric check fails or you are signed out, you sign in with e-mail and password.
 - **Recording** - the app can record and upload in the background. Recordings are Customer content ([Section 6](#customer-data)).
 - **Your phone** - push token, phone model, operating system and app version, registered when you allow notifications.
-- **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token, a fixed text and random identifiers that only Logi AI can link to an item ([sub-processor list](/en/subprocessors/#eu-processing)).
+- **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link ([sub-processor list](/en/subprocessors/#eu-processing)).
 - **Fonts** - bundled in the app, not downloaded from Google.
 
 ### 2.2 Cookies, and what we do not collect
@@ -123,7 +123,7 @@ We store personal data in the EU and do not transfer it outside the EEA for stor
 
 Where a provider processes data we control outside the EEA, the transfer relies on the **EU-US Data Privacy Framework** (adequacy decision of 10 July 2023) where the provider is certified, and otherwise on the **Standard Contractual Clauses** (Decision (EU) 2021/914), Module 2. Billing data Stripe, LLC processes in the USA relies on the Data Privacy Framework, under which it is certified. Customer content that a Customer's choice under standard processing sends outside the EEA uses the mechanism listed for that choice in [Where processing happens](/en/subprocessors/#where-processing-happens) and the [DPA on transfers](/en/data-processing-agreement/#transfers). Copies of the clauses are available on request.
 
-**Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token, a fixed text and random identifiers that only Logi AI can link to an item, never content. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
+**Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never content. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
 
 Under UK law we use the UK International Data Transfer Agreement or the UK Addendum to the EU clauses; under the Swiss FADP, the clauses apply with references to the GDPR read as the FADP and Swiss law.
 

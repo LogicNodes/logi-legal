@@ -263,9 +263,9 @@ Where the same data is also processed for the Customer, LogicNodes processes it 
 
 Which feature is processed where is set out on the sub-processor list under [Where processing happens](/en/subprocessors/#where-processing-happens), which is part of this DPA. Where they differ, this DPA prevails. LogicNodes changes that section only under [B.12](#sub-processor-terms) and [B.22](#amendments).
 
-1. **Standard processing is the default.** The default AI model is Claude through Google Cloud Vertex AI in the EU. Web search (Brave, USA) and the voice features transcription, live dictation and read-aloud (ElevenLabs, USA, whose terms do not allow special category data) are on under standard processing; a Workspace Admin turns them off only by switching on EU processing. The Customer can choose AI providers outside the EU ([Annex IV](#annex-iv)). Under either setting, push notifications through Apple and Google (USA) carry only the push token, a fixed text and random identifiers only Logi AI can link to an item, never names, the organization's name, approval titles or content.
+1. **Standard processing is the default.** The default AI model is Claude through Google Cloud Vertex AI in the EU. Web search (Brave, USA) and the voice features transcription, live dictation and read-aloud (ElevenLabs, USA, whose terms do not allow special category data) are on under standard processing; a Workspace Admin turns them off only by switching on EU processing. The Customer can choose AI providers outside the EU ([Annex IV](#annex-iv)). Under either setting, push notifications through Apple and Google (USA) carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never names, the organization's name, approval titles or content.
 2. **EU processing.** AI models run only on the EU routes in [Annex IV](#annex-iv): Claude through Google Cloud Vertex AI (EU) and Mistral AI (France)<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->. A model call with no EU route is refused, never moved outside the EU. Web search and the voice features are off. The workspace's own AI accounts ([B.12](#sub-processor-terms)) are used only where set to an EU region (for a custom deployment, as the Customer declares).
-3. **The setting.** EU processing applies to an organization when it or its workspace is set to it. Only Workspace Admins change the setting, in the settings or by asking Logi, which shows an approval card before switching EU processing off unless someone chose not to be asked ([Terms §8.3](/en/terms/#ai-outputs)). Changes are audit-logged.
+3. **The setting.** EU processing applies to an organization when it or its workspace is set to it. Only Workspace Admins change the setting, in the settings or by asking Logi; like other changes in Logi AI itself, a change Logi makes in the conversation's own organization runs without an approval card ([Terms §8.3](/en/terms/#ai-outputs)). Changes are audit-logged.
 4. **The choice is an instruction.** Under standard processing, each use of a sub-processor available only under standard processing is the Customer's documented instruction (Clauses 7.1 and 7.8(a)) to use it and to transfer personal data to it, for processing in the USA under the EU-US Data Privacy Framework or the SCCs ([B.13](#transfer-terms)). The Customer is responsible for not sending through them special category or criminal-offence data ([B.6](#sensitive-data)) or data the provider's terms do not allow, and for whether standard processing suits its data.
 
 ### B.6 Sensitive data and the Customer's responsibility (Clause 7.5) {#sensitive-data}
@@ -325,7 +325,7 @@ Staff never answer in a conversation. A visit can be ended at any time; a visit 
 
 **Notices.** When a visit opens, the organization's editors and Workspace Admins (and, for a visit as a person, that person and their Workspace Admins) are notified at once in their Inbox and, where push is on, by push; emergency access also by e-mail.
 
-**Records.** Every visit, the conversations opened and the changes made are listed in Settings → Support for 3 years, and audit-logged with the staff member's identity and the time. The audit record is LogicNodes' own controller record, kept for 5 years ([B.4](#roles)).
+**Records.** Every visit, the conversations opened and the changes made are listed in Settings → Support for 3 years, and audit-logged with the staff member's identity, their IP address and the time. The audit record is LogicNodes' own controller record, kept for 5 years ([B.4](#roles)).
 
 **AI use during a visit** is paid by LogicNodes, unless a visit as a person is set to count toward the Customer's credits (off by default; marked in Settings → Support).
 
@@ -364,7 +364,7 @@ Only the services in [Annex IV](#annex-iv) are LogicNodes' sub-processors. Servi
 
 Where LogicNodes contracts with a sub-processor's entity in the EEA, LogicNodes makes no transfer; any onward transfer is the sub-processor's, under its own mechanism ([Annex IV](#annex-iv)), and the sub-processor remains bound by Clause 7.7. Processing only in the EEA is no transfer.
 
-**Exceptions.** Apple Inc. (push notifications) has no transfer mechanism, as Apple offers none; it receives only the push token, a fixed text and random identifiers only Logi AI can link to an item, never content. Brave Software, Inc. (web search) receives search queries under the SCCs in its addendum, which Brave says do not cover the queries; the Customer keeps sensitive data out of searches ([B.6](#sensitive-data)).
+**Exceptions.** Apple Inc. (push notifications) has no transfer mechanism, as Apple offers none; it receives only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never content. Brave Software, Inc. (web search) receives search queries under the SCCs in its addendum, which Brave says do not cover the queries; the Customer keeps sensitive data out of searches ([B.6](#sensitive-data)).
 
 **UK and Switzerland.** Transfers subject to UK law use the ICO's International Data Transfer Addendum to the SCCs (or the IDTA). For transfers subject to the Swiss FADP, references to the GDPR and EU law are read as references to the FADP and Swiss law.
 
@@ -642,7 +642,7 @@ The Customer authorises the following sub-processors (Clause 7.7(a), Option 2). 
 | Mailgun Technologies, Inc. (Sinch AB) | Sending and receiving e-mail | EU (Belgium); support from the USA | DPF |
 | Google Cloud EMEA Limited (Vertex AI) | AI models (Claude, run by Google; Anthropic receives no data) | EU | None (EEA party); Google's onward transfers under DPF |
 | Mistral AI SAS | AI models (Mistral) | France | None (EU) |
-| Apple Inc. | Push notifications (only the push token, a fixed text and random identifiers only Logi AI can link to an item) | USA | None (Apple offers none) |
+| Apple Inc. | Push notifications (only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link) | USA | None (Apple offers none) |
 | Google LLC (Firebase Cloud Messaging) | Push notifications (as for Apple) | USA | DPF |
 
 <!-- Azure OpenAI (EU): move this row back into the table above when it is in use.

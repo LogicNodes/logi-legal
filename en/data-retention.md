@@ -97,7 +97,7 @@ Logs are in [section 6](#logs) and backups in [section 7](#backups).
 
 A clean-up runs every night at **02:00 UTC** and removes data that has reached the end of its period in section 2. When an unusually large amount falls due at once, it may take several nights.
 
-**Setting the retention period.** Workspace admins set **Conversation retention** for each organization, or ask Logi to change it. Logi asks for confirmation before shortening it. A changed period applies to stored conversations from the next nightly clean-up: a shorter period deletes those older than it, which cannot be undone; a longer one keeps those not yet deleted for longer. Anyone who can steer a conversation can **Keep** it (section 2.1).
+**Setting the retention period.** Workspace admins set **Conversation retention** for each organization, or ask Logi to change it. A changed period applies to stored conversations from the next nightly clean-up: a shorter period deletes those older than it, which cannot be undone; a longer one keeps those not yet deleted for longer. Anyone who can steer a conversation can **Keep** it (section 2.1).
 
 ---
 
