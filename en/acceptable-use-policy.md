@@ -23,7 +23,7 @@ LogicNodes ApS ("LogicNodes", "we", "us", or "our") provides Logi AI to business
 You must not use the platform to:
 
 - Attempt to gain unauthorized access to any system, network, account or data, including LogicNodes' infrastructure;
-- Circumvent, disable or otherwise undermine authentication, access controls or security features of the platform or any connected service;
+- Circumvent, disable or otherwise undermine authentication, access controls or security features of the platform or of any outside service or website, including blocks, CAPTCHAs and rate limits;
 - Plan, launch or facilitate denial-of-service or other cyberattacks;
 - Introduce or distribute malware or any other malicious or harmful code;
 - Exploit security vulnerabilities in the platform or any third-party service beyond good-faith proof-of-concept disclosure through responsible disclosure channels;
@@ -45,10 +45,9 @@ You must not use the platform to generate, process, store or distribute content 
 
 You must not use the platform to:
 
-- Process personal data without a lawful basis under applicable data protection law, including the GDPR (see section 7 for sensitive data);
-- Create biometric profiles of any individual without their explicit and informed consent;
-- Connect a bank account through Bank Connect, or any other account, that the organization is not entitled to read or pay from, or use an activation code issued to someone else;
-- Collect or extract data from third-party systems without the system owner's authorization or against that service's terms of use.
+- Put in or process data you have no right to process, including personal data without a lawful basis under applicable data protection law, such as the GDPR (see section 7 for sensitive data);
+- Use the voice features to identify or profile a person by their voice;
+- Reach an outside service, account or website (through an integration, a connection, the browser or otherwise) that you are not entitled to use for what Logi or an agent does there, including with someone else's sign-in, API key, access token or activation code, or act there against its terms, such as by scraping or extracting data they do not allow.
 
 ---
 

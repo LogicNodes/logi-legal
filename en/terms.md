@@ -103,7 +103,7 @@ LogicNodes staff may suspend a workspace for abuse, for a breach of these Terms 
 
 ## 5. Acceptable Use
 
-The [Acceptable Use Policy](/en/acceptable-use-policy/) is part of these Terms. In addition, you must not use others' passwords, API keys, access tokens or connections without their explicit authorisation, put in data you have no right to process, or break the terms of an outside service you reach through an integration.
+You must follow the [Acceptable Use Policy](/en/acceptable-use-policy/), which is part of these Terms (§1), also for the outside services, accounts and websites you reach through the Services (§9).
 
 ---
 
@@ -125,7 +125,7 @@ The default AI model runs in the EU. Under the default setting, **standard proce
 
 ### 6.4 Voice Recordings and Automated Decisions
 
-If you record a meeting or conversation, you must make sure that **all participants** have given informed consent to being recorded and to the recording being processed by LogicNodes and our [sub-processors](/en/subprocessors/).
+If you record a meeting or conversation, you must have a legal basis for it and inform the participants that it is recorded and processed by LogicNodes and our [sub-processors](/en/subprocessors/).
 
 Where your automations produce legal or similarly significant effects on people, you are responsible for meeting GDPR Article 22; LogicNodes does not provide its safeguards for you ([DPA](/en/data-processing-agreement/#sensitive-data)).
 
@@ -188,7 +188,7 @@ You must not use the Services as the primary automated decision-making system in
 
 Integrations that run on LogicNodes' own accounts (such as web search and e-mail delivery) use our sub-processors. Every other integration reaches an outside service through a connection to an account that the Customer or its people hold there, and data goes to and from it at the Customer's direction ([DPA](/en/data-processing-agreement/#integrations)). LogicNodes makes reasonable efforts to maintain integrations, but is only the technical intermediary and is not responsible for an outside service's availability, performance, changes, content, functionality, compliance or handling of data.
 
-By connecting an outside service, you agree to its terms and privacy policy, which govern the data you send it, and you are responsible for your access to data there being lawful.
+Each outside service you connect is your own provider, used under your own agreement with it, which governs the data you send it; for personal data it is your processor or an independent controller, never LogicNodes' sub-processor. You are responsible for having the right to use each account and website Logi or an agent reaches for you, and for keeping to that service's or website's terms ([Acceptable Use Policy §4](/en/acceptable-use-policy/)).
 
 ### 9.1 Who a Connection Belongs To
 

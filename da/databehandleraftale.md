@@ -451,7 +451,7 @@ Hvis LogicNodes modtager en lovlig anmodning fra en offentlig myndighed om perso
 
 - a) Kundens instrukser, der er i strid med Databeskyttelseslovgivningen;
 - b) særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser (GDPR artikel 9 og 10), som Kunden eller Kundens personer har sendt i strid med [B.6](#sensitive-data); eller
-- c) Kundens tilsidesættelse af [B.4](#roles) (aftaler med sine Klienter), [B.6](#sensitive-data) (retsgrundlag og eventuel konsekvensanalyse), [B.9](#apps) (oplysning og samtykke for App-brugere) eller [Vilkår & Betingelser](/da/vilkaar/) §6.4 (samtykke til optagelse).
+- c) Kundens tilsidesættelse af [B.4](#roles) (aftaler med sine Klienter), [B.6](#sensitive-data) (retsgrundlag og eventuel konsekvensanalyse), [B.9](#apps) (oplysning og samtykke for App-brugere) eller [Vilkår & Betingelser](/da/vilkaar/) §6.4 (optagelser).
 
 Holdes LogicNodes solidarisk ansvarlig efter GDPR artikel 82 for et sådant forhold, godtgør Kunden de beløb, LogicNodes har betalt til registrerede. Skadesløsholdelsen omfatter ikke bøder.
 

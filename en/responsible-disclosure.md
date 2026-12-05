@@ -183,7 +183,6 @@ The following are not eligible to participate:
 
 - LogicNodes employees, contractors, or immediate family members
 - Individuals in countries subject to EU or U.S. sanctions
-- Minors under 18 years old (without verified parental consent)
 
 ---
 

@@ -163,15 +163,11 @@ Du kan framelde dig ikke-nødvendige beskeder; vi kan stadig sende dem, din kont
 
 Du kan klage til en tilsynsmyndighed, navnlig der, hvor du bor eller arbejder, eller hvor den påståede overtrædelse fandt sted. Vores ledende tilsynsmyndighed er Datatilsynet, Carl Jacobsens Vej 35, 2500 Valby; [datatilsynet.dk](https://www.datatilsynet.dk), dt@datatilsynet.dk. Storbritannien: Information Commissioner's Office (ICO), Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF; ico.org.uk. Schweiz: Federal Data Protection and Information Commissioner (FDPIC); edoeb.admin.ch.
 
-## 12. Børn
-
-Logi AI er for erhvervsbrugere. Organisationer sørger for, at deres brugere opfylder gældende alderskrav. Vi indsamler ikke bevidst oplysninger om personer under 16 år, og opdager vi, at vi har gjort det, sletter vi dem.
-
-## 13. Ændringer af denne politik
+## 12. Ændringer af denne politik
 
 Vi giver besked om væsentlige ændringer mindst **14 dage**, før de træder i kraft, pr. e-mail til hvert workspaces admins og faktureringskontakt og med en meddelelse på vores websted, og vi opdaterer datoen øverst. Ændringer, der ikke berører dine rettigheder, f.eks. rettelse af slåfejl, kan ske uden varsel. Bruger du Logi AI, efter en ændring er trådt i kraft, accepterer du den.
 
-## 14. Kontakt
+## 13. Kontakt
 
 **legal@logicnodes.ai**; DPO: dpo@logicnodes.ai. Vi sigter mod at svare på privatlivsspørgsmål inden for 5 arbejdsdage (rettighedsanmodninger: [afsnit 10](#your-rights)).
 

@@ -451,7 +451,7 @@ If LogicNodes receives a lawful request from a public authority for personal dat
 
 - (a) the Customer's instructions that infringe Data Protection Laws;
 - (b) special category or criminal-offence data (Articles 9 and 10 GDPR) sent by the Customer or its people in breach of [B.6](#sensitive-data); or
-- (c) the Customer's breach of [B.4](#roles) (agreements with its Clients), [B.6](#sensitive-data) (legal basis and any DPIA), [B.9](#apps) (notices and consent for App Users) or [Terms & Conditions](/en/terms/) §6.4 (recording consent).
+- (c) the Customer's breach of [B.4](#roles) (agreements with its Clients), [B.6](#sensitive-data) (legal basis and any DPIA), [B.9](#apps) (notices and consent for App Users) or [Terms & Conditions](/en/terms/) §6.4 (recordings).
 
 Where LogicNodes is held jointly liable under Article 82 GDPR for such a matter, the Customer reimburses the amounts LogicNodes paid to data subjects. The indemnity does not cover fines.
 

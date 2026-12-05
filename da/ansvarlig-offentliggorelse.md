@@ -184,7 +184,6 @@ Følgende er ikke berettiget til at deltage:
 
 - LogicNodes-medarbejdere, kontraktører eller nærmeste familiemedlemmer
 - Personer i lande underlagt EU- eller amerikanske sanktioner
-- Mindreårige under 18 år (uden verificeret forældresamtykke)
 
 ---
 

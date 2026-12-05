@@ -23,7 +23,7 @@ LogicNodes ApS ("LogicNodes", "vi", "os" eller "vores") stiller Logi AI til råd
 Du må ikke anvende platformen til at:
 
 - Forsøge at opnå uautoriseret adgang til systemer, netværk, konti eller data, herunder LogicNodes' infrastruktur;
-- Omgå, deaktivere eller på anden måde undergrave autentificering, adgangskontroller eller sikkerhedsfunktioner i platformen eller tilsluttede tjenester;
+- Omgå, deaktivere eller på anden måde undergrave autentificering, adgangskontroller eller sikkerhedsfunktioner i platformen eller i eksterne tjenester eller websites, herunder blokeringer, CAPTCHA'er og hastighedsbegrænsninger;
 - Planlægge, iværksætte eller facilitere overbelastningsangreb eller andre cyberangreb;
 - Introducere eller distribuere malware eller anden skadelig kode;
 - Udnytte sikkerhedssårbarheder i platformen eller tredjepartstjenester ud over påvisning på konceptniveau (proof-of-concept) i god tro via ansvarlige kanaler for sårbarhedsrapportering;
@@ -45,10 +45,9 @@ Du må ikke anvende platformen til at generere, behandle, lagre eller distribuer
 
 Du må ikke anvende platformen til at:
 
-- Behandle personoplysninger uden et lovligt grundlag efter gældende databeskyttelseslovgivning, herunder GDPR (se afsnit 7 om følsomme oplysninger);
-- Oprette biometriske profiler af enkeltpersoner uden deres udtrykkelige og informerede samtykke;
-- Forbinde en bankkonto via Bank Connect, eller en anden konto, som organisationen ikke har ret til at læse eller betale fra, eller bruge en aktiveringskode, der er udstedt til en anden;
-- Indsamle eller udtrække data fra tredjepartssystemer uden systemejerens tilladelse eller i strid med tjenestens brugsbetingelser.
+- Lægge data ind eller behandle data, som du ikke har ret til at behandle, herunder personoplysninger uden et lovligt grundlag efter gældende databeskyttelseslovgivning, f.eks. GDPR (se afsnit 7 om følsomme oplysninger);
+- Bruge stemmefunktionerne til at identificere eller profilere en person ud fra stemmen;
+- Tilgå en ekstern tjeneste, konto eller et website (via en integration, en forbindelse, browseren eller på anden måde), som du ikke har ret til at bruge til det, Logi eller en agent gør dér, herunder med en andens login, API-nøgle, adgangstoken eller aktiveringskode, eller handle dér i strid med dens vilkår, f.eks. ved at skrabe eller udtrække data, som vilkårene ikke tillader.
 
 ---
 

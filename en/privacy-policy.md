@@ -161,15 +161,11 @@ You can opt out of non-essential messages; we may still send those your account'
 
 You can complain to a supervisory authority, in particular where you live or work or where the alleged breach took place. Our lead authority is Datatilsynet (Danish Data Protection Agency), Carl Jacobsens Vej 35, 2500 Valby, Denmark; [datatilsynet.dk](https://www.datatilsynet.dk), dt@datatilsynet.dk. UK: Information Commissioner's Office (ICO), Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF; ico.org.uk. Switzerland: Federal Data Protection and Information Commissioner (FDPIC); edoeb.admin.ch.
 
-## 12. Children
-
-Logi AI is for business users. Organizations make sure their users meet any age requirement. We do not knowingly collect data from people under 16, and if we learn that we have, we take steps to delete it.
-
-## 13. Changes to this policy
+## 12. Changes to this policy
 
 We tell you about material changes at least **14 days** before they take effect, by e-mail to each workspace's admins and billing contact and with a notice on our website, and update the date at the top. Changes that do not affect your rights, such as typo fixes, may be made without notice. Using Logi AI after a change takes effect means you accept it.
 
-## 14. Contact
+## 13. Contact
 
 **legal@logicnodes.ai**; DPO: dpo@logicnodes.ai. We aim to answer privacy questions within 5 business days (rights requests: [Section 10](#your-rights)).
 

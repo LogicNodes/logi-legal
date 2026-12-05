@@ -103,7 +103,7 @@ LogicNodes' medarbejdere kan suspendere et workspace ved misbrug, ved overtræde
 
 ## 5. Acceptabel brug
 
-[Politikken for acceptabel brug](/da/acceptable-use-policy/) er en del af disse Vilkår. Derudover må du ikke bruge andres adgangskoder, API-nøgler, adgangstokens eller forbindelser uden deres udtrykkelige tilladelse, lægge data ind, som du ikke har ret til at behandle, eller overtræde vilkårene for en ekstern tjeneste, du når via en integration.
+Du skal overholde [politikken for acceptabel brug](/da/acceptable-use-policy/), som er en del af disse Vilkår (§1), også for de eksterne tjenester, konti og websites, du når via Tjenesterne (§9).
 
 ---
 
@@ -125,7 +125,7 @@ Standard-AI-modellen kører i EU. Under standardindstillingen, **standardbehandl
 
 ### 6.4 Stemmeoptagelser og automatiserede afgørelser
 
-Hvis du optager et møde eller en samtale, skal du sikre, at **alle deltagere** har givet informeret samtykke til at blive optaget og til, at optagelsen behandles af LogicNodes og vores [underdatabehandlere](/da/underbehandlere/).
+Hvis du optager et møde eller en samtale, skal du have et retsgrundlag for det og oplyse deltagerne om, at det optages og behandles af LogicNodes og vores [underdatabehandlere](/da/underbehandlere/).
 
 Hvor dine automatiseringer har retsvirkning for personer eller på tilsvarende måde i betydelig grad påvirker dem, er du ansvarlig for at overholde GDPR artikel 22; LogicNodes stiller ikke dens garantier til rådighed for dig ([databehandleraftalen](/da/databehandleraftale/#sensitive-data)).
 
@@ -188,7 +188,7 @@ Du må ikke bruge Tjenesterne som det primære automatiserede beslutningssystem 
 
 Integrationer, der kører på LogicNodes' egne konti (f.eks. websøgning og afsendelse af e-mail), bruger vores underdatabehandlere. Alle andre integrationer når en ekstern tjeneste gennem en forbindelse til en konto, som Kunden eller Kundens personer har dér, og data sendes til og fra den efter Kundens instruks ([databehandleraftalen](/da/databehandleraftale/#integrations)). LogicNodes gør rimelige bestræbelser på at vedligeholde integrationer, men er alene teknisk formidler og er ikke ansvarlig for en ekstern tjenestes tilgængelighed, ydeevne, ændringer, indhold, funktionalitet, compliance eller håndtering af data.
 
-Ved at forbinde en ekstern tjeneste accepterer du dens vilkår og privatlivspolitik, som regulerer de data, du sender til den, og du er ansvarlig for, at din adgang til data dér er lovlig.
+Hver ekstern tjeneste, du forbinder, er din egen leverandør, som du bruger under din egen aftale med den, og som regulerer de data, du sender til den; for personoplysninger er den din databehandler eller selvstændig dataansvarlig, aldrig LogicNodes' underdatabehandler. Du er ansvarlig for at have ret til at bruge hver konto og hvert website, Logi eller en agent når for dig, og for at overholde tjenestens eller websitets vilkår ([politikken for acceptabel brug §4](/da/acceptable-use-policy/)).
 
 ### 9.1 Hvem en forbindelse tilhører
 
