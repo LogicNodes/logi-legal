@@ -60,13 +60,13 @@ Afbrydelsen tilbagekalder ikke certifikatet i banken: bed din bank om at spærre
 | Data | Hvor længe de opbevares |
 |---|---|
 | Din konto og profil (e-mail, navn, billede, præferencer) | Indtil din konto slettes (afsnit 5). |
-| En konto, som LogicNodes med rimelighed anser for forladt | Kan slettes efter meddelelse pr. e-mail ([vilkårene §11.1](/da/vilkaar/)). |
+| Et workspace, som LogicNodes med rimelighed anser for forladt | Lukkes efter en e-mail til dets workspace-admins; slettes 30 dage senere ([vilkårene §11.1](/da/vilkaar/)). |
 | Invitationer | **7 dage** efter accept eller udløb. |
 | Punkter i Indbakken | **90 dage** efter at de er løst. |
 | Telefoner logget ind i appen | **270 dage** uden at være set. |
-| Personer uden for organisationen, der logger ind i en app med en e-mailkode | **30 dage** uden login, medmindre en app eller en åben invitation stadig nævner dem. |
+| Personer uden for organisationen, der logger ind i en app med en e-mailkode | Slettes ved en ugentlig oprydning efter **30 dage** uden login (altså inden for 37 dage), medmindre en app eller en åben invitation stadig nævner dem. |
 | Din dataeksport (ZIP-fil) | **7 dage**; downloadlinket virker i 24 timer. |
-| Supportanmodninger | **3 år** efter lukning eller sammen med kontoen for den, der oprettede dem. |
+| Supportanmodninger | **3 år** efter lukning. Sletter den, der oprettede anmodningen, sin konto, lukkes anmodningen, og personens e-mailadresse fjernes fra den. |
 | Sager om pakker (sendt til pakkens skaber) | **24 måneder** efter lukning. |
 | Forbindelser til ekstern AI | Ubrugte tilladelser tilbagekaldes efter 90 dage og slettes 90 dage senere. Registreringer af kald og læsninger: 30 dage; læsninger markeret som dokumentation for videregivelse: 400 dage. |
 
@@ -105,7 +105,7 @@ En oprydning kører hver nat kl. **02:00 UTC** og fjerner data, der har nået sl
 
 **Dine egne data.** **Download alt om mig** i dine indstillinger laver én ZIP-fil med dine data fra alle de organisationer, du er med i: din profil, dine præferencer og det, Logi husker om dig; login-identiteter og telefoner; organisationer og adgang; samtaler, du har startet (JSON og Markdown med filer); dine transskriptioner og optagelser; dine egne forbindelser (uden hemmeligheder); invitationer, du har sendt; dine supportanmodninger; og apps, du har lavet. Vi giver besked i din Indbakke og på e-mail, når filen er klar (frister i afsnit 2.4). Op til 10 eksporter om dagen.
 
-**En organisations eller et workspaces data.** En workspace-admin kan anmode om en eksport på kontakt@logicnodes.ai. Vi leverer den i et struktureret, almindeligt anvendt og maskinlæsbart format inden for 10 arbejdsdage.
+**En organisations eller et workspaces data.** Der er ingen selvbetjent eksport af en hel organisation eller et helt workspace; en workspace-admin kan anmode om en på kontakt@logicnodes.ai. Vi leverer den i et struktureret, almindeligt anvendt og maskinlæsbart format (f.eks. JSON eller CSV) inden for 10 arbejdsdage.
 
 ---
 
@@ -134,7 +134,7 @@ Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarli
 
 ### 6.1 Revisionsloggen {#audit-log}
 
-**Hvad en registrering indeholder.** Hændelsen; hvem der udførte den (bruger-id eller medarbejderen og den person, medarbejderen handlede for); det workspace, den organisation, app eller det element, den vedrører, med organisationens navn; gamle og nye værdier af ændrede indstillinger; IP-adresse, browser (user agent) og loginsession; og tidspunktet. Indhold, e-mailadresser og kode henvises der til, men de kopieres ikke ind, undtagen i ændrede indstillingsværdier (f.eks. en faktureringskontakt) og i registreringen af en slettet konto, som indeholder personens e-mailadresse og navn. Revisionsregistreringer kan ikke ændres eller slettes, før deres periode udløber, og de bevares, når det, de vedrører, slettes.
+**Hvad en registrering indeholder.** Hændelsen; hvem der udførte den (bruger-id eller medarbejderen og den person, medarbejderen handlede for); det workspace, den organisation, app eller det element, den vedrører, med organisationens navn; gamle og nye værdier af ændrede indstillinger; IP-adresse, browser (user agent) og loginsession; og tidspunktet. Indhold, e-mailadresser og kode henvises der til, men de kopieres ikke ind, undtagen i ændrede indstillingsværdier (f.eks. en faktureringskontakt); i registreringerne af en slettet konto og af en person, der er fjernet fra et workspace, som indeholder personens e-mailadresse og navn; og i medarbejderregistreringer af en fjernet medarbejderplads eller en genoprettet workspace-admin, som indeholder personens e-mailadresse. Revisionsregistreringer kan ikke ændres eller slettes, før deres periode udløber, og de bevares, når det, de vedrører, slettes.
 
 **Opbevares 5 år** fra hændelsen:
 
@@ -145,7 +145,7 @@ Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarli
 - registreringen i hvert workspace af, at en persons plads er fjernet, fordi personens konto er slettet (uden e-mailadresse eller navn);
 - registreringen af, at et workspace er slettet.
 
-**Opbevares 1 år** fra hændelsen: alle andre registreringer, herunder ændringer af organisationer, workspaces, adgang og indstillinger; skrivning af hemmeligheder; sletning af organisationer; og registreringen af, at en person sletter sin egen konto (med personens e-mailadresse og navn). En kontosletning, som en medarbejder udfører, er en medarbejderhandling og opbevares 5 år.
+**Opbevares 1 år** fra hændelsen: alle andre registreringer, herunder ændringer af organisationer, workspaces, adgang og indstillinger; skrivning af hemmeligheder; sletning af organisationer; registreringen af, at en person sletter sin egen konto; og registreringen af, at en workspace-admin fjerner en person, også når fjernelsen sletter personen (begge med personens e-mailadresse og navn). En kontosletning, som en medarbejder udfører, er en medarbejderhandling og opbevares 5 år.
 
 **Hvorfor disse perioder.**
 
@@ -163,7 +163,7 @@ Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarli
 | Loginlog (Supabase) | Login- og kontohændelser, IP-adresse | Med personens konto; højst **3 år**. |
 | Registreringer af kald til AI-modeller | Model, mængder, pris, organisation og samtale; intet indhold eller bruger-id | **13 måneder**. |
 | Creditposteringer og registreringer af afviste credits | Ændringer af credits, hvem der foretog dem, en note | **13 måneder**. |
-| Betalingshændelser fra Stripe | Henvisninger til workspace og Stripe | **13 måneder** efter behandling. |
+| Betalingshændelser fra Stripe | Henvisninger til workspace og Stripe | **13 måneder** efter modtagelse. |
 | Serverlogge | Bruger-id'er; e-mailadresser i nogle poster; IP-adresse og status for afviste eller fejlede forespørgsler; for browsersessioner sessionen, organisationen og de websteder, der blev besøgt | Højst **3 år**. |
 
 **Når en person, en organisation eller et workspace slettes,** slettes personens loginlog sammen med kontoen (afsnit 5). Revisionsregistreringer bevares i deres periode (afsnit 6.1) med personens bruger-id, IP-adresse og browser og organisationens navn. Registreringer af supportbesøg bevares, men uden henvisningerne til personen eller organisationen.

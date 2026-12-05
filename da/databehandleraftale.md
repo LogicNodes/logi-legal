@@ -263,9 +263,9 @@ Hvor de samme oplysninger også behandles for Kunden, er LogicNodes kun dataansv
 
 Hvilken funktion der behandles hvor, står på underdatabehandlerlisten under [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens), som er en del af denne aftale. Er de forskellige, har denne aftale forrang. LogicNodes ændrer kun afsnittet efter [B.12](#sub-processor-terms) og [B.22](#amendments).
 
-1. **Standardbehandling gælder som udgangspunkt.** Standard-AI-modellen er Claude via Google Cloud Vertex AI i EU. Websøgning (Brave, USA) og stemmefunktionerne (ElevenLabs, USA) er slået til, medmindre en workspace-admin slår dem fra, og Kunden kan vælge AI-udbydere uden for EU ([bilag IV](#annex-iv)). Under begge indstillinger indeholder push-beskeder via Apple og Google (USA) kun push-tokenet og en fast tekst, aldrig navne eller indhold.
+1. **Standardbehandling gælder som udgangspunkt.** Standard-AI-modellen er Claude via Google Cloud Vertex AI i EU. Websøgning (Brave, USA) og stemmefunktionerne (ElevenLabs, USA) er slået til under standardbehandling; en workspace-admin slår dem kun fra ved at slå EU-behandling til. Kunden kan vælge AI-udbydere uden for EU ([bilag IV](#annex-iv)). Under begge indstillinger indeholder push-beskeder via Apple og Google (USA) kun push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element, aldrig navne eller indhold.
 2. **EU-behandling.** AI-modeller kører kun via EU-ruterne i [bilag IV](#annex-iv): Claude via Google Cloud Vertex AI (EU) og Mistral AI (Frankrig)<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->. Et modelkald uden en EU-rute afvises og flyttes aldrig ud af EU. Websøgning og stemmefunktionerne er slået fra. Workspacets egne AI-konti ([B.12](#sub-processor-terms)) bruges kun, hvor kontoen er sat til en EU-region (for en egen deployment som oplyst af Kunden).
-3. **Indstillingen.** EU-behandling gælder for en organisation, når den selv eller dens workspace er sat til det. Kun workspace-admins ændrer indstillingen. En workspace-admin kan også få EU-behandling slået til, aldrig fra, ved at skrive til kontakt@logicnodes.ai fra sin egen adresse. Ændringer registreres i revisionsloggen.
+3. **Indstillingen.** EU-behandling gælder for en organisation, når den selv eller dens workspace er sat til det. Kun workspace-admins ændrer indstillingen, i indstillingerne eller ved at bede Logi om det, som viser et godkendelseskort, før EU-behandling slås fra, medmindre nogen har valgt ikke at blive spurgt ([Vilkår §8.3](/da/vilkaar/#ai-outputs)). Ændringer registreres i revisionsloggen.
 4. **Valget er en instruks.** Under standardbehandling er hver brug af en underdatabehandler, der kun er tilgængelig under standardbehandling, Kundens dokumenterede instruks (bestemmelse 7.1 og 7.8, punkt a)) om at bruge den og overføre personoplysninger til den til behandling i USA efter EU-US Data Privacy Framework eller SCC ([B.13](#transfer-terms)). Kunden har ansvaret for ikke at sende særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser ([B.6](#sensitive-data)) eller oplysninger, som udbyderens vilkår ikke tillader, gennem dem, og for, om standardbehandling passer til Kundens data.
 
 ### B.6 Følsomme oplysninger og Kundens ansvar (bestemmelse 7.5) {#sensitive-data}
@@ -274,7 +274,7 @@ Hvilken funktion der behandles hvor, står på underdatabehandlerlisten under [H
 
 **Ikke via funktioner kun under standardbehandling og ikke med e-mail.** Kunden må ikke sende sådanne oplysninger gennem udbydere eller funktioner, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)), herunder websøgning og stemmefunktionerne, eller med e-mail via Logi AI. Personer, der bruger websøgning, holder følsomme oplysninger ude af søgeforespørgsler. Det er Kundens ansvar: LogicNodes gennemser ikke indhold, så platformen kontrollerer det ikke.
 
-**Kundens retsgrundlag.** Kunden er som dataansvarlig eneansvarlig for et gyldigt retsgrundlag efter GDPR og national ret (i Danmark databeskyttelsesloven) for alle personoplysninger, der lægges ind i Ydelserne, herunder en betingelse i artikel 9, stk. 2, og overholdelse af artikel 10, og for at overholde GDPR artikel 22, hvor Kundens brug indebærer automatiserede afgørelser.
+**Kundens retsgrundlag.** Kunden er som dataansvarlig eneansvarlig for et gyldigt retsgrundlag efter GDPR og national ret (i Danmark databeskyttelsesloven) for alle personoplysninger, der lægges ind i Ydelserne, herunder en betingelse i artikel 9, stk. 2, og overholdelse af artikel 10, og for at overholde GDPR artikel 22, hvor Kundens brug indebærer automatiserede afgørelser; LogicNodes gennemfører ikke garantier efter artikel 22 på Kundens vegne.
 
 **Instruksernes lovlighed.** LogicNodes kontrollerer ikke systematisk instrukser eller indhold og er ikke ansvarlig for Kundens egen manglende overholdelse af loven. Bestemmelse 7.1, punkt b), og LogicNodes' forpligtelser som databehandler, herunder sikkerheden (GDPR artikel 32 og bestemmelse 7.4), berøres ikke.
 
@@ -286,7 +286,7 @@ LogicNodes behandler personoplysninger efter Kundens dokumenterede instrukser, g
 
 - **Konfiguration:** Kundens indstillinger for workspace og organisationer samt Kundens agenter, apps, pakker og viden.
 - **Samtaler og godkendelser:** det, Kundens personer beder Logi og agenter om, og deres svar på godkendelseskort, herunder et valg om ikke at blive spurgt igen.
-- **Triggers**, som Kundens personer opsætter (tidsplaner, webhooks, e-mailadresser, filovervågning). En triggers opsætning er en stående instruks, også når den kører uden nogen til stede. Indhold, der kommer ind, håndteres inden for opsætningen og kan ikke udvide den; Kunden bestemmer, hvem der kan sende til dens triggers ([Vilkår §8](/da/vilkaar/#ai-outputs)).
+- **Triggers**, som Kundens personer opsætter (tidsplaner, webhooks, e-mailadresser, filovervågning). En triggers opsætning (prompt, agent og agentens instrukser, værktøjer og godkendelsesindstillinger) er en stående instruks, også når den kører uden nogen til stede. Indhold, der kommer ind, håndteres inden for opsætningen og kan ikke ændre den, men kan styre, hvad der gøres inden for den, herunder kode, der køres fra et godkendt kort ([Vilkår §8.3, §8.5](/da/vilkaar/#ai-outputs)); Kunden bestemmer, hvem der kan sende til dens triggers ([Vilkår §8](/da/vilkaar/#ai-outputs)).
 - **Forbindelser** oprettet af Kundens personer, brugt som beskrevet i [Vilkår §9.1](/da/vilkaar/#integrations).
 - **Bank Connect:** at forbinde Bank Connect er en instruks om at hente Kundens kontodata, indtil Bank Connect afbrydes, gemme dem i organisationen og sende de betalinger, der bedes om under organisationens indstillinger. Hver betaling, der sendes under disse indstillinger, er en instruks om at videregive betalingsoplysningerne til Kundens bank ([Vilkår §9.3](/da/vilkaar/#bank-connect)).
 - **Sletning** af data, personer, organisationer og workspacet, via platformen eller skriftligt til kontakt@logicnodes.ai.
@@ -306,7 +306,7 @@ Når LogicNodes henter data fra eller sender data til en tjeneste, som Kundens p
 
 **Installerede pakker og apps.** En pakke eller app, der er installeret fra en anden organisation, kører i installatørens organisation som en del af Kundens konfiguration ([B.7](#instructions)), og installatøren er ansvarlig for den, herunder for at den behandler personoplysninger lovligt. Dens skaber er ikke databehandler efter denne aftale, medmindre dens side på Marketplace angiver, hvad skaberen er ansvarlig for; dette ansvar ophører, hvis installatøren ændrer den.
 
-**Pakkesager.** Når en person melder et problem med en pakke, der er installeret fra en anden organisation, skriver Logi en **Pakkesag** og sender den til skaberens organisation på personens instruks. Den indeholder maskeret indhold (demoværdier, et maskeret uddrag og et formspor, aldrig rigtige værdier) og installationens tilstand, ikke hvem der skrev beskederne. Lukkede Pakkesager slettes 24 måneder efter lukning. At sende en Pakkesag er installatørens instruks og ansvar, også for eventuelle personoplysninger, der er tilbage i den. Skaberen modtager den som den modtager, installatøren har valgt, ikke som LogicNodes' underdatabehandler, må kun bruge den til at rette pakken for den installatør, holder den fortrolig og må ikke kontakte nogen, der er nævnt i den ([vilkårene §7.3](/da/vilkaar/#packages)).
+**Pakkesager.** Når en person melder et problem med en pakke, der er installeret fra en anden organisation, skriver Logi en **Pakkesag** og sender den til skaberens organisation på personens instruks. Den indeholder demoværdier i stedet for rigtige værdier, et maskeret uddrag og et formspor (typer og længder, aldrig værdier) samt installationens tilstand, ikke hvem der skrev beskederne. Lukkede Pakkesager slettes 24 måneder efter lukning. At sende en Pakkesag er installatørens instruks og ansvar, også for eventuelle personoplysninger, der er tilbage i den. Skaberen modtager den som den modtager, installatøren har valgt, ikke som LogicNodes' underdatabehandler, må kun bruge den til at rette pakken for den installatør, holder den fortrolig og må ikke kontakte nogen, der er nævnt i den ([vilkårene §7.3](/da/vilkaar/#packages)).
 
 ### B.11 Medarbejderes adgang og supportbesøg (bestemmelse 7.4, punkt b)) {#staff-access}
 
@@ -316,8 +316,8 @@ LogicNodes' medarbejdere får kun adgang til Kundens data gennem et **Supportbes
 
 **Typer af Supportbesøg:**
 
-- **Stående besøg:** mens supportadgang er slået til, kan medarbejdere åbne et besøg i én organisation i op til 24 timer med en begrundelse på én linje, som organisationen kan se. Medarbejderne kan læse samtaler, men handler ikke som nogen.
-- **Besøg som en person:** medarbejdere kan besøge som en person i op til 24 timer, med en begrundelse og nyligt bekræftet totrinslogin, i de af personens organisationer, der har supportadgang slået til. Medarbejderne kan gøre det, personen kan, bortset fra at overtage kontoen, se hemmeligheder eller stemmedata, røre ved penge, ændre supportadgangen, bruge ekstern AI og markere ting som læst.
+- **Stående besøg:** mens supportadgang er slået til, kan medarbejdere åbne et besøg i én organisation i op til 24 timer uden en anmodning og med en begrundelse på én linje, som organisationen kan se. Medarbejderne kan læse samtaler, men handler ikke som nogen.
+- **Besøg som en person:** medarbejdere kan besøge som en person i op til 24 timer, med en begrundelse og nyligt bekræftet totrinslogin, i de af personens organisationer, der har supportadgang slået til, eller inden for et tidsrum godkendt af Kunden (nedenfor). Medarbejderne kan gøre det, personen kan, bortset fra at overtage kontoen, se hemmeligheder eller stemmedata, røre ved penge, ændre supportadgangen, bruge ekstern AI og markere ting som læst.
 - **Tidsrum godkendt af Kunden:** når supportadgang er slået fra, spørger medarbejderne først, og en redaktør eller workspace-admin kan godkende et tidsrum fra 1 time op til 7 dage, på niveauet Kan bruge eller Kan redigere, med eller uden samtaler.
 - **Nødadgang:** kun af hensyn til sikkerhed, ved misbrug eller ved en anmodning fra myndigheder (behandlet efter B.18) kan medarbejdere med nyligt bekræftet totrinslogin og en skriftlig begrundelse åbne adgang uden godkendelse i 1 til 24 timer, også når supportadgang er slået fra. Den åbner aldrig andre personers samtaler og handler aldrig som en person.
 
@@ -325,7 +325,7 @@ Medarbejdere svarer aldrig i en samtale. Et besøg kan afsluttes når som helst;
 
 **Meddelelser.** Når et besøg åbnes, får organisationens redaktører og workspace-admins (og ved et besøg som en person også personen og dennes workspace-admins) straks besked i Indbakken og som push-besked; ved nødadgang desuden pr. e-mail.
 
-**Registreringer.** Hvert besøg, de samtaler, der blev åbnet, og de ændringer, der blev foretaget, vises under Indstillinger → Support i 3 år og revisionslogges med medarbejderens identitet, IP-adresse og tidspunkt. Revisionsregistreringen er LogicNodes' egen registrering som dataansvarlig og opbevares i 5 år ([B.4](#roles)).
+**Registreringer.** Hvert besøg, de samtaler, der blev åbnet, og de ændringer, der blev foretaget, vises under Indstillinger → Support i 3 år og revisionslogges med medarbejderens identitet og tidspunkt. Revisionsregistreringen er LogicNodes' egen registrering som dataansvarlig og opbevares i 5 år ([B.4](#roles)).
 
 **AI-forbrug under et besøg** betales af LogicNodes, medmindre et besøg som en person er sat til at tælle med i Kundens credits (slået fra som standard; markeret under Indstillinger → Support).
 
@@ -343,7 +343,7 @@ Medarbejdere svarer aldrig i en samtale. Et besøg kan afsluttes når som helst;
 
 **Hvis Kunden ikke accepterer en ændring.** Fortsat brug efter varselsperioden udgør accept. En Kunde, der ikke accepterer en ændring, kan når som helst lukke sit workspace uden omkostninger ([Vilkår & Betingelser](/da/vilkaar/) §11.2).
 
-**Krav.** Ud over bestemmelse 7.7, punkt b), har hver underdatabehandler passende sikkerhedsforanstaltninger, en GDPR-kompatibel databehandleraftale, et overførselsgrundlag efter [B.13](#transfer-terms), hvis den er uden for EØS, og gennemgår regelmæssige sikkerhedsvurderinger. LogicNodes garanterer ingen certificering hos underdatabehandlere (såsom SOC 2 eller ISO 27001), som denne aftale ikke angiver.
+**Krav.** Ud over bestemmelse 7.7, punkt b), sikrer LogicNodes, at hver underdatabehandler har passende sikkerhedsforanstaltninger, en GDPR-kompatibel databehandleraftale og, hvis den er uden for EØS, et overførselsgrundlag efter [B.13](#transfer-terms), og at den gennemgår regelmæssige sikkerhedsvurderinger. LogicNodes garanterer ingen certificering hos underdatabehandlere (såsom SOC 2 eller ISO 27001), som denne aftale ikke angiver.
 
 **Underdatabehandleres egne underdatabehandlere** er omfattet af hver underdatabehandlers aftale med LogicNodes.
 
@@ -355,7 +355,7 @@ Kun de tjenester, der står i [bilag IV](#annex-iv), er LogicNodes' underdatabeh
 
 **Mellem parterne.** Begge parter er etableret i EØS, så der kræves intet overførselsgrundlag mellem dem.
 
-**Hvilke data der forlader EØS.** Data, der sendes til udbydere, der kun er tilgængelige under standardbehandling, på Kundens instruks ([B.5](#processing-modes)), og enhver adgang fra USA hos amerikanskejede underdatabehandlere eller deres support, omfattet af det grundlag, der står i [bilag IV](#annex-iv).
+**Hvilke data der forlader EØS.** Data, der på Kundens instruks sendes til udbydere, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)). For underdatabehandlere, der er amerikanskejede eller yder support fra USA, kan fjernadgang fra uden for EØS og amerikansk lovgivning udgøre en overførsel; det grundlag, der står i [bilag IV](#annex-iv), dækker den.
 
 **Overførselsgrundlag.** LogicNodes overfører kun personoplysninger uden for EØS til underdatabehandlere i [bilag IV](#annex-iv) og, bortset fra undtagelserne nedenfor, kun efter GDPR kapitel V:
 
@@ -364,11 +364,11 @@ Kun de tjenester, der står i [bilag IV](#annex-iv), er LogicNodes' underdatabeh
 
 Hvor LogicNodes har aftale med en underdatabehandlers enhed i EØS, foretager LogicNodes ingen overførsel; en eventuel videreoverførsel er underdatabehandlerens, på dens eget grundlag ([bilag IV](#annex-iv)), og underdatabehandleren er fortsat bundet af bestemmelse 7.7. Behandling udelukkende i EØS er ingen overførsel.
 
-**Undtagelser.** Apple Inc. (push-beskeder) tilbyder intet overførselsgrundlag; Apple modtager kun push-tokenet og en fast tekst. Brave Software, Inc. (websøgning) modtager søgeforespørgsler under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; Kunden holder følsomme oplysninger ude af søgninger ([B.6](#sensitive-data)).
+**Undtagelser.** Apple Inc. (push-beskeder) tilbyder intet overførselsgrundlag; Apple modtager kun push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element. Brave Software, Inc. (websøgning) modtager søgeforespørgsler under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; Kunden holder følsomme oplysninger ude af søgninger ([B.6](#sensitive-data)).
 
 **Storbritannien og Schweiz.** For overførsler underlagt britisk ret gælder ICO's International Data Transfer Addendum til standardkontraktbestemmelserne (eller IDTA). For overførsler underlagt den schweiziske FADP læses henvisninger til GDPR og EU-retten som henvisninger til FADP og schweizisk ret.
 
-**Supplerende foranstaltninger.** LogicNodes anvender desuden foranstaltningerne i [bilag III](#annex-iii): kryptering under overførsel og ved lagring, håndtering af hemmeligheder, adgangskontrol og dataminimering.
+**Supplerende foranstaltninger.** LogicNodes anvender desuden foranstaltningerne i [bilag III](#annex-iii): kryptering under overførsel og ved lagring, håndtering af hemmeligheder, adgangskontrol og dataminimering. Foranstaltningerne forhindrer ikke en modtager i at læse indhold, som den skal behandle i klartekst, sådan som AI-modeller og transskription gør.
 
 ### B.14 Bistand til Kunden: detaljer (bestemmelse 8) {#assistance-terms}
 
@@ -427,7 +427,7 @@ Dette afsnit beskriver, hvordan revisioner normalt gennemføres; det begrænser 
 **Ophør af Ydelserne.** Når Kunden lukker sit workspace, eller Vilkår & Betingelser i øvrigt ophører, lukkes workspacet over 30 dage, hvor det er frosset, og lukningen kan fortrydes ([Vilkår & Betingelser](/da/vilkaar/) §11.2). Derefter slettes organisationerne, deres data og workspacet, og sikkerhedskopier udløber inden for 30 dage derefter. Efter Kundens valg:
 
 - **Sletning:** som ovenfor. En skriftlig attestering efter bestemmelse 10, punkt d), underskrevet af en autoriseret repræsentant, gives efter anmodning.
-- **Tilbagelevering:** efter anmodning til kontakt@logicnodes.ai, inden lukningen er gennemført, eksporterer LogicNodes organisationernes data i et struktureret, almindeligt anvendt og maskinlæsbart format inden for 10 arbejdsdage; sletningen sættes i bero, indtil eksporten er leveret. Derefter slettes data som ovenfor.
+- **Tilbagelevering:** efter anmodning til kontakt@logicnodes.ai, inden lukningen er gennemført, eksporterer LogicNodes organisationernes data i et struktureret, almindeligt anvendt og maskinlæsbart format (såsom JSON eller CSV) inden for 10 arbejdsdage; sletningen sættes i bero, indtil eksporten er leveret. Derefter slettes data som ovenfor.
 
 **Sletning i løbet af aftalen.** Kunden kan til enhver tid slette data via platformen eller skriftligt til kontakt@logicnodes.ai. Sletningen får virkning efter perioderne i [bilag II](#annex-ii); sikkerhedskopier udløber inden for 30 dage derefter.
 
@@ -501,7 +501,7 @@ LogicNodes kan opdatere Del B og bilagene, herunder de afsnit om dataopbevaring,
 **Kategorier af registrerede, hvis personoplysninger behandles**
 
 - Kundens personer (workspace-medlemmer og -admins) og Klienternes personer, hvor Kunden har organisationer for Klienter.
-- Personer, hvis data indgår i Kundens indhold og forbundne tjenester.
+- Personer, hvis data indgår i Kundens indhold og forbundne tjenester (for eksempel Kundens egne kunder, leverandører, kontakter og medarbejdere).
 - Personer i optagelser.
 - App-brugere.
 - Afsendere og modtagere af agenters e-mail og afsendere af webhook-kald.
@@ -509,12 +509,12 @@ LogicNodes kan opdatere Del B og bilagene, herunder de afsnit om dataopbevaring,
 
 **Kategorier af personoplysninger, der behandles**
 
-- Identitets-, konto- og adgangsoplysninger.
+- Identitets-, konto- og adgangsoplysninger (e-mail, navn, billede, login-identiteter, totrinsfaktorer, pladser og adgange).
 - Samtaleindhold, herunder filer og værktøjsresultater.
 - Optagelser og transskriptioner.
 - Hukommelse og viden. De er Kundens indhold og bruges ikke til LogicNodes' egne formål, heller ikke til at udvikle platformen.
-- Data fra forbundne tjenester.
-- Konto- og betalingsdata fra Bank Connect, herunder modparter.
+- Data fra forbundne tjenester (e-mail, dokumenter, kalendere, kontakter, webshop-ordrer).
+- Konto- og betalingsdata fra Bank Connect (kontonumre, posteringer, modparters navne og konti, hvem der godkendte en betaling, bankens svar).
 - Agenters e-mails med vedhæftninger og webhook-kald.
 - Apps' data samt App-brugeres e-mailadresser og besøgsbeviser.
 - Enhedsdata og push-token for telefonappen.
@@ -551,32 +551,33 @@ De foranstaltninger, LogicNodes som minimum gennemfører efter bestemmelse 7.4. 
 
 **1. Pseudonymisering og kryptering**
 
-- Kryptering af lagrede data i database, hemmeligheder og filer; TLS for al trafik.
+- Kryptering af lagrede data i database, hemmeligheder og filer, varetaget af hostingudbyderne; TLS for al trafik.
 - Sikkerhedskopier af databasen krypteres, inden de forlader databaseværtens netværk.
 - Pseudonyme identifikatorer (tilfældige UUID'er); webhook-nøgler gemmes kun som hash.
 - Pakkesager indeholder maskeret indhold i stedet for rigtige værdier ([B.10](#package-issues)).
 
 **2. Fortrolighed, integritet, tilgængelighed og robusthed**
 
-- Organisationer er adskilt med PostgreSQL row-level security. Data krydser kun organisationer, hvor Kundens personer vælger det (pladser i flere workspaces, workspace-admins, Pakkesager eller læsning af en anden organisations pakkeindhold, som så kører på LogicNodes' egen AI-konto).
+- Organisationer er adskilt med PostgreSQL row-level security. Data krydser kun organisationer, hvor Kundens personer vælger det: en person kan have pladser i flere workspaces; workspace-admins har adgang til alle organisationer i deres workspace; en Pakkesag sender maskeret indhold til skaberen; en samtale kan læse en anden organisations pakkeindhold og kører så på LogicNodes' egen AI-konto.
+- Administreret database (Supabase, Frankfurt); backend-servere hos Hetzner (Nürnberg); en separat backupserver hos Hetzner (Helsinki).
 - Hastighedsbegrænsning, daglige forbrugsgrænser på offentlige app-indgange, inputvalidering og parameteriserede forespørgsler.
 
 **3. Genoprettelse af tilgængelighed efter en hændelse**
 
 - Natlige krypterede sikkerhedskopier af databasen og krypterede kopier af gemte filer på en Hetzner Storage Box i Helsinki samt Supabases daglige sikkerhedskopier, opbevaret som i [bilag II](#annex-ii).
-- Gendannelsestest i en midlertidig database på backupserveren.
+- Gendannelsestest køres regelmæssigt på backupserveren i en midlertidig database, som fjernes bagefter; den seneste blev bestået den 12. november 2026.
 
 **4. Afprøvning og vurdering af foranstaltningerne**
 
-- Årlig penetrationstest, den første i 1. kvartal 2027.
+- Penetrationstest: endnu ingen gennemført; den første er planlagt til 1. kvartal 2027, derefter årligt.
 - Automatiseret sårbarhedsscanning (GitHub Dependabot).
 - Regelmæssige gennemgange af revisionslogge og underdatabehandlere; årlige sikkerhedsvurderinger.
 
 **5. Brugeridentifikation og -godkendelse**
 
-- Login med e-mail og adgangskode, Google, Microsoft eller Apple; valgfrit totrinslogin (TOTP); kortlivede signerede tokens; sessioner udløber efter 30 dage uden brug.
+- Login med e-mail og adgangskode, Google eller Microsoft samt Log ind med Apple i telefonappen; valgfrit totrinslogin (TOTP); kortlivede signerede tokens; sessioner udløber efter 30 dage uden brug.
 - Eksterne brugere af apps logger ind med en engangskode pr. e-mail; anonyme besøgende i apps har et besøgsbevis, der gælder i 90 dage.
-- Pladser i workspaces og adgangene Kan bruge eller Kan redigere, som kontrolleres igen ved hver skrivning.
+- Pladser i workspaces og adgangene Kan bruge eller Kan redigere til en organisation eller en enkelt ting, givet til personer, teams eller alle, som kontrolleres igen ved hver skrivning.
 
 **6. Beskyttelse af data under overførsel**
 
@@ -585,7 +586,7 @@ De foranstaltninger, LogicNodes som minimum gennemfører efter bestemmelse 7.4. 
 **7. Beskyttelse af data under lagring**
 
 - Kryptering af lagrede data; hemmeligheder i Supabase Vault, hvor værdier fra udveksling af adgangsoplysninger, såsom Bank Connect-nøgler, krypteres yderligere; skrivning af hemmeligheder revisionslogges.
-- Bank Connect: en 2048-bit RSA-signeringsnøgle pr. bankaftale, som kun bruges til at signere Kundens forespørgsler og betalinger til Kundens egen bank og slettes 30 dage efter, at forbindelsen er afbrudt.
+- Bank Connect: en 2048-bit RSA-signeringsnøgle, genereret af LogicNodes pr. bankaftale ved aktivering, som kun bruges til at signere Kundens forespørgsler og betalinger til Kundens egen bank og slettes 30 dage efter, at forbindelsen er afbrudt.
 
 **8. Fysisk sikkerhed**
 
@@ -593,7 +594,7 @@ De foranstaltninger, LogicNodes som minimum gennemfører efter bestemmelse 7.4. 
 
 **9. Logning af hændelser**
 
-- Revisionslogge over ændringer i organisationer og workspaces, skrivning af hemmeligheder, sletninger, alle medarbejderhandlinger (hver knyttet til en ansvarlig medarbejder) samt Supportbesøg, og hvad der blev åbnet under dem.
+- Revisionslogge over ændringer i organisationer og workspaces, skrivning af hemmeligheder, sletning af konti, organisationer og workspaces, alle medarbejderhandlinger (hver knyttet til en ansvarlig medarbejder) samt Supportbesøg, og hvad der blev åbnet under dem.
 - Revisionsregistreringer er LogicNodes' egne registreringer som dataansvarlig ([B.4](#roles)), opbevares som på [siden om opbevaring af data](/da/data-retention/#audit-log) og ændres eller slettes ikke før udgangen af deres periode.
 - Revisionslogge for Kundens egne organisationer efter anmodning til kontakt@logicnodes.ai i et læsbart format inden for 5 arbejdsdage.
 - Driftslogge som på [siden om opbevaring af data](/da/data-retention/#logs); overvågning med automatiske alarmer.
@@ -639,8 +640,8 @@ Kunden har givet tilladelse til følgende underdatabehandlere (bestemmelse 7.7, 
 | Mailgun Technologies, Inc. (Sinch AB) | Afsendelse og modtagelse af e-mail | EU (Belgien); support fra USA | DPF |
 | Google Cloud EMEA Limited (Vertex AI) | AI-modeller (Claude, drevet af Google; Anthropic modtager ingen data) | EU | Ingen (aftalepart i EØS); Googles videreoverførsler efter DPF |
 | Mistral AI SAS | AI-modeller (Mistral) | Frankrig | Ingen (EU) |
-| Apple Inc. | Push-beskeder (kun push-token og en fast tekst) | USA | Ingen (Apple tilbyder intet) |
-| Google LLC (Firebase Cloud Messaging) | Push-beskeder (kun push-token og en fast tekst) | USA | DPF |
+| Apple Inc. | Push-beskeder (push-token, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element) | USA | Ingen (Apple tilbyder intet) |
+| Google LLC (Firebase Cloud Messaging) | Push-beskeder (som for Apple) | USA | DPF |
 
 <!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
 | Microsoft Ireland Operations Limited (Azure OpenAI Service) | AI-modeller (OpenAI) | EU | Ingen ved normal brug; fjernadgang efter DPF |
@@ -650,10 +651,10 @@ Kunden har givet tilladelse til følgende underdatabehandlere (bestemmelse 7.7, 
 
 | Underdatabehandler | Formål | Placering | Overførsel |
 |---|---|---|---|
-| Anthropic Ireland, Limited (modtager Anthropic, PBC) | AI-modeller (Claude) | USA | Ingen (aftalepart i EØS); Anthropics videreoverførsel efter SCC |
+| Anthropic Ireland, Limited (modtager Anthropic, PBC) | AI-modeller (Claude) | USA (global routing) | Ingen (aftalepart i EØS); Anthropics videreoverførsel efter SCC |
 | OpenAI Ireland Ltd (modtager OpenAI OpCo, LLC) | AI-modeller | USA | Ingen (aftalepart i EØS); videreoverførsel efter SCC |
 | Google Cloud EMEA Limited (Gemini API; modtager Google LLC) | AI-modeller (Gemini) | USA og andre lande | DPF |
-| SpaceX Super Intelligence LLC (xAI) | AI-modeller (Grok), nul-datalagring | USA | SCC |
+| SpaceX Super Intelligence LLC (xAI) | AI-modeller (Grok), nul-datalagring | USA (ingen garanti for behandlingsregion) | SCC |
 | Brave Software, Inc. | Websøgning (forespørgsler opbevares i op til 90 dage) | USA | SCC, som efter Braves oplysninger ikke omfatter søgeforespørgsler |
 | Eleven Labs Inc. | Transskription, diktering og oplæsning | USA | DPF |
 

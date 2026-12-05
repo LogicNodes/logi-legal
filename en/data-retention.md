@@ -60,13 +60,13 @@ Disconnecting does not cancel the certificate at the bank: ask your bank to bloc
 | Data | How long it is kept |
 |---|---|
 | Your account and profile (e-mail, name, picture, preferences) | Until your account is deleted (section 5). |
-| An account LogicNodes reasonably believes is abandoned | May be deleted after notice by e-mail ([Terms §11.1](/en/terms/)). |
+| A workspace LogicNodes reasonably believes is abandoned | Closed after an e-mail to its workspace admins; deleted 30 days later ([Terms §11.1](/en/terms/)). |
 | Invitations | **7 days** after accepted or expired. |
 | Inbox items | **90 days** after resolved. |
 | Phones signed in to the app | **270 days** unseen. |
-| People outside the organization who sign in to an app with an e-mail code | **30 days** without sign-in, unless an app or open invitation still names them. |
+| People outside the organization who sign in to an app with an e-mail code | Deleted by a weekly clean-up after **30 days** without sign-in (so within 37 days), unless an app or open invitation still names them. |
 | Your data export (ZIP file) | **7 days**; the download link works 24 hours. |
-| Support requests | **3 years** after closing, or with the requester's account. |
+| Support requests | **3 years** after closing. If the requester deletes their account, the request is closed and their e-mail address removed from it. |
 | Package issues (sent to a package's creator) | **24 months** after closing. |
 | Outside AI connections | Unused authorisations revoked after 90 days, deleted 90 days later. Call and read records: 30 days; reads marked as evidence of disclosure: 400 days. |
 
@@ -105,7 +105,7 @@ A clean-up runs every night at **02:00 UTC** and removes data that has reached t
 
 **Your own data.** **Download everything about me** in your settings creates one ZIP file with your data from every organization you belong to: your profile, preferences and what Logi remembers about you; sign-in identities and phones; organizations and access; conversations you started (JSON and Markdown, with files); your transcriptions and recordings; your own connections (without secrets); invitations you sent; your support requests; and apps you created. We tell you in your Inbox and by e-mail when it is ready (periods in section 2.4). Up to 10 exports a day.
 
-**An organization's or workspace's data.** A workspace admin can request an export at kontakt@logicnodes.ai. We deliver it in a structured, commonly used, machine-readable format within 10 business days.
+**An organization's or workspace's data.** There is no self-service export of a whole organization or workspace; a workspace admin can request one at kontakt@logicnodes.ai. We deliver it in a structured, commonly used, machine-readable format (such as JSON or CSV) within 10 business days.
 
 ---
 
@@ -134,7 +134,7 @@ Logs record what happened in Logi AI. We keep them as controller for a fixed per
 
 ### 6.1 The audit log {#audit-log}
 
-**What a record holds.** The event; who did it (user ID, or the staff member and the person they acted for); the workspace, organization, app or item it concerns, with the organization's name; old and new values of changed settings; IP address, browser (user agent) and sign-in session; and the time. Content, e-mail addresses and code are referred to, not copied, except in changed setting values (such as a billing contact) and in the record of a deleted account, which holds that person's e-mail address and name. Audit records cannot be changed or deleted before their period ends, and stay when what they concern is deleted.
+**What a record holds.** The event; who did it (user ID, or the staff member and the person they acted for); the workspace, organization, app or item it concerns, with the organization's name; old and new values of changed settings; IP address, browser (user agent) and sign-in session; and the time. Content, e-mail addresses and code are referred to, not copied, except in changed setting values (such as a billing contact); the records of a deleted account and of a person removed from a workspace, which hold that person's e-mail address and name; and staff records of a removed staff seat or a restored workspace admin, which hold that person's e-mail address. Audit records cannot be changed or deleted before their period ends, and stay when what they concern is deleted.
 
 **Kept 5 years** from the event:
 
@@ -145,7 +145,7 @@ Logs record what happened in Logi AI. We keep them as controller for a fixed per
 - the record, in each workspace, that a person's seat was removed because their account was deleted (no e-mail address or name);
 - the record that a workspace was deleted.
 
-**Kept 1 year** from the event: every other record, including changes to organizations, workspaces, access and settings; writes of secrets; deletions of organizations; and the record of someone deleting their own account (with their e-mail address and name). An account deletion carried out by staff is a staff action and kept 5 years.
+**Kept 1 year** from the event: every other record, including changes to organizations, workspaces, access and settings; writes of secrets; deletions of organizations; the record of someone deleting their own account; and the record of a workspace admin removing a person, also when the removal erases them (both with the person's e-mail address and name). An account deletion carried out by staff is a staff action and kept 5 years.
 
 **Why these periods.**
 
@@ -163,7 +163,7 @@ Logs record what happened in Logi AI. We keep them as controller for a fixed per
 | Sign-in log (Supabase) | Sign-in and account events, IP address | With the person's account; **3 years** at most. |
 | AI model call records | Model, amounts, cost, organization and conversation; no content or user ID | **13 months**. |
 | Credit ledger and refused-credit records | Credit changes, who made them, a note | **13 months**. |
-| Payment events from Stripe | Workspace and Stripe references | **13 months** after processing. |
+| Payment events from Stripe | Workspace and Stripe references | **13 months** after receipt. |
 | Server logs | User IDs; e-mail addresses in some entries; IP addresses and status of refused or failed requests; for browser sessions, the session, organization and websites reached | **3 years** at most. |
 
 **When a person, organization or workspace is deleted,** the person's sign-in log goes with their account (section 5). Audit records stay for their period (section 6.1), with the person's user ID, IP address and browser and the organization's name. Support visit records stay, without the references to the person or organization.

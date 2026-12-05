@@ -32,7 +32,7 @@ Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er D
 - **Biometrisk oplåsning** - slår du det til, gemmes din e-mail og adgangskode på telefonen, kan kun læses, når dit fingeraftryk eller ansigt er genkendt, og bruges kun til at logge dig ind.
 - **Optagelse** - appen kan optage og uploade i baggrunden. Optagelser er Kundens indhold ([afsnit 6](#customer-data)).
 - **Din telefon** - push-token, telefonmodel, styresystem og appversion, registreret, når du tillader beskeder.
-- **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet og en fast tekst ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
+- **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
 - **Skrifttyper** - følger med appen og hentes ikke fra Google.
 
 ### 2.2 Cookies, og hvad vi ikke indsamler
@@ -51,7 +51,7 @@ Vi bruger oplysningerne til at logge dig ind, drive Logi AI, tilpasse Logis svar
 | Fakturering via Stripe | Faktureringskontakt, workspacets og virksomhedens navn, adresse, momsnummer, abonnement, forbrug, fakturaer; kortoplysninger (indtastet hos Stripe) | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor); retlig forpligtelse, art. 6, stk. 1, litra c (bogføringslovens § 12, stk. 1) | Faktureringsperioder og forbrug: 5 år fra regnskabsårets udgang. Creditposteringer og Stripe-hændelser: 13 måneder. Stripe: egne vilkår ([afsnit 5](#recipients)) |
 | Sanktionsscreening ([vilkårene §3.5](/da/vilkaar/#sanctions)) | Navnene på workspacet og dets organisationer; navn, land og skatte-ID i faktureringsoplysningerne | Retlig forpligtelse, art. 6, stk. 1, litra c (forordning (EU) nr. 269/2014 og 833/2014) | Kundeforholdet og derefter 5 år |
 | Supportbesøg og medarbejderes adgang | Medarbejderens identitet, hvem eller hvad der blev besøgt, begrundelse, åbnede samtaler, foretagne ændringer, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (support, platformsintegritet) | Revisionsregistreringer 5 år; listen under Indstillinger → Support 3 år; medarbejderes visninger 1 år |
-| Revisionslogge | Bruger-ID, IP-adresse, browser, hændelse, hvad den vedrører; for en slettet konto dens e-mail og navn | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 eller 5 år ([opbevaring af data, afsnit 6.1](/da/data-retention/#audit-log)) |
+| Revisionslogge | Bruger-ID, IP-adresse, browser, hændelse, hvad den vedrører; for en slettet konto eller en fjernet person deres e-mail og navn | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 eller 5 år ([opbevaring af data, afsnit 6.1](/da/data-retention/#audit-log)) |
 | Registrering af en slettet konto | E-mail, navn, hvordan og af hvem den blev slettet | Legitime interesser, art. 6, stk. 1, litra f (svindel, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 år |
 | Loginlog | Login- og kontohændelser, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed) | Med din konto; højst 3 år |
 | Serverlogge | Bruger-ID'er; e-mailadresser i nogle poster; IP-adresser for afviste eller fejlede forespørgsler | Legitime interesser, art. 6, stk. 1, litra f (drift og sikring af tjenesten) | Højst 3 år |
@@ -70,7 +70,7 @@ Vi bruger ingen oplysninger til annoncering eller til formål, der ikke står he
 
 **Samtykke.** Behandlingerne i tabellen bygger ikke på samtykke. Beder vi om dit samtykke til andet, kan du til enhver tid trække det tilbage, lige så let som du gav det, uden at det berører den tidligere behandling.
 
-**Skal du give os oplysningerne?** Din e-mailadresse er nødvendig for at oprette en konto og logge ind. Faktureringsoplysningerne er nødvendige for Kundens aftale, og bogføringsloven kræver, at vi opbevarer dem. Ingen lov eller aftale kræver resten: du vælger selv at give det, eller det opstår, når du bruger Logi AI.
+**Skal du give os oplysningerne?** Din e-mailadresse er nødvendig for at oprette en konto og logge ind; uden den kan du ikke bruge Logi AI. Faktureringsoplysningerne er nødvendige for Kundens aftale, og bogføringsloven kræver, at vi opbevarer dem. Ingen lov eller aftale kræver resten: du vælger selv at give det, eller det opstår, når du bruger Logi AI.
 
 **Hvor oplysningerne kommer fra.** Mest fra dig selv. Desuden: din identitet fra Google, Microsoft eller Apple, når du logger ind med dem; dit navn, din e-mail, plads og adgang fra Kundens workspace-admins og personer, der inviterer dig eller deler med dig; faktureringsoplysninger fra Kundens faktureringskontakt og Stripe; og logposter fra vores systemer, når du, andre i dit workspace eller LogicNodes' medarbejdere handler i din konto.
 
@@ -125,7 +125,7 @@ Vi opbevarer personoplysninger i EU og overfører dem ikke ud af EØS med henbli
 
 Hvor en udbyder behandler oplysninger, vi er dataansvarlige for, uden for EØS, bygger overførslen på **EU-US Data Privacy Framework** (tilstrækkelighedsafgørelsen af 10. juli 2023), hvor udbyderen er certificeret, og ellers på **standardkontraktbestemmelserne** (afgørelse (EU) 2021/914), modul 2. Faktureringsoplysninger, som Stripe, LLC behandler i USA, bygger på Data Privacy Framework, som Stripe, LLC er certificeret under. Kundeindhold, som et valg fra Kunden under standardbehandling sender ud af EØS, overføres efter det grundlag, der står for valget i [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) og i [databehandleraftalen om overførsler](/da/databehandleraftale/#transfers). Kopi af bestemmelserne udleveres på anmodning.
 
-**To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet og en fast tekst. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
+**To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element, aldrig indhold. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
 
 Efter britisk ret bruger vi den britiske internationale dataoverførselsaftale (IDTA) eller UK-tillægget til EU's standardkontraktbestemmelser; efter schweizisk FADP gælder bestemmelserne, idet henvisninger til GDPR læses som FADP og schweizisk ret.
 
@@ -151,9 +151,9 @@ Efter GDPR har du, med de betingelser og undtagelser, forordningen fastsætter, 
 **I dine indstillinger** kan du:
 
 - **"Download alt om mig"**: én ZIP-fil med din profil, dine samtaler og de øvrige oplysninger om dig ([dataopbevaring](/da/data-retention/), afsnit 4). En Kunde kan bede os eksportere en organisations data.
-- Ændre dit navn, billede, sprog og din tidszone; kontakt os for alt andet.
+- Ændre dit navn, billede og sprog; tidspunkter vises i din browsers tidszone. Kontakt os for alt andet.
 - **"Det, Logi husker om mig"**: se og slet Logis noter om dig, eller vælg "Glem alt…" i alle organisationer.
-- **"Slet din konto"** (eller skriv til kontakt@logicnodes.ai); hvordan og hvornår: [dataopbevaring](/da/data-retention/#deletion), afsnit 5. Vi beholder kun de revisions- og faktureringsregistreringer og serverlogge, der står i [afsnit 3](#legal-bases). Indhold i en organisation tilhører Kunden: bed Kunden om at slette det.
+- **"Slet din konto"** (eller skriv til kontakt@logicnodes.ai); hvordan og hvornår: [dataopbevaring](/da/data-retention/#deletion), afsnit 5. Vi beholder kun de revisions- og faktureringsregistreringer, supportanmodninger og serverlogge, der står i [afsnit 3](#legal-bases). Indhold i en organisation tilhører Kunden: bed Kunden om at slette det.
 
 Du kan framelde dig ikke-nødvendige beskeder; vi kan stadig sende dem, din kontos sikkerhed kræver.
 

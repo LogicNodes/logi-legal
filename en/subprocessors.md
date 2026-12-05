@@ -21,11 +21,11 @@ Services the Customer connects (integrations, banks, the workspace's own AI acco
 
 ## Where processing happens {#where-processing-happens}
 
-**By default (standard processing), conversation content goes to Claude through Google Cloud Vertex AI in the EU, and Logi AI's data is stored in the EU**, by the sub-processors in the first table. Some of them are US-owned or give support from the USA; each row names its transfer mechanism. Push notifications to the phone app pass through Apple and Google in the USA and carry only a push token and a fixed text.
+**By default (standard processing), conversation content goes to Claude through Google Cloud Vertex AI in the EU, and Logi AI's data is stored in the EU**, by the sub-processors in the first table. Some of them are US-owned or give support from the USA; each row names its transfer mechanism. Push notifications to the phone app pass through Apple and Google in the USA and carry only a push token, a fixed text and random identifiers that only Logi AI can link to an item.
 
-**Standard processing also uses the services in the second table:** web search (Brave) and the voice features (ElevenLabs), which are on by default and a Workspace Admin can turn off, and any AI provider outside the EU the Customer chooses (Anthropic's API, OpenAI, Gemini API, xAI). Using them is the Customer's documented instruction to use these sub-processors and to transfer the data to them, where it may be processed in the USA under the EU-US Data Privacy Framework or the SCCs. The Customer must not send data that the chosen provider's terms do not allow ([DPA B.5](/en/data-processing-agreement/#processing-modes)).
+**Standard processing also uses the services in the second table:** web search (Brave) and the voice features (ElevenLabs), which are on and are off only under EU processing, and any AI provider outside the EU the Customer chooses (Anthropic's API, OpenAI, Gemini API, xAI). Using them is the Customer's documented instruction to use these sub-processors and to transfer the data to them, where it may be processed in the USA under the EU-US Data Privacy Framework or the SCCs. The Customer must not send data that the chosen provider's terms do not allow ([DPA B.5](/en/data-processing-agreement/#processing-modes)).
 
-**EU processing.** A Workspace Admin can switch on **EU processing** for the workspace or for one organization. Under EU processing:
+**EU processing.** A Workspace Admin can switch on **EU processing** for the workspace or for one organization, in the platform's settings or by asking Logi. Under EU processing:
 
 - only the EU AI providers in the first table are used: Claude through Google Cloud Vertex AI and Mistral through Mistral AI<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->; a model call with no EU route is refused, never moved outside the EU, and a conversation that reads content of an organization under EU processing runs on an EU route;
 - the workspace's own AI accounts ([DPA B.12](/en/data-processing-agreement/#sub-processor-terms)) are used only where set to an EU region;
@@ -44,8 +44,8 @@ Services the Customer connects (integrations, banks, the workspace's own AI acco
 | [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (part of Sinch AB) | Sending and receiving e-mail | E-mail addresses, names, message content and attachments; mail to customers' own domains kept up to 3 days | EU (Belgium); support from the USA | EU-US Data Privacy Framework |
 | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI models (Claude) | Conversation content | EU multi-region | No transfer; any onward transfer is Google's (Google LLC is DPF-certified) |
 | [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI models (Mistral) | Conversation content | France | EU entity, no transfer |
-| [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push notifications (iPhone app) | Push token and a fixed text only; an undelivered notification is kept at most 24 hours | USA | None: not DPF-certified, and no SCCs offered for this service |
-| [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push notifications (Android app) | Push token and a fixed text only | USA | EU-US Data Privacy Framework |
+| [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push notifications (iPhone app) | Push token, a fixed text and random identifiers only Logi AI can link to an item; an undelivered notification is kept at most 24 hours | USA | None: not DPF-certified, and no SCCs offered for this service |
+| [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push notifications (Android app) | Push token, a fixed text and random identifiers only Logi AI can link to an item | USA | EU-US Data Privacy Framework |
 
 <!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
 | [**Microsoft Ireland Operations Limited**](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) (Azure OpenAI Service, EU region) | AI models (OpenAI's models) on an EU route | Conversation content (prompts and responses) | EU region | Microsoft's data protection terms; none in normal use (EU region); for remote access, EU-US Data Privacy Framework (Microsoft Corporation is certified) |
@@ -66,7 +66,7 @@ Never for Art. 9 or 10 data. Where the contract is with a provider's entity in I
 | AI models (Gemini API) | Conversation content | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Gemini API), with Google LLC (USA) as recipient | USA and other countries where Google has facilities | EU-US Data Privacy Framework |
 | AI models (xAI's Grok) | Conversation content | [**SpaceX Super Intelligence LLC**](https://x.ai/legal/data-processing-addendum) (xAI; formerly X.AI LLC) | USA (no region guarantee) | SCC (EU 2021/914), Module 3. Not DPF-certified. |
 | Web search | Search queries, which can contain personal data | [**Brave Software, Inc.**](https://trust.brave.app/resources) | USA | SCC (EU 2021/914), which Brave states do not cover search queries. Not DPF-certified. |
-| Voice: transcription, dictation and read-aloud | Audio recordings, transcripts, message text | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | EU-US Data Privacy Framework |
+| Voice: transcription, dictation and read-aloud | Audio (recordings and live dictation), transcripts, message text | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | EU-US Data Privacy Framework |
 
 ---
 
@@ -78,12 +78,12 @@ LogicNodes does not use Customer Content to train AI models. Each provider's han
 |---|---|---|
 | OpenAI | Not used for training | Zero data retention |
 | Anthropic (API) | Not used for training | Deleted within 30 days |
-| Google (Gemini API) | Not used to improve Google's products | Kept up to 55 days for abuse monitoring |
-| Google Cloud (Vertex AI, Claude) | Not used for training | Not logged; held in a prompt cache in the EU for at most one hour |
+| Google (Gemini API) | Not used to improve Google's products (paid tier) | Kept up to 55 days for abuse monitoring |
+| Google Cloud (Vertex AI, Claude) | Not used for training | Request-response logging off; prompt cache in the EU, at most one hour |
 | Brave (web search) | Used only for billing, troubleshooting and abuse prevention | Queries kept up to 90 days |
 | xAI | Not used for training | Zero data retention: deleted within an hour |
-| Mistral AI | Not used for training | Kept for 30 days for abuse monitoring |
-| ElevenLabs | Not used to improve ElevenLabs' services | No zero data retention |
+| Mistral AI | Not used for training (opt-out set) | Kept for 30 days for abuse monitoring |
+| ElevenLabs | Not used to improve ElevenLabs' services (opt-out set) | Zero data retention not set |
 
 <!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
 | Microsoft (Azure OpenAI, EU) | Not used for training (Microsoft's product terms) | Abuse monitoring as set out in Microsoft's terms |

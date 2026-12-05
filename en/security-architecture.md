@@ -16,7 +16,7 @@ lang_equivalent: /da/sikkerhedsarkitektur/
 
 ## Executive Summary
 
-This page describes how Logi AI, including the apps customers build on it, protects data. The binding measures are in [DPA Annex III](/en/data-processing-agreement/#annex-iii). We do **not** use customer data to train or fine-tune AI models.
+This page describes how Logi AI (the web app, the phone app and the apps customers build on it) protects data. The binding measures are in [DPA Annex III](/en/data-processing-agreement/#annex-iii). We do **not** use customer data to train or fine-tune AI models.
 
 ## Authentication & Access Control
 
@@ -25,23 +25,24 @@ This page describes how Logi AI, including the apps customers build on it, prote
 Sign-in, two-step sign-in, sessions and the access model are set out in [Annex III, section 5](/en/data-processing-agreement/#annex-iii). In addition:
 
 - Passwords are hashed and salted by our authentication provider (SOC 2 Type II); LogicNodes stores no passwords itself.
+- With biometric unlock on, the phone app keeps the person's e-mail and password on the device, readable only after the device's biometric check.
 - Access levels are re-read on every change, so a person whose access is lowered cannot write with a token they still hold. Permissions are enforced in the database (row-level security) and in the application.
 
 ## Data Security
 
 ### Multi-Tenant Isolation
 
-Organizations are logically isolated by row-level security in the database; every data access needs an explicit organization context, and isolation is covered by tests. Where data crosses organizations by the Customer's choice is listed in [Annex III, section 2](/en/data-processing-agreement/#annex-iii).
+Organizations are logically isolated by row-level security in the database, keyed on each request's signed token; every data access needs an explicit organization context, and isolation is covered by tests. Where data crosses organizations by the Customer's choice is listed in [Annex III, section 2](/en/data-processing-agreement/#annex-iii).
 
 ### Environment Isolation
 
-- Production and non-production are separate, with distinct databases, keys and secret stores.
-- Production data is not copied into development or test environments. Restore drills of production backups run regularly, in a temporary environment deleted afterwards.
+- Production and non-production run in separate Supabase projects, with distinct databases, keys and secret stores.
+- Production data is not copied into development or test environments. Restore drills of production backups run regularly and before every irreversible migration step, only on the backup host in Helsinki, in a temporary database deleted afterwards.
 - Backend access to production is restricted, MFA-protected and audit-logged.
 
 ### Encryption {#encryption}
 
-- **At rest:** the database and file storage are encrypted. Secrets for connections (passwords, keys and tokens) are kept in an encrypted secret store, and secrets received when an integration is activated, such as a Bank Connect key, are additionally encrypted. Writes of secrets are audit-logged.
+- **At rest:** the database and file storage are encrypted by the hosting providers. Secrets for connections (passwords, keys and tokens) are kept in an encrypted secret store, and secrets received when an integration is activated, such as a Bank Connect key, are additionally encrypted. Writes of secrets are audit-logged.
 - **Backups:** database backups are encrypted before they leave the server.
 - **In transit:** TLS 1.2 or higher, with HTTPS enforced.
 
@@ -49,9 +50,9 @@ Organizations are logically isolated by row-level security in the database; ever
 
 LogicNodes holds these keys and passwords only to act for the Customer.
 
-- **Bank Connect:** the signing key is created by the platform, stored encrypted, used only in memory to sign the Customer's requests and payments, and never returned. The bank's activation code is used once and deleted. Every request to the bank is signed, the bank's replies are encrypted, and the bank's signatures are verified, with anything unsigned refused. Use and approvals are governed by the [Terms](/en/terms/#bank-connect).
+- **Bank Connect:** the signing key is created by the platform, stored encrypted, used only in memory to sign the Customer's requests and payments, and never returned. The bank's activation code is used once and deleted in the same step, never passing through a conversation. Every request to the bank is signed, the bank's replies are encrypted, and the bank's signatures are verified against pinned root certificates, with anything unsigned refused. Renewal: about 60 days before expiry, with a new key; the bank revokes the old certificate 48 hours later. Use and approvals are governed by the [Terms](/en/terms/#bank-connect).
 - **Websites (in preview):** website passwords and two-step codes can only be filled in on that sign-in's own websites, never read back. MitID, NemLog-in and personal bank sign-ins are never stored. Browser traffic is restricted to the public internet and logged.
-- **Private databases (SQL Query):** reached only through an IPsec tunnel into the Customer's network, firewalled to the platform's addresses, with its key in the encrypted secret store.
+- **Private databases (SQL Query):** reached only through a site-to-site IPsec tunnel into the Customer's network, one per organization and destination, firewalled to the platform's addresses, with its key in the encrypted secret store.
 
 ### Staff and Admin Access {#staff-access}
 

@@ -30,7 +30,7 @@ We are established in Denmark and subject to the GDPR; our lead supervisory auth
 - **Biometric unlock** - if you turn it on, your e-mail and password are kept on your phone, readable only after your fingerprint or face is recognised, and used only to sign you in.
 - **Recording** - the app can record and upload in the background. Recordings are Customer content ([Section 6](#customer-data)).
 - **Your phone** - push token, phone model, operating system and app version, registered when you allow notifications.
-- **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token and a fixed text ([sub-processor list](/en/subprocessors/#eu-processing)).
+- **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token, a fixed text and random identifiers that only Logi AI can link to an item ([sub-processor list](/en/subprocessors/#eu-processing)).
 - **Fonts** - bundled in the app, not downloaded from Google.
 
 ### 2.2 Cookies, and what we do not collect
@@ -49,7 +49,7 @@ We use this data to sign you in, run Logi AI, tailor Logi's answers, bill the wo
 | Billing, through Stripe | Billing contact, workspace and business name, address, VAT number, plan, usage, invoices; card details (entered with Stripe) | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below); legal obligation, Art. 6(1)(c) (bogføringsloven § 12(1)) | Billing periods and usage: 5 years from end of financial year. Credit ledger and Stripe events: 13 months. Stripe: its own terms ([Section 5](#recipients)) |
 | Sanctions screening ([Terms §3.5](/en/terms/#sanctions)) | Names of the workspace and its organizations; name, country and tax ID in the billing details | Legal obligation, Art. 6(1)(c) (Regulations (EU) No 269/2014 and 833/2014) | The customer relationship, then 5 years |
 | Support visits and staff access | Staff identity, who or what was visited, reason, conversations opened, changes made, IP address | Legitimate interests, Art. 6(1)(f) (support, platform integrity) | Audit records 5 years; list in Settings → Support 3 years; staff views 1 year |
-| Audit logs | User ID, IP address, browser, event, what it concerns; for a deleted account, its e-mail and name | Legitimate interests, Art. 6(1)(f) (security, legal claims); erasure limited by Art. 17(3)(e) | 1 or 5 years ([data retention §6.1](/en/data-retention/#audit-log)) |
+| Audit logs | User ID, IP address, browser, event, what it concerns; for a deleted account or a removed person, their e-mail and name | Legitimate interests, Art. 6(1)(f) (security, legal claims); erasure limited by Art. 17(3)(e) | 1 or 5 years ([data retention §6.1](/en/data-retention/#audit-log)) |
 | Record of a deleted account | E-mail, name, how and by whom it was deleted | Legitimate interests, Art. 6(1)(f) (fraud, legal claims); erasure limited by Art. 17(3)(e) | 1 year |
 | Sign-in log | Sign-in and account events, IP address | Legitimate interests, Art. 6(1)(f) (security) | With your account; 3 years at most |
 | Server logs | User IDs; e-mail addresses in some entries; IP addresses of refused or failed requests | Legitimate interests, Art. 6(1)(f) (operating and securing the service) | 3 years at most |
@@ -68,7 +68,7 @@ We use no data for advertising or for purposes not listed here, and we do not us
 
 **Consent.** The processing in the table is not based on consent. Where we ask for your consent to something else, you can withdraw it at any time, as easily as you gave it, without affecting earlier processing.
 
-**Do you have to give us the data?** Your e-mail address is needed to create an account and sign in. Billing data is needed for the Customer's contract, and the Bookkeeping Act requires us to keep it. No law or contract requires the rest: you choose to give it, or it arises as you use Logi AI.
+**Do you have to give us the data?** Your e-mail address is needed to create an account and sign in; without it you cannot use Logi AI. Billing data is needed for the Customer's contract, and the Bookkeeping Act requires us to keep it. No law or contract requires the rest: you choose to give it, or it arises as you use Logi AI.
 
 **Where the data comes from.** Mostly from you. Also: your identity from Google, Microsoft or Apple when you sign in with them; your name, e-mail, seat and access from the Customer's workspace admins and people who invite you or share with you; billing data from the Customer's billing contact and Stripe; and log entries from our systems as you, others in your workspace or LogicNodes staff act in your account.
 
@@ -123,7 +123,7 @@ We store personal data in the EU and do not transfer it outside the EEA for stor
 
 Where a provider processes data we control outside the EEA, the transfer relies on the **EU-US Data Privacy Framework** (adequacy decision of 10 July 2023) where the provider is certified, and otherwise on the **Standard Contractual Clauses** (Decision (EU) 2021/914), Module 2. Billing data Stripe, LLC processes in the USA relies on the Data Privacy Framework, under which it is certified. Customer content that a Customer's choice under standard processing sends outside the EEA uses the mechanism listed for that choice in [Where processing happens](/en/subprocessors/#where-processing-happens) and the [DPA on transfers](/en/data-processing-agreement/#transfers). Copies of the clauses are available on request.
 
-**Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token and a fixed text. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
+**Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token, a fixed text and random identifiers that only Logi AI can link to an item, never content. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
 
 Under UK law we use the UK International Data Transfer Agreement or the UK Addendum to the EU clauses; under the Swiss FADP, the clauses apply with references to the GDPR read as the FADP and Swiss law.
 
@@ -149,9 +149,9 @@ Under the GDPR, subject to its conditions and exemptions, you have the right to:
 **In your settings** you can:
 
 - **"Download everything about me"**: one ZIP file with your profile, conversations and other data about you ([Data Retention](/en/data-retention/), section 4). A Customer can ask us to export an organization's data.
-- Change your name, photo, language and time zone; for anything else, contact us.
+- Change your name, photo and language; times are shown in your browser's time zone. For anything else, contact us.
 - **"What Logi remembers about me"**: see and delete Logi's notes about you, or "Forget everything…" in every organization.
-- **"Delete your account"** (or ask kontakt@logicnodes.ai); how and when: [Data Retention](/en/data-retention/#deletion), section 5. We keep only the audit and billing records and server logs in [Section 3](#legal-bases). Content in an organization belongs to the Customer: ask the Customer to delete it.
+- **"Delete your account"** (or ask kontakt@logicnodes.ai); how and when: [Data Retention](/en/data-retention/#deletion), section 5. We keep only the audit and billing records, support requests and server logs in [Section 3](#legal-bases). Content in an organization belongs to the Customer: ask the Customer to delete it.
 
 You can opt out of non-essential messages; we may still send those your account's security needs.
 

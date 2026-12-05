@@ -16,7 +16,7 @@ lang_equivalent: /en/security-architecture/
 
 ## Resumé
 
-Denne side beskriver, hvordan Logi AI, herunder de apps, kunderne bygger på platformen, beskytter data. De bindende foranstaltninger står i [databehandleraftalens bilag III](/da/databehandleraftale/#annex-iii). Vi anvender **ikke** kundedata til træning eller finjustering af AI-modeller.
+Denne side beskriver, hvordan Logi AI (webappen, telefonappen og de apps, kunderne bygger på platformen) beskytter data. De bindende foranstaltninger står i [databehandleraftalens bilag III](/da/databehandleraftale/#annex-iii). Vi anvender **ikke** kundedata til træning eller finjustering af AI-modeller.
 
 ## Autentificering & adgangskontrol
 
@@ -25,23 +25,24 @@ Denne side beskriver, hvordan Logi AI, herunder de apps, kunderne bygger på pla
 Login, totrinslogin, sessioner og adgangsmodellen står i [bilag III, afsnit 5](/da/databehandleraftale/#annex-iii). Desuden:
 
 - Adgangskoder hashes og saltes af vores autentificeringsudbyder (SOC 2 Type II); LogicNodes gemmer ikke selv adgangskoder.
+- Med biometrisk oplåsning slået til gemmer telefonappen personens e-mail og adgangskode på enheden, så de kun kan læses efter enhedens biometriske kontrol.
 - Adgangsniveauer læses på ny ved hver ændring, så en person, hvis adgang er sænket, ikke kan skrive med et token, vedkommende stadig har. Tilladelser håndhæves i databasen (row-level security) og i applikationen.
 
 ## Datasikkerhed
 
 ### Multi-tenant-isolering
 
-Organisationer er logisk isoleret med row-level security i databasen; al dataadgang kræver en eksplicit organisationskontekst, og isoleringen er dækket af tests. Hvor data krydser organisationer efter Kundens valg, står i [bilag III, afsnit 2](/da/databehandleraftale/#annex-iii).
+Organisationer er logisk isoleret med row-level security i databasen, baseret på hver forespørgsels signerede token; al dataadgang kræver en eksplicit organisationskontekst, og isoleringen er dækket af tests. Hvor data krydser organisationer efter Kundens valg, står i [bilag III, afsnit 2](/da/databehandleraftale/#annex-iii).
 
 ### Miljøadskillelse
 
-- Produktion og ikke-produktion er adskilt med separate databaser, nøgler og secret stores.
-- Produktionsdata kopieres ikke til udviklings- eller testmiljøer. Gendannelsesøvelser med sikkerhedskopier af produktionsdata køres regelmæssigt i et midlertidigt miljø, der slettes bagefter.
+- Produktion og ikke-produktion kører i separate Supabase-projekter med separate databaser, nøgler og secret stores.
+- Produktionsdata kopieres ikke til udviklings- eller testmiljøer. Gendannelsesøvelser med sikkerhedskopier af produktionsdata køres regelmæssigt og før hvert uigenkaldeligt migreringstrin, kun på backupserveren i Helsinki, i en midlertidig database, der slettes bagefter.
 - Backend-adgang til produktion er begrænset, MFA-beskyttet og revisionslogget.
 
 ### Kryptering {#encryption}
 
-- **Lagrede data:** database og fillager er krypteret. Hemmeligheder til forbindelser (adgangskoder, nøgler og tokens) opbevares i et krypteret lager til hemmeligheder, og hemmeligheder, der modtages, når en integration aktiveres, f.eks. en Bank Connect-nøgle, krypteres yderligere. Skrivninger af hemmeligheder revisionslogges.
+- **Lagrede data:** database og fillager krypteres af hostingudbyderne. Hemmeligheder til forbindelser (adgangskoder, nøgler og tokens) opbevares i et krypteret lager til hemmeligheder, og hemmeligheder, der modtages, når en integration aktiveres, f.eks. en Bank Connect-nøgle, krypteres yderligere. Skrivninger af hemmeligheder revisionslogges.
 - **Sikkerhedskopier:** databasens sikkerhedskopier krypteres, før de forlader serveren.
 - **Under transport:** TLS 1.2 eller højere, med HTTPS håndhævet.
 
@@ -49,9 +50,9 @@ Organisationer er logisk isoleret med row-level security i databasen; al dataadg
 
 LogicNodes opbevarer disse nøgler og adgangskoder alene for at handle på Kundens vegne.
 
-- **Bank Connect:** signeringsnøglen dannes af platformen, opbevares krypteret, bruges kun i hukommelsen til at signere Kundens forespørgsler og betalinger og returneres aldrig. Bankens aktiveringskode bruges én gang og slettes. Hver forespørgsel til banken signeres, bankens svar er krypteret, og bankens signaturer verificeres, så alt usigneret afvises. Brug og godkendelser er reguleret af [Vilkårene](/da/vilkaar/#bank-connect).
+- **Bank Connect:** signeringsnøglen dannes af platformen, opbevares krypteret, bruges kun i hukommelsen til at signere Kundens forespørgsler og betalinger og returneres aldrig. Bankens aktiveringskode bruges én gang og slettes i samme trin og passerer aldrig gennem en samtale. Hver forespørgsel til banken signeres, bankens svar er krypteret, og bankens signaturer verificeres mod fastlåste rodcertifikater, så alt usigneret afvises. Fornyelse: cirka 60 dage før udløb, med en ny nøgle; banken tilbagekalder det gamle certifikat 48 timer senere. Brug og godkendelser er reguleret af [Vilkårene](/da/vilkaar/#bank-connect).
 - **Websites (i preview):** adgangskoder og totrinskoder til websites kan kun udfyldes på det pågældende logins egne websites og aldrig læses tilbage. MitID, NemLog-in og personlige banklogins gemmes aldrig. Browsertrafik er begrænset til det offentlige internet og logges.
-- **Private databaser (SQL Query):** nås kun via en IPsec-tunnel ind i Kundens netværk, firewall-begrænset til platformens adresser, med nøglen i det krypterede lager til hemmeligheder.
+- **Private databaser (SQL Query):** nås kun via en site-to-site IPsec-tunnel ind i Kundens netværk, én pr. organisation og destination, firewall-begrænset til platformens adresser, med nøglen i det krypterede lager til hemmeligheder.
 
 ### Medarbejder- og administratoradgang {#staff-access}
 

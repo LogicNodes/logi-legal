@@ -27,7 +27,7 @@ Du må ikke anvende platformen til at:
 - Planlægge, iværksætte eller facilitere overbelastningsangreb eller andre cyberangreb;
 - Introducere eller distribuere malware eller anden skadelig kode;
 - Udnytte sikkerhedssårbarheder i platformen eller tredjepartstjenester ud over påvisning på konceptniveau (proof-of-concept) i god tro via ansvarlige kanaler for sårbarhedsrapportering;
-- Jailbreake eller på anden måde omgå sikkerhedsforanstaltninger, indholdsfiltre eller driftsbegrænsninger i AI-modeller, der er tilgængelige via platformen.
+- Forsøge at jailbreake eller på anden måde omgå sikkerhedsforanstaltninger, indholdsfiltre eller driftsbegrænsninger i AI-modeller, der er tilgængelige via platformen.
 
 ---
 
@@ -63,7 +63,7 @@ Du må ikke:
 - Skrabe eller systematisk kopiere platformdata, brugerflader eller proprietært indhold i større omfang;
 - Generere eller distribuere falske anmeldelser, anbefalinger, engagementsmetrikker eller andet indhold, der skal vildlede om et produkt eller en tjeneste.
 
-Henvisning af kunder til Logi AI, også som forhandler under en aftale med LogicNodes, er tilladt. Hver henvist kunde har sit eget workspace og accepterer selv Vilkår og Betingelser. En forhandler optjener provision efter sin aftale og ser navn, plantype og status for hvert henvist workspace, men aldrig dets forbrug eller indhold, og får ingen adgang til det.
+Henvisning af kunder til Logi AI, også som forhandler under en aftale med LogicNodes, er tilladt. Hver henvist kunde har sit eget workspace og accepterer selv Vilkår og Betingelser. En forhandler optjener provision efter sin aftale og ser navn, plantype og status for hvert henvist workspace, men aldrig dets forbrug eller indhold, og får ingen adgang til workspacet.
 
 ---
 
@@ -73,8 +73,8 @@ Logi AI må ikke anvendes som det **primære** automatiserede beslutningssystem,
 
 - **Medicinske og kliniske beslutninger**, f.eks. diagnose, behandling eller triage af patienter;
 - **Juridisk rådgivning til tredjeparter**, f.eks. automatiserede juridiske vurderinger eller dokumenter, der skal fungere som juridisk rådgivning over for en slutbruger;
-- **Finansiel rådgivning til forbrugere**, f.eks. investeringsanbefalinger, egnetheds­vurderinger eller kreditbeslutninger. Dette omfatter ikke betalingsbehandling, fakturering, udgiftskategorisering eller regnskabsautomatisering, hvor du fortsat er ansvarlig for at kontrollere de betalinger, Logi eller en agent forbereder eller sender, og for deres godkendelser og grænser ([Vilkår](/da/vilkaar/#bank-connect));
-- **Styring af kritisk infrastruktur**, f.eks. energi, vand, transport eller beredskab.
+- **Finansiel rådgivning til forbrugere**, f.eks. investeringsanbefalinger, egnetheds­vurderinger eller kreditbeslutninger. Dette omfatter ikke betalingsbehandling, fakturering, udgiftskategorisering eller regnskabsautomatisering, hvor du fortsat er ansvarlig for at kontrollere de betalinger og betalingsanmodninger, Logi eller en agent forbereder eller sender, og for deres godkendelser og grænser ([Vilkår](/da/vilkaar/#bank-connect));
+- **Styring af kritisk infrastruktur**, f.eks. drift, overvågning eller administration af energi, vand, transport eller beredskab.
 
 Anvender du platformen inden for disse områder, er du eneansvarlig for til enhver tid at opretholde kvalificeret menneskelig kontrol og for at opfylde alle sektorspecifikke regulatoriske krav. LogicNodes giver ingen garanti for, at platformen er egnet til nogen af disse områder.
 

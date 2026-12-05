@@ -27,7 +27,7 @@ You must not use the platform to:
 - Plan, launch or facilitate denial-of-service or other cyberattacks;
 - Introduce or distribute malware or any other malicious code;
 - Exploit security vulnerabilities in the platform or any third-party service beyond good-faith proof-of-concept disclosure through responsible disclosure channels;
-- Jailbreak or otherwise circumvent the safety measures, content filters or operating constraints of any AI model available through the platform.
+- Attempt to jailbreak or otherwise circumvent the safety measures, content filters or operating constraints of any AI model available through the platform.
 
 ---
 
@@ -63,7 +63,7 @@ You must not:
 - Scrape or systematically copy platform data, interfaces or proprietary content at scale;
 - Generate or distribute fake reviews, testimonials, engagement metrics or other content designed to mislead about a product or service.
 
-Referring customers to Logi AI, including as a reseller under an agreement with LogicNodes, is permitted. Each referred customer holds its own workspace and accepts the Terms & Conditions itself. A reseller earns a commission under its agreement and sees each referred workspace's name, plan type and status, never its usage or content, and gets no access to it.
+Referring customers to Logi AI, including as a reseller under an agreement with LogicNodes, is permitted. Each referred customer holds its own workspace and accepts the Terms & Conditions itself. A reseller earns a commission under its agreement and sees each referred workspace's name, plan type and status, never its usage or content, and gets no access to the workspace.
 
 ---
 
@@ -73,8 +73,8 @@ Logi AI may not be used as the **primary** automated decision-making system, wit
 
 - **Medical and clinical decisions**, such as diagnosis, treatment or patient triage;
 - **Legal advice to third parties**, such as automated legal assessments or documents intended as legal counsel to an end user;
-- **Financial advice to retail consumers**, such as investment recommendations, suitability assessments or credit decisions. This does not cover payment processing, invoicing, expense categorisation or accounting automation, where you remain responsible for checking the payments Logi or an agent prepares or sends, and for their approvals and limits ([Terms](/en/terms/#bank-connect));
-- **Critical infrastructure control**, such as energy, water, transport or emergency services.
+- **Financial advice to retail consumers**, such as investment recommendations, suitability assessments or credit decisions. This does not cover payment processing, invoicing, expense categorisation or accounting automation, where you remain responsible for checking the payments and payment requests Logi or an agent prepares or sends, and for their approvals and limits ([Terms](/en/terms/#bank-connect));
+- **Critical infrastructure control**, such as operating, monitoring or managing energy, water, transport or emergency services.
 
 If your use involves any of these areas, you are solely responsible for keeping qualified human oversight at all times and for meeting all sector-specific regulatory requirements. LogicNodes does not warrant that the platform is suitable for any of these domains.
 
