@@ -40,9 +40,9 @@ Følgende er **ikke autoriseret** til test:
 
 - Tredjepartstjenester, herunder vores underdatabehandlere (rapportér direkte til dem)
 - Kunders egne domæner, der er koblet til deres apps eller e-mail
-- Bank Connect selv og bankernes systemer. Bank Connect-integrationen i Logi AI er omfattet, men kun på din egen organisation og aftale
-- Fysisk sikkerhed
-- Social engineering
+- Bank Connect selv og bankernes systemer (rapportér til din bank eller til Bank Connect). Bank Connect-integrationen i Logi AI er omfattet, men kun på din egen organisation og aftale
+- Fysisk sikkerhed (kontorer, datacentre)
+- Social engineering (phishing, vishing, pretexting)
 - Denial of Service (DoS/DDoS)
 - Spam eller massemail-test
 - Andre kunders konti eller data
@@ -55,10 +55,10 @@ Følgende er **ikke autoriseret** til test:
 
 | Sværhedsgrad | Eksempler | Mål for afhjælpning |
 |---|---|---|
-| Kritisk (P0) | Authentication bypass; adgang til en anden organisations data; RCE; SQL-injektion med dataadgang; eksponering af nøgler eller hemmeligheder | 24 timer efter bekræftelse |
+| Kritisk (P0) | Authentication bypass; adgang til en anden organisations data; RCE; SQL-injektion med dataadgang eller -ændring; eksponering af nøgler eller hemmeligheder | 24 timer efter bekræftelse |
 | Høj (P1) | XSS; CSRF på autentificerede handlinger; IDOR; SSRF; XXE | 7 dage efter bekræftelse |
-| Mellem (P2) | Privilege escalation; eksponering af følsomme oplysninger; svag kryptografi; usikre sessioner; subdomain takeover | 30 dage |
-| Lav (P3) | Manglende sikkerhedsheadere; clickjacking; åbne omdirigeringer; verbøse fejlmeddelelser; usikre cookies | 90 dage |
+| Mellem (P2) | Privilege escalation; eksponering af følsomme oplysninger; svag kryptografi; usikre sessioner; subdomain takeover med påvist konsekvens | 30 dage |
+| Lav (P3) | Manglende sikkerhedsheadere; clickjacking; åbne omdirigeringer; verbøse fejlmeddelelser; blandet indhold; usikre cookies | 90 dage |
 | Informativ | Versionsoffentliggørelse | Backlog |
 
 ### 3.2 Sårbarheder uden for anvendelsesområdet
@@ -150,7 +150,7 @@ Forskere, der rapporterer gyldige sårbarheder inden for anvendelsesområdet, li
 
 ### 7.2 Bug bounty-program
 
-Der er endnu intet bug bounty-program. Ved ekstraordinære fund kan du skrive til os for at drøfte anerkendelse.
+Der er endnu intet bug bounty-program. Ved ekstraordinære fund (0-day, Kritisk) kan du skrive til os for at drøfte anerkendelse.
 
 ---
 
@@ -174,7 +174,7 @@ Du er ansvarlig for overholdelse af alle gældende love.
 
 ## 9. CVE-tildeling
 
-For sårbarheder, der opfylder CVE-kriterierne, anmoder LogicNodes om en CVE og offentliggør et advisory, der krediterer rapportøren (med tilladelse).
+For sårbarheder, der opfylder CVE-kriterierne, anmoder LogicNodes om en CVE (via MITRE eller GitHub Security Advisories) og offentliggør et advisory, der krediterer rapportøren (med tilladelse).
 
 ---
 
@@ -190,7 +190,7 @@ Følgende er ikke berettiget til at deltage:
 
 ## 11. Politikopdateringer
 
-LogicNodes kan opdatere denne politik. Væsentlige ændringer annonceres på denne side mindst 14 dage, før de træder i kraft, og pr. e-mail til tidligere rapportører. Mindre ændringer træder i kraft ved offentliggørelse. Eksisterende rapporter er underlagt den politikversion, der gjaldt, da de blev indsendt.
+LogicNodes kan opdatere denne politik. Væsentlige ændringer annonceres på denne side mindst 14 dage, før de træder i kraft, og pr. e-mail til tidligere rapportører. Mindre ændringer træder i kraft ved offentliggørelse og afspejles i datoen "Senest opdateret". Eksisterende rapporter er underlagt den politikversion, der gjaldt, da de blev indsendt.
 
 ---
 

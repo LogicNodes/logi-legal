@@ -23,7 +23,7 @@ LogicNodes ApS ("LogicNodes", "vi", "os" eller "vores") stiller Logi AI til råd
 Du må ikke anvende platformen til at:
 
 - Forsøge at opnå uautoriseret adgang til systemer, netværk, konti eller data, herunder LogicNodes' infrastruktur;
-- Omgå eller undergrave autentificering, adgangskontroller eller sikkerhedsfunktioner i platformen eller tilsluttede tjenester;
+- Omgå, deaktivere eller på anden måde undergrave autentificering, adgangskontroller eller sikkerhedsfunktioner i platformen eller tilsluttede tjenester;
 - Planlægge, iværksætte eller facilitere overbelastningsangreb eller andre cyberangreb;
 - Introducere eller distribuere malware eller anden skadelig kode;
 - Udnytte sikkerhedssårbarheder i platformen eller tredjepartstjenester ud over påvisning på konceptniveau (proof-of-concept) i god tro via ansvarlige kanaler for sårbarhedsrapportering;
@@ -72,11 +72,11 @@ Henvisning af kunder til Logi AI, også som forhandler under en aftale med Logic
 Logi AI må ikke anvendes som det **primære** automatiserede beslutningssystem, uden kvalificeret menneskelig kontrol, inden for disse højrisikoområder:
 
 - **Medicinske og kliniske beslutninger**, f.eks. diagnose, behandling eller triage af patienter;
-- **Juridisk rådgivning til tredjeparter**, f.eks. automatiserede juridiske vurderinger eller dokumenter, der skal fungere som juridisk rådgivning over for en slutbruger;
+- **Juridisk rådgivning til tredjeparter**, f.eks. automatiserede juridiske vurderinger, risikoanalyser eller dokumenter, der skal fungere som juridisk rådgivning over for en slutbruger;
 - **Finansiel rådgivning til forbrugere**, f.eks. investeringsanbefalinger, egnetheds­vurderinger eller kreditbeslutninger. Dette omfatter ikke betalingsbehandling, fakturering, udgiftskategorisering eller regnskabsautomatisering, hvor du fortsat er ansvarlig for at kontrollere de betalinger og betalingsanmodninger, Logi eller en agent forbereder eller sender, og for deres godkendelser og grænser ([Vilkår](/da/vilkaar/#bank-connect));
 - **Styring af kritisk infrastruktur**, f.eks. drift, overvågning eller administration af energi, vand, transport eller beredskab.
 
-Anvender du platformen inden for disse områder, er du eneansvarlig for til enhver tid at opretholde kvalificeret menneskelig kontrol og for at opfylde alle sektorspecifikke regulatoriske krav. LogicNodes giver ingen garanti for, at platformen er egnet til nogen af disse områder.
+Anvender du platformen inden for disse områder, er du eneansvarlig for til enhver tid at opretholde kvalificeret menneskelig kontrol og for at opfylde alle sektorspecifikke regulatoriske krav. LogicNodes giver ingen garanti for, at platformen er egnet eller tilstrækkelig til nogen af disse områder.
 
 ---
 

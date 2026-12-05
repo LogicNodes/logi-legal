@@ -29,7 +29,7 @@ Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er D
 ### 2.1 Telefonappen
 
 - **Login** - som i webappen samt Log ind med Apple.
-- **Biometrisk oplåsning** - slår du det til, gemmes din e-mail og adgangskode på telefonen, kan kun læses, når dit fingeraftryk eller ansigt er genkendt, og bruges kun til at logge dig ind.
+- **Biometrisk oplåsning** - en genvej ved siden af e-mail og adgangskode: slår du det til, gemmes din e-mail og adgangskode på telefonen, kan kun læses, når dit fingeraftryk eller ansigt er genkendt, og bruges kun til at logge dig ind. Fejler den biometriske kontrol, eller er du logget ud, logger du ind med e-mail og adgangskode.
 - **Optagelse** - appen kan optage og uploade i baggrunden. Optagelser er Kundens indhold ([afsnit 6](#customer-data)).
 - **Din telefon** - push-token, telefonmodel, styresystem og appversion, registreret, når du tillader beskeder.
 - **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
@@ -37,24 +37,24 @@ Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er D
 
 ### 2.2 Cookies, og hvad vi ikke indsamler
 
-Logi AI sætter kun førstepartscookies: Supabase-login-cookies (`sb-*`) og nogle få præferencecookies. Hver enkelt, og hvad appen gemmer i din browsers lager, står i vores [cookiepolitik](/da/cookie-notice/).
+Logi AI sætter kun førstepartscookies: Supabase-login-cookies (`sb-*`) og nogle få af sine egne (sprog, tema, tidszone, seneste organisationer og samtykke fra en Microsoft-administrator). Hver enkelt, og hvad appen gemmer i din browsers lager, står i vores [cookiepolitik](/da/cookie-notice/).
 
-Vi indsamler ikke data til annoncering eller sporing, analyser til marketing, tredjepartscookies eller pixels, enhedsfingeraftryk eller præcis placering. Vi gemmer dog din tidszone og IP-adresser i vores logge.
+Vi indsamler ikke data til annoncering eller sporing, analyser til marketing, tredjepartscookies eller pixels, enhedsfingeraftryk eller præcis placering. Din browsers tidszone gemmes kun i en cookie på din enhed; vi gemmer dog IP-adresser i vores logge.
 
 ## 3. Formål og retsgrundlag {#legal-bases}
 
-Vi bruger oplysningerne til at logge dig ind, drive Logi AI, tilpasse Logis svar, fakturere workspacet, beskytte konti og forebygge misbrug, hjælpe Kunder, sende nødvendige beskeder (aldrig markedsføring) og opfylde retlige forpligtelser.
+Vi bruger oplysningerne til at logge dig ind, drive Logi AI, tilpasse Logis svar, fakturere workspacet, beskytte konti og forebygge misbrug, hjælpe Kunder, sende nødvendige beskeder (tjenesteopdateringer, sikkerhedsadvarsler, svar; aldrig markedsføring) og opfylde retlige forpligtelser.
 
 | Hvad vi gør | Oplysninger | Retsgrundlag | Opbevares |
 |---|---|---|---|
-| Konto, præferencer, adgang og telefon | E-mail, navn, billede, hashet adgangskode, login-identitet (Google, Microsoft, Apple), totrinsfaktor, sessionstokens; præferencer; pladser, adgang, teams, brugsniveau, invitationer; sete guider, belønningsopgaver, credits; push-token, telefonmodel, styresystem, appversion | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor) | Til kontoen slettes. Sessioner: 30 dage uden brug. Adgang: til du forlader workspacet. Invitationer: 7 dage efter accept eller udløb. Telefonoplysninger: 270 dage efter sidst set |
+| Konto, præferencer, adgang og telefon | E-mail, navn, billede, hashet adgangskode, login-identitet (Google, Microsoft, Apple), totrinsfaktor, sessionstokens; præferencer (sprog, tema, notifikationer); pladser, adgang, teams, brugsniveau, invitationer; sete guider, belønningsopgaver, credits; push-token, telefonmodel, styresystem, appversion | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor) | Til kontoen slettes. Sessioner: 30 dage uden brug. Adgang: til du forlader workspacet. Invitationer: 7 dage efter accept eller udløb. Telefonoplysninger: 270 dage efter sidst set |
 | Fakturering via Stripe | Faktureringskontakt, workspacets og virksomhedens navn, adresse, momsnummer, abonnement, forbrug, fakturaer; kortoplysninger (indtastet hos Stripe) | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor); retlig forpligtelse, art. 6, stk. 1, litra c (bogføringslovens § 12, stk. 1) | Faktureringsperioder og forbrug: 5 år fra regnskabsårets udgang. Creditposteringer og Stripe-hændelser: 13 måneder. Stripe: egne vilkår ([afsnit 5](#recipients)) |
 | Sanktionsscreening ([vilkårene §3.5](/da/vilkaar/#sanctions)) | Navnene på workspacet og dets organisationer; navn, land og skatte-ID i faktureringsoplysningerne | Retlig forpligtelse, art. 6, stk. 1, litra c (forordning (EU) nr. 269/2014 og 833/2014) | Kundeforholdet og derefter 5 år |
 | Supportbesøg og medarbejderes adgang | Medarbejderens identitet, hvem eller hvad der blev besøgt, begrundelse, åbnede samtaler, foretagne ændringer, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (support, platformsintegritet) | Revisionsregistreringer 5 år; listen under Indstillinger → Support 3 år; medarbejderes visninger 1 år |
 | Revisionslogge | Bruger-ID, IP-adresse, browser, hændelse, hvad den vedrører; for en slettet konto eller en fjernet person deres e-mail og navn | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 eller 5 år ([opbevaring af data, afsnit 6.1](/da/data-retention/#audit-log)) |
 | Registrering af en slettet konto | E-mail, navn, hvordan og af hvem den blev slettet | Legitime interesser, art. 6, stk. 1, litra f (svindel, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 år |
 | Loginlog | Login- og kontohændelser, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed) | Med din konto; højst 3 år |
-| Serverlogge | Bruger-ID'er; e-mailadresser i nogle poster; IP-adresser for afviste eller fejlede forespørgsler | Legitime interesser, art. 6, stk. 1, litra f (drift og sikring af tjenesten) | Højst 3 år |
+| Serverlogge | Bruger-ID'er; e-mailadresser i nogle poster (sletning af konti, ændringer af organisationer, invitationer); IP-adresser for afviste eller fejlede forespørgsler | Legitime interesser, art. 6, stk. 1, litra f (drift og sikring af tjenesten) | Højst 3 år; en størrelsesgrænse kan overskrive de ældste poster tidligere |
 | Supportanmodninger og henvendelser | Kontaktoplysninger, anmodningen, beskeder, korrespondance | Legitime interesser, art. 6, stk. 1, litra f (at svare dig, dokumentere hvad der blev aftalt) | Supportanmodninger: 3 år efter lukning ([Dataopbevaring](/da/data-retention/#periods)); anden korrespondance: dens varighed plus en rimelig periode |
 | Samlet brugsstatistik | Platformens metadata (såsom registreringer af kald til AI-modeller, uden indhold) og Vercel Analytics | Legitime interesser, art. 6, stk. 1, litra f (at beslutte, hvad vi skal bygge) | Registreringer af kald til AI-modeller 13 måneder |
 
@@ -150,7 +150,7 @@ Efter GDPR har du, med de betingelser og undtagelser, forordningen fastsætter, 
 
 **I dine indstillinger** kan du:
 
-- **"Download alt om mig"**: én ZIP-fil med din profil, dine samtaler og de øvrige oplysninger om dig ([dataopbevaring](/da/data-retention/), afsnit 4). En Kunde kan bede os eksportere en organisations data.
+- **"Download alt om mig"**: én ZIP-fil med din profil, dine samtaler og de øvrige oplysninger om dig ([dataopbevaring](/da/data-retention/), afsnit 4). En Kunde kan bede os eksportere en organisations data (f.eks. JSON eller CSV).
 - Ændre dit navn, billede og sprog; tidspunkter vises i din browsers tidszone. Kontakt os for alt andet.
 - **"Det, Logi husker om mig"**: se og slet Logis noter om dig, eller vælg "Glem alt…" i alle organisationer.
 - **"Slet din konto"** (eller skriv til kontakt@logicnodes.ai); hvordan og hvornår: [dataopbevaring](/da/data-retention/#deletion), afsnit 5. Vi beholder kun de revisions- og faktureringsregistreringer, supportanmodninger og serverlogge, der står i [afsnit 3](#legal-bases). Indhold i en organisation tilhører Kunden: bed Kunden om at slette det.

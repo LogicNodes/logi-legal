@@ -26,8 +26,8 @@ Denne side beskriver, hvor længe Logi AI opbevarer data, hvordan de eksporteres
 | Beholdte samtaler (**Behold**) | Indtil Behold fjernes, eller samtalen slettes; **intet maksimum**. |
 | Transskriptioner og optagelser | Organisationens opbevaringsperiode, fra transskriptionen blev færdig, **også når samtalen er beholdt**. |
 | Slettede samtaler | Kan gendannes i **7 dage** og fjernes derefter. |
-| E-mails og webhook-kald, der starter en samtale (indhold, headere, afsender) | **30 dage** efter at leveringen er afsluttet eller sidst set. Optællinger af afviste leveringer: 30 dage. |
-| Browserautomatisering (i preview) | Trinnenes input, fejl og maskerede skærmbilleder: organisationens opbevaringsperiode. Trinnenes status og resultat: **400 dage**. Lukkede browsersessioner: **90 dage**. Skærmbillede af vilkår, Logi har accepteret på et website: så længe login til det website findes. |
+| E-mails og webhook-kald, der starter en samtale (indhold, headere, afsender) | **30 dage** efter at leveringen er afsluttet eller sidst set; ventende leveringer, indtil de er afsluttet. Optællinger af afviste leveringer: 30 dage. |
+| Browserautomatisering (websites, i preview) | Trinnenes input, fejl og maskerede skærmbilleder: organisationens opbevaringsperiode. Trinnenes status og resultat: **400 dage**. Lukkede browsersessioner: **90 dage**. Skærmbillede af vilkår, Logi har accepteret på et website: så længe login til det website findes. |
 | App-jobs og scriptkørsler | **30 dage**. |
 | Baggrundsjobs | Platformens egne jobs **7 dage**; fejlede eller annullerede jobs **90 dage**; jobs, der vises for en person, **13 måneder**. |
 
@@ -37,7 +37,7 @@ Denne side beskriver, hvor længe Logi AI opbevarer data, hvordan de eksporteres
 |---|---|
 | Agenter, apps (med deres data og filer) og pakker | Indtil de slettes, derefter **30 dage** i arkivet (kan gendannes). |
 | Ikke-publicerede gemte versioner af en agent eller app | **90 dage**, bortset fra de 50 nyeste. |
-| Logis hukommelse, agenters hukommelse og organisationens viden | Indtil de slettes. Slettede organisationsdokumenter: **30 dage** i papirkurven. |
+| Logis hukommelse, agenters hukommelse og organisationens viden | Indtil de slettes. Slettede organisationsdokumenter: **30 dage** i papirkurven. Du kan læse, ændre og slette det, Logi husker om dig, under **Det, Logi husker om mig**. |
 | Tidligere delt hukommelse (kopieret 29. oktober 2026, da Logis hukommelse blev personlig) | Slettes 90 dage efter kopieringen; slettede kopier opbevares 30 dage mere. |
 | Integrationer og forbindelser | Indtil de fjernes, derefter **30 dage** (kan fortrydes) og så slettet med deres forbindelser. Hemmeligheder for en afbrudt forbindelse: **30 dage**. |
 | Egne AI-konti (forbundet af en workspace-admin) | Indtil de afbrydes, derefter **30 dage**. |
@@ -68,7 +68,7 @@ Afbrydelsen tilbagekalder ikke certifikatet i banken: bed din bank om at spærre
 | Din dataeksport (ZIP-fil) | **7 dage**; downloadlinket virker i 24 timer. |
 | Supportanmodninger | **3 år** efter lukning. Sletter den, der oprettede anmodningen, sin konto, lukkes anmodningen, og personens e-mailadresse fjernes fra den. |
 | Sager om pakker (sendt til pakkens skaber) | **24 måneder** efter lukning. |
-| Forbindelser til ekstern AI | Ubrugte tilladelser tilbagekaldes efter 90 dage og slettes 90 dage senere. Registreringer af kald og læsninger: 30 dage; læsninger markeret som dokumentation for videregivelse: 400 dage. |
+| Forbindelser til ekstern AI (ikke generelt tilgængeligt) | Ubrugte tilladelser tilbagekaldes efter 90 dage og slettes 90 dage senere. Registreringer af kald og læsninger: 30 dage; læsninger markeret som dokumentation for videregivelse: 400 dage. |
 
 En løst supportanmodning lukkes 14 dage efter den seneste besked, og så ophører medarbejdernes adgang til dens samtaler. En sag om en pakke lukkes 14 dage efter, at rettelsen er installeret.
 
@@ -87,7 +87,7 @@ En løst supportanmodning lukkes 14 dage efter den seneste besked, og så ophør
 |---|---|
 | Kortlivede tekniske registreringer | Udsendelser af app-notifikationer 24 timer; hvem der ser en samtale 1 dag; ubrugte billeder i Marketplace 30 dage. |
 | Indgående e-mail til kunders egne maildomæner, hos Mailgun | Op til **3 dage**. |
-| Kopier hos AI-udbydere og websøgning | AI-udbydere: se [Underdatabehandlere](/da/underbehandlere/). Søgeforespørgsler ved websøgning (Brave Software, Inc., USA, under standardbehandling): op til **90 dage** ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens)). |
+| Kopier hos AI-udbydere og websøgning | AI-udbydere: se [Underdatabehandlere](/da/underbehandlere/). Søgeforespørgsler ved websøgning (Brave Software, Inc., USA, under standardbehandling): opbevares op til **90 dage** til fakturering, fejlfinding og forebyggelse af misbrug ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens)). |
 
 Logge står i [afsnit 6](#logs) og sikkerhedskopier i [afsnit 7](#backups).
 
@@ -97,13 +97,13 @@ Logge står i [afsnit 6](#logs) og sikkerhedskopier i [afsnit 7](#backups).
 
 En oprydning kører hver nat kl. **02:00 UTC** og fjerner data, der har nået slutningen af deres periode i afsnit 2. Forfalder usædvanligt meget på én gang, kan det tage flere nætter.
 
-**Indstilling af opbevaringsperioden.** Workspace-admins indstiller **Opbevaring af samtaler** for hver organisation eller beder Logi om at ændre den. En ændret periode gælder for gemte samtaler fra den næste natlige oprydning: en kortere periode sletter dem, der er ældre end den, og det kan ikke fortrydes; en længere periode opbevarer dem, der endnu ikke er slettet, længere. Alle, der kan styre en samtale, kan **Beholde** den (afsnit 2.1).
+**Indstilling af opbevaringsperioden.** Workspace-admins indstiller **Opbevaring af samtaler** for hver organisation eller beder Logi om at ændre den. Logi beder om bekræftelse, før perioden forkortes. En ændret periode gælder for gemte samtaler fra den næste natlige oprydning: en kortere periode sletter dem, der er ældre end den, og det kan ikke fortrydes; en længere periode opbevarer dem, der endnu ikke er slettet, længere. Alle, der kan styre en samtale, kan **Beholde** den (afsnit 2.1).
 
 ---
 
 ## 4. Sådan eksporterer du dine data
 
-**Dine egne data.** **Download alt om mig** i dine indstillinger laver én ZIP-fil med dine data fra alle de organisationer, du er med i: din profil, dine præferencer og det, Logi husker om dig; login-identiteter og telefoner; organisationer og adgang; samtaler, du har startet (JSON og Markdown med filer); dine transskriptioner og optagelser; dine egne forbindelser (uden hemmeligheder); invitationer, du har sendt; dine supportanmodninger; og apps, du har lavet. Vi giver besked i din Indbakke og på e-mail, når filen er klar (frister i afsnit 2.4). Op til 10 eksporter om dagen.
+**Dine egne data.** **Download alt om mig** i dine indstillinger laver én ZIP-fil med dine data fra alle de organisationer, du er med i: din profil, dine præferencer og det, Logi husker om dig; login-identiteter og telefoner; organisationer og adgang; samtaler, du har startet (JSON og Markdown med filer); dine transskriptioner og optagelser; dine egne forbindelser (uden hemmeligheder); invitationer, du har sendt; dine supportanmodninger; og apps, du har lavet. Vi giver besked i din Indbakke og på e-mail, når filen er klar (frister i afsnit 2.4). Op til 10 eksporter om dagen; Logi kan også lave en.
 
 **En organisations eller et workspaces data.** Der er ingen selvbetjent eksport af en hel organisation eller et helt workspace; en workspace-admin kan anmode om en på kontakt@logicnodes.ai. Vi leverer den i et struktureret, almindeligt anvendt og maskinlæsbart format (f.eks. JSON eller CSV) inden for 10 arbejdsdage.
 
@@ -130,7 +130,7 @@ Skriftlig bekræftelse på en sletning: skriv til kontakt@logicnodes.ai.
 
 ## 6. Logge, og hvad der opbevares efter sletning {#logs}
 
-Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarlig i en fast periode, også efter en anmodning om sletning, på grundlag af vores legitime interesse i sikkerhed, i at forebygge svindel og i at fastlægge eller forsvare retskrav (art. 6, stk. 1, litra f, GDPR). Hvor art. 17, stk. 3, litra e, GDPR finder anvendelse, slettes de ikke efter anmodning. Revisionsregistreringer om din organisation kan fås efter anmodning på kontakt@logicnodes.ai; din organisations supportbesøg vises under **Indstillinger → Support**.
+Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarlig i en fast periode, også efter en anmodning om sletning, på grundlag af vores legitime interesse i sikkerhed, i at forebygge svindel og i at fastlægge eller forsvare retskrav (art. 6, stk. 1, litra f, GDPR); den natlige oprydning (afsnit 3) sletter hver registrering ved udgangen af dens periode. Hvor art. 17, stk. 3, litra e, GDPR finder anvendelse, slettes de ikke efter anmodning. Revisionsregistreringer om din organisation kan fås efter anmodning på kontakt@logicnodes.ai; din organisations supportbesøg vises under **Indstillinger → Support**.
 
 ### 6.1 Revisionsloggen {#audit-log}
 
@@ -164,7 +164,7 @@ Logge registrerer, hvad der er sket i Logi AI. Vi opbevarer dem som dataansvarli
 | Registreringer af kald til AI-modeller | Model, mængder, pris, organisation og samtale; intet indhold eller bruger-id | **13 måneder**. |
 | Creditposteringer og registreringer af afviste credits | Ændringer af credits, hvem der foretog dem, en note | **13 måneder**. |
 | Betalingshændelser fra Stripe | Henvisninger til workspace og Stripe | **13 måneder** efter modtagelse. |
-| Serverlogge | Bruger-id'er; e-mailadresser i nogle poster; IP-adresse og status for afviste eller fejlede forespørgsler; for browsersessioner sessionen, organisationen og de websteder, der blev besøgt | Højst **3 år**. |
+| Serverlogge | Bruger-id'er; e-mailadresser i nogle poster (sletning af konti, ændringer af organisationer, invitationer); IP-adresse og status for afviste eller fejlede forespørgsler; for browsersessioner sessionen, organisationen og de websteder, der blev besøgt | Højst **3 år**; en størrelsesgrænse kan skubbe de ældste poster ud tidligere. |
 
 **Når en person, en organisation eller et workspace slettes,** slettes personens loginlog sammen med kontoen (afsnit 5). Revisionsregistreringer bevares i deres periode (afsnit 6.1) med personens bruger-id, IP-adresse og browser og organisationens navn. Registreringer af supportbesøg bevares, men uden henvisningerne til personen eller organisationen.
 

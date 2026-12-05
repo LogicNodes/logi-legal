@@ -15,17 +15,17 @@ This is the live list of the sub-processors that **LogicNodes ApS** (CVR: DK4531
 
 Each sub-processor is bound by data processing terms with GDPR safeguards; its name links to them, and copies are available on request. The transfer rules are in [DPA B.13](/en/data-processing-agreement/#transfer-terms).
 
-Services the Customer connects (integrations, banks, the workspace's own AI accounts, outside AI assistants) are not LogicNodes' sub-processors; they process data under the Customer's own agreement with them ([DPA B.8](/en/data-processing-agreement/#integrations)).
+Only the services listed here are LogicNodes' sub-processors. Services the Customer connects (integrations, banks, the workspace's own AI accounts, outside AI assistants) are not; they process data under the Customer's own agreement with them ([DPA B.8](/en/data-processing-agreement/#integrations)).
 
 ---
 
 ## Where processing happens {#where-processing-happens}
 
-**By default (standard processing), conversation content goes to Claude through Google Cloud Vertex AI in the EU, and Logi AI's data is stored in the EU**, by the sub-processors in the first table. Some of them are US-owned or give support from the USA; each row names its transfer mechanism. Push notifications to the phone app pass through Apple and Google in the USA and carry only a push token, a fixed text and random identifiers that only Logi AI can link to an item.
+**By default (standard processing), conversation content goes to Claude through Google Cloud Vertex AI in the EU, and Logi AI's data is stored in the EU**, by the sub-processors in the first table. Some of them are US-owned or give support from the USA; each row names its transfer mechanism. Push notifications to the phone app pass through Apple and Google in the USA under either setting and carry only a push token, a fixed text and random identifiers that only Logi AI can link to an item.
 
 **Standard processing also uses the services in the second table:** web search (Brave) and the voice features (ElevenLabs), which are on and are off only under EU processing, and any AI provider outside the EU the Customer chooses (Anthropic's API, OpenAI, Gemini API, xAI). Using them is the Customer's documented instruction to use these sub-processors and to transfer the data to them, where it may be processed in the USA under the EU-US Data Privacy Framework or the SCCs. The Customer must not send data that the chosen provider's terms do not allow ([DPA B.5](/en/data-processing-agreement/#processing-modes)).
 
-**EU processing.** A Workspace Admin can switch on **EU processing** for the workspace or for one organization, in the platform's settings or by asking Logi. Under EU processing:
+**EU processing.** A Workspace Admin can switch on **EU processing** for the workspace or for one organization, in the platform's settings or by asking Logi. It applies to an organization when either its workspace or the organization itself is set to it, so a workspace on standard processing can keep single organizations on EU processing, but never the other way round. Under EU processing:
 
 - only the EU AI providers in the first table are used: Claude through Google Cloud Vertex AI and Mistral through Mistral AI<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->; a model call with no EU route is refused, never moved outside the EU, and a conversation that reads content of an organization under EU processing runs on an EU route;
 - the workspace's own AI accounts ([DPA B.12](/en/data-processing-agreement/#sub-processor-terms)) are used only where set to an EU region;
@@ -42,7 +42,7 @@ Services the Customer connects (integrations, banks, the workspace's own AI acco
 | [**Vercel Inc.**](https://vercel.com/legal/dpa) | Web app hosting and web analytics | IP address, request data, page views | EU (Frankfurt, Germany); global edge network | EU-US Data Privacy Framework |
 | [**Hetzner Online GmbH**](https://www.hetzner.com/AV/DPA_en.pdf) | Servers and backups | All personal data in the platform | Nuremberg, Germany; Helsinki, Finland | EU entity, no transfer |
 | [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (part of Sinch AB) | Sending and receiving e-mail | E-mail addresses, names, message content and attachments; mail to customers' own domains kept up to 3 days | EU (Belgium); support from the USA | EU-US Data Privacy Framework |
-| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI models (Claude) | Conversation content | EU multi-region | No transfer; any onward transfer is Google's (Google LLC is DPF-certified) |
+| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI models (Claude) | Conversation content | EU multi-region | No transfer; under Google's terms, Anthropic does not receive the data; any onward transfer is Google's (Google LLC is DPF-certified) |
 | [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI models (Mistral) | Conversation content | France | EU entity, no transfer |
 | [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push notifications (iPhone app) | Push token, a fixed text and random identifiers only Logi AI can link to an item; an undelivered notification is kept at most 24 hours | USA | None: not DPF-certified, and no SCCs offered for this service |
 | [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push notifications (Android app) | Push token, a fixed text and random identifiers only Logi AI can link to an item | USA | EU-US Data Privacy Framework |

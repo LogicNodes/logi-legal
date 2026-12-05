@@ -22,10 +22,11 @@ This page describes how Logi AI (the web app, the phone app and the apps custome
 
 ### Sign-in and Access
 
-Sign-in, two-step sign-in, sessions and the access model are set out in [Annex III, section 5](/en/data-processing-agreement/#annex-iii). In addition:
+Sign-in, two-step sign-in, sessions, app visitors and the access model are set out in [Annex III, section 5](/en/data-processing-agreement/#annex-iii). In addition:
 
 - Passwords are hashed and salted by our authentication provider (SOC 2 Type II); LogicNodes stores no passwords itself.
-- With biometric unlock on, the phone app keeps the person's e-mail and password on the device, readable only after the device's biometric check.
+- Biometric unlock in the phone app is a convenience alongside e-mail and password: when it is on, the app keeps the person's e-mail and password on the device, readable only after the device's biometric check. If the check fails or the person is signed out, they sign in with e-mail and password.
+- An app's visitor passes can be invalidated for all visitors at once.
 - Access levels are re-read on every change, so a person whose access is lowered cannot write with a token they still hold. Permissions are enforced in the database (row-level security) and in the application.
 
 ## Data Security
@@ -50,8 +51,8 @@ Organizations are logically isolated by row-level security in the database, keye
 
 LogicNodes holds these keys and passwords only to act for the Customer.
 
-- **Bank Connect:** the signing key is created by the platform, stored encrypted, used only in memory to sign the Customer's requests and payments, and never returned. The bank's activation code is used once and deleted in the same step, never passing through a conversation. Every request to the bank is signed, the bank's replies are encrypted, and the bank's signatures are verified against pinned root certificates, with anything unsigned refused. Renewal: about 60 days before expiry, with a new key; the bank revokes the old certificate 48 hours later. Use and approvals are governed by the [Terms](/en/terms/#bank-connect).
-- **Websites (in preview):** website passwords and two-step codes can only be filled in on that sign-in's own websites, never read back. MitID, NemLog-in and personal bank sign-ins are never stored. Browser traffic is restricted to the public internet and logged.
+- **Bank Connect:** the signing key (RSA-2048) is created by the platform at activation, the bank issues a certificate for it, and the key is stored encrypted, used only in memory to sign the Customer's requests and payments, and never returned. The bank's activation code is used once and deleted in the same step, never passing through a conversation. Every request to the bank is signed (WS-Security, RSA-SHA256), the bank's replies are encrypted to the Customer's certificate (AES-256, key wrapped with RSA-OAEP), and the bank's signatures are verified against pinned root certificates, with anything unsigned refused. The certificate renews itself about 60 days before expiry, with a new key; the bank revokes the old certificate 48 hours later. Use and approvals are governed by the [Terms](/en/terms/#bank-connect).
+- **Websites (in preview):** website passwords and two-step codes can only be filled in, never read back, and only on that sign-in's own websites. MitID, NemLog-in and personal bank sign-ins are never stored. Browser traffic is restricted to the public internet and logged.
 - **Private databases (SQL Query):** reached only through a site-to-site IPsec tunnel into the Customer's network, one per organization and destination, firewalled to the platform's addresses, with its key in the encrypted secret store.
 
 ### Staff and Admin Access {#staff-access}

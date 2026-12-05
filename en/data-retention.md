@@ -26,8 +26,8 @@ This page sets out how long Logi AI keeps data, how to export and delete it, and
 | Kept conversations (**Keep**) | Until un-kept or deleted; **no maximum**. |
 | Transcriptions and recordings | The organization's retention period, from when the transcription finished, **also when the conversation is kept**. |
 | Deleted conversations | Restorable for **7 days**, then removed. |
-| E-mails and webhook calls that start a conversation (content, headers, sender) | **30 days** after the delivery settles or was last seen. Counts of refused deliveries: 30 days. |
-| Browser automation (in preview) | Step inputs, errors and masked screenshots: the organization's retention period. Step status and result: **400 days**. Closed browser sessions: **90 days**. Screenshot of terms Logi accepted on a website: while that website sign-in exists. |
+| E-mails and webhook calls that start a conversation (content, headers, sender) | **30 days** after the delivery settles or was last seen; pending ones until they settle. Counts of refused deliveries: 30 days. |
+| Browser automation (websites, in preview) | Step inputs, errors and masked screenshots: the organization's retention period. Step status and result: **400 days**. Closed browser sessions: **90 days**. Screenshot of terms Logi accepted on a website: while that website sign-in exists. |
 | App jobs and script runs | **30 days**. |
 | Background jobs | Platform jobs **7 days**; failed or cancelled jobs **90 days**; jobs shown to a person **13 months**. |
 
@@ -37,7 +37,7 @@ This page sets out how long Logi AI keeps data, how to export and delete it, and
 |---|---|
 | Agents, apps (with their data and files) and packages | Until deleted, then **30 days** in the archive (restorable). |
 | Unpublished saved versions of an agent or app | **90 days**, except the 50 newest. |
-| Logi's memory, agents' memory and organization knowledge | Until deleted. Deleted organization documents: **30 days** in the trash. |
+| Logi's memory, agents' memory and organization knowledge | Until deleted. Deleted organization documents: **30 days** in the trash. You can read, change and delete what Logi remembers about you in **What Logi remembers about me**. |
 | Former shared memory (copied 29 October 2026, when Logi's memory became personal) | Deleted 90 days after copying; deleted copies kept 30 more days. |
 | Integrations and connections | Until removed, then **30 days** (restorable), then deleted with their connections. Secrets of a disconnected connection: **30 days**. |
 | Your own AI accounts (connected by a workspace admin) | Until disconnected, then **30 days**. |
@@ -68,7 +68,7 @@ Disconnecting does not cancel the certificate at the bank: ask your bank to bloc
 | Your data export (ZIP file) | **7 days**; the download link works 24 hours. |
 | Support requests | **3 years** after closing. If the requester deletes their account, the request is closed and their e-mail address removed from it. |
 | Package issues (sent to a package's creator) | **24 months** after closing. |
-| Outside AI connections | Unused authorisations revoked after 90 days, deleted 90 days later. Call and read records: 30 days; reads marked as evidence of disclosure: 400 days. |
+| Outside AI connections (not generally available) | Unused authorisations revoked after 90 days, deleted 90 days later. Call and read records: 30 days; reads marked as evidence of disclosure: 400 days. |
 
 A resolved support request closes 14 days after its last message, which ends staff access to its conversations. A package issue closes 14 days after its fix is installed.
 
@@ -87,7 +87,7 @@ A resolved support request closes 14 days after its last message, which ends sta
 |---|---|
 | Short-lived technical records | App notification sends 24 hours; who is viewing a conversation 1 day; unused Marketplace images 30 days. |
 | Incoming e-mail to customers' own mail domains, at Mailgun | Up to **3 days**. |
-| Copies held by AI providers and web search | AI providers: see [Sub-processors](/en/subprocessors/). Web search queries (Brave Software, Inc., USA, under standard processing): up to **90 days** ([where processing happens](/en/subprocessors/#where-processing-happens)). |
+| Copies held by AI providers and web search | AI providers: see [Sub-processors](/en/subprocessors/). Web search queries (Brave Software, Inc., USA, under standard processing): kept up to **90 days** for billing, troubleshooting and abuse prevention ([where processing happens](/en/subprocessors/#where-processing-happens)). |
 
 Logs are in [section 6](#logs) and backups in [section 7](#backups).
 
@@ -97,13 +97,13 @@ Logs are in [section 6](#logs) and backups in [section 7](#backups).
 
 A clean-up runs every night at **02:00 UTC** and removes data that has reached the end of its period in section 2. When an unusually large amount falls due at once, it may take several nights.
 
-**Setting the retention period.** Workspace admins set **Conversation retention** for each organization, or ask Logi to change it. A changed period applies to stored conversations from the next nightly clean-up: a shorter period deletes those older than it, which cannot be undone; a longer one keeps those not yet deleted for longer. Anyone who can steer a conversation can **Keep** it (section 2.1).
+**Setting the retention period.** Workspace admins set **Conversation retention** for each organization, or ask Logi to change it. Logi asks for confirmation before shortening it. A changed period applies to stored conversations from the next nightly clean-up: a shorter period deletes those older than it, which cannot be undone; a longer one keeps those not yet deleted for longer. Anyone who can steer a conversation can **Keep** it (section 2.1).
 
 ---
 
 ## 4. How to Export Your Data
 
-**Your own data.** **Download everything about me** in your settings creates one ZIP file with your data from every organization you belong to: your profile, preferences and what Logi remembers about you; sign-in identities and phones; organizations and access; conversations you started (JSON and Markdown, with files); your transcriptions and recordings; your own connections (without secrets); invitations you sent; your support requests; and apps you created. We tell you in your Inbox and by e-mail when it is ready (periods in section 2.4). Up to 10 exports a day.
+**Your own data.** **Download everything about me** in your settings creates one ZIP file with your data from every organization you belong to: your profile, preferences and what Logi remembers about you; sign-in identities and phones; organizations and access; conversations you started (JSON and Markdown, with files); your transcriptions and recordings; your own connections (without secrets); invitations you sent; your support requests; and apps you created. We tell you in your Inbox and by e-mail when it is ready (periods in section 2.4). Up to 10 exports a day; Logi can also make one.
 
 **An organization's or workspace's data.** There is no self-service export of a whole organization or workspace; a workspace admin can request one at kontakt@logicnodes.ai. We deliver it in a structured, commonly used, machine-readable format (such as JSON or CSV) within 10 business days.
 
@@ -130,7 +130,7 @@ For written confirmation of a deletion, contact kontakt@logicnodes.ai.
 
 ## 6. Logs and What Is Kept After Deletion {#logs}
 
-Logs record what happened in Logi AI. We keep them as controller for a fixed period, also after a deletion request, on our legitimate interest in security, preventing fraud and establishing or defending legal claims (Art. 6(1)(f) GDPR). Where Art. 17(3)(e) GDPR applies, they are not deleted on request. Audit records about your organization are available on request at kontakt@logicnodes.ai; your organization's support visits are listed in **Settings → Support**.
+Logs record what happened in Logi AI. We keep them as controller for a fixed period, also after a deletion request, on our legitimate interest in security, preventing fraud and establishing or defending legal claims (Art. 6(1)(f) GDPR); the nightly clean-up (section 3) deletes each record at the end of its period. Where Art. 17(3)(e) GDPR applies, they are not deleted on request. Audit records about your organization are available on request at kontakt@logicnodes.ai; your organization's support visits are listed in **Settings → Support**.
 
 ### 6.1 The audit log {#audit-log}
 
@@ -164,7 +164,7 @@ Logs record what happened in Logi AI. We keep them as controller for a fixed per
 | AI model call records | Model, amounts, cost, organization and conversation; no content or user ID | **13 months**. |
 | Credit ledger and refused-credit records | Credit changes, who made them, a note | **13 months**. |
 | Payment events from Stripe | Workspace and Stripe references | **13 months** after receipt. |
-| Server logs | User IDs; e-mail addresses in some entries; IP addresses and status of refused or failed requests; for browser sessions, the session, organization and websites reached | **3 years** at most. |
+| Server logs | User IDs; e-mail addresses in some entries (account deletions, organization changes, invitations); IP addresses and status of refused or failed requests; for browser sessions, the session, organization and websites reached | **3 years** at most; a size limit can push out the oldest entries sooner. |
 
 **When a person, organization or workspace is deleted,** the person's sign-in log goes with their account (section 5). Audit records stay for their period (section 6.1), with the person's user ID, IP address and browser and the organization's name. Support visit records stay, without the references to the person or organization.
 

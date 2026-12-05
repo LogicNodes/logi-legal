@@ -15,17 +15,17 @@ Dette er den aktuelle liste over de underdatabehandlere, som **LogicNodes ApS** 
 
 Alle underdatabehandlere er bundet af databehandlingsvilkår med GDPR-garantier; navnet linker til dem, og kopier kan udleveres på anmodning. Reglerne for overførsler står i [databehandleraftalen B.13](/da/databehandleraftale/#transfer-terms).
 
-Tjenester, som Kunden forbinder (integrationer, banker, workspacets egne AI-konti, eksterne AI-assistenter), er ikke LogicNodes' underdatabehandlere; de behandler data under Kundens egen aftale med dem ([databehandleraftalen B.8](/da/databehandleraftale/#integrations)).
+Kun de tjenester, der står her, er LogicNodes' underdatabehandlere. Tjenester, som Kunden forbinder (integrationer, banker, workspacets egne AI-konti, eksterne AI-assistenter), er det ikke; de behandler data under Kundens egen aftale med dem ([databehandleraftalen B.8](/da/databehandleraftale/#integrations)).
 
 ---
 
 ## Hvor behandlingen sker {#where-processing-happens}
 
-**Som standard (standardbehandling) går samtaleindhold til Claude via Google Cloud Vertex AI i EU, og Logi AI's data opbevares i EU**, hos underdatabehandlerne i den første tabel. Nogle af dem er amerikanskejede eller yder support fra USA; hver række nævner sit overførselsgrundlag. Push-beskeder til telefonappen går gennem Apple og Google i USA og indeholder kun et push-token, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element.
+**Som standard (standardbehandling) går samtaleindhold til Claude via Google Cloud Vertex AI i EU, og Logi AI's data opbevares i EU**, hos underdatabehandlerne i den første tabel. Nogle af dem er amerikanskejede eller yder support fra USA; hver række nævner sit overførselsgrundlag. Push-beskeder til telefonappen går gennem Apple og Google i USA under begge indstillinger og indeholder kun et push-token, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element.
 
 **Standardbehandling bruger også tjenesterne i den anden tabel:** websøgning (Brave) og stemmefunktionerne (ElevenLabs), som er slået til og kun er slået fra under EU-behandling, og enhver AI-udbyder uden for EU, som Kunden vælger (Anthropics API, OpenAI, Gemini API, xAI). Brugen af dem er Kundens dokumenterede instruks om at bruge disse underdatabehandlere og om at overføre data til dem, hvor de kan blive behandlet i USA efter EU-US Data Privacy Framework eller SCC. Kunden må ikke sende data, som den valgte udbyders vilkår ikke tillader ([databehandleraftalen B.5](/da/databehandleraftale/#processing-modes)).
 
-**EU-behandling.** En workspace-admin kan slå **EU-behandling** til for workspacet eller for én organisation i platformens indstillinger eller ved at bede Logi om det. Under EU-behandling:
+**EU-behandling.** En workspace-admin kan slå **EU-behandling** til for workspacet eller for én organisation i platformens indstillinger eller ved at bede Logi om det. Den gælder for en organisation, når enten workspacet eller organisationen selv er sat til det, så et workspace med standardbehandling kan holde enkelte organisationer på EU-behandling, men aldrig omvendt. Under EU-behandling:
 
 - bruges kun AI-udbyderne i EU i den første tabel: Claude via Google Cloud Vertex AI og Mistral via Mistral AI<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->; et modelkald uden EU-rute afvises, det flyttes aldrig uden for EU, og en samtale, der læser indhold fra en organisation under EU-behandling, kører på en EU-rute;
 - bruges workspacets egne AI-konti ([databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms)) kun, hvor de er sat til en EU-region;
@@ -42,7 +42,7 @@ Tjenester, som Kunden forbinder (integrationer, banker, workspacets egne AI-kont
 | [**Vercel Inc.**](https://vercel.com/legal/dpa) | Hosting af webappen og webanalyse | IP-adresse, forespørgselsdata, sidevisninger | EU (Frankfurt, Tyskland); globalt edge-netværk | EU-US Data Privacy Framework |
 | [**Hetzner Online GmbH**](https://www.hetzner.com/AV/DPA_en.pdf) | Servere og sikkerhedskopier | Alle personoplysninger på platformen | Nürnberg, Tyskland; Helsinki, Finland | EU-enhed, ingen overførsel |
 | [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (del af Sinch AB) | Afsendelse og modtagelse af e-mail | E-mailadresser, navne, beskedindhold og vedhæftede filer; e-mail til kunders egne domæner opbevares i op til 3 dage | EU (Belgien); support fra USA | EU-US Data Privacy Framework |
-| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI-modeller (Claude) | Samtaleindhold | EU-multiregion | Ingen overførsel; en eventuel videreoverførsel er Googles (Google LLC er DPF-certificeret) |
+| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI-modeller (Claude) | Samtaleindhold | EU-multiregion | Ingen overførsel; efter Googles vilkår modtager Anthropic ikke data; en eventuel videreoverførsel er Googles (Google LLC er DPF-certificeret) |
 | [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI-modeller (Mistral) | Samtaleindhold | Frankrig | EU-enhed, ingen overførsel |
 | [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push-beskeder (iPhone-appen) | Kun push-token, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element; en ikke-leveret besked opbevares højst 24 timer | USA | Intet: ikke DPF-certificeret, og der tilbydes ikke SCC for denne tjeneste |
 | [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push-beskeder (Android-appen) | Kun push-token, en fast tekst og tilfældige id'er, som kun Logi AI kan knytte til et element | USA | EU-US Data Privacy Framework |

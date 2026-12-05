@@ -22,10 +22,11 @@ Denne side beskriver, hvordan Logi AI (webappen, telefonappen og de apps, kunder
 
 ### Login og adgang
 
-Login, totrinslogin, sessioner og adgangsmodellen står i [bilag III, afsnit 5](/da/databehandleraftale/#annex-iii). Desuden:
+Login, totrinslogin, sessioner, besøgende i apps og adgangsmodellen står i [bilag III, afsnit 5](/da/databehandleraftale/#annex-iii). Desuden:
 
 - Adgangskoder hashes og saltes af vores autentificeringsudbyder (SOC 2 Type II); LogicNodes gemmer ikke selv adgangskoder.
-- Med biometrisk oplåsning slået til gemmer telefonappen personens e-mail og adgangskode på enheden, så de kun kan læses efter enhedens biometriske kontrol.
+- Biometrisk oplåsning i telefonappen er en genvej ved siden af e-mail og adgangskode: når den er slået til, gemmer appen personens e-mail og adgangskode på enheden, så de kun kan læses efter enhedens biometriske kontrol. Fejler kontrollen, eller er personen logget ud, logger vedkommende ind med e-mail og adgangskode.
+- En apps besøgsbeviser kan ugyldiggøres for alle besøgende på én gang.
 - Adgangsniveauer læses på ny ved hver ændring, så en person, hvis adgang er sænket, ikke kan skrive med et token, vedkommende stadig har. Tilladelser håndhæves i databasen (row-level security) og i applikationen.
 
 ## Datasikkerhed
@@ -50,8 +51,8 @@ Organisationer er logisk isoleret med row-level security i databasen, baseret p�
 
 LogicNodes opbevarer disse nøgler og adgangskoder alene for at handle på Kundens vegne.
 
-- **Bank Connect:** signeringsnøglen dannes af platformen, opbevares krypteret, bruges kun i hukommelsen til at signere Kundens forespørgsler og betalinger og returneres aldrig. Bankens aktiveringskode bruges én gang og slettes i samme trin og passerer aldrig gennem en samtale. Hver forespørgsel til banken signeres, bankens svar er krypteret, og bankens signaturer verificeres mod fastlåste rodcertifikater, så alt usigneret afvises. Fornyelse: cirka 60 dage før udløb, med en ny nøgle; banken tilbagekalder det gamle certifikat 48 timer senere. Brug og godkendelser er reguleret af [Vilkårene](/da/vilkaar/#bank-connect).
-- **Websites (i preview):** adgangskoder og totrinskoder til websites kan kun udfyldes på det pågældende logins egne websites og aldrig læses tilbage. MitID, NemLog-in og personlige banklogins gemmes aldrig. Browsertrafik er begrænset til det offentlige internet og logges.
+- **Bank Connect:** signeringsnøglen (RSA-2048) dannes af platformen ved aktivering, banken udsteder et certifikat til den, og nøglen opbevares krypteret, bruges kun i hukommelsen til at signere Kundens forespørgsler og betalinger og returneres aldrig. Bankens aktiveringskode bruges én gang og slettes i samme trin og passerer aldrig gennem en samtale. Hver forespørgsel til banken signeres (WS-Security, RSA-SHA256), bankens svar krypteres til Kundens certifikat (AES-256, nøglen pakket med RSA-OAEP), og bankens signaturer verificeres mod fastlåste rodcertifikater, så alt usigneret afvises. Certifikatet fornyer sig selv cirka 60 dage før udløb med en ny nøgle; banken tilbagekalder det gamle certifikat 48 timer senere. Brug og godkendelser er reguleret af [Vilkårene](/da/vilkaar/#bank-connect).
+- **Websites (i preview):** adgangskoder og totrinskoder til websites kan kun udfyldes, aldrig læses tilbage, og kun på det pågældende logins egne websites. MitID, NemLog-in og personlige banklogins gemmes aldrig. Browsertrafik er begrænset til det offentlige internet og logges.
 - **Private databaser (SQL Query):** nås kun via en site-to-site IPsec-tunnel ind i Kundens netværk, én pr. organisation og destination, firewall-begrænset til platformens adresser, med nøglen i det krypterede lager til hemmeligheder.
 
 ### Medarbejder- og administratoradgang {#staff-access}

@@ -30,11 +30,11 @@ These Terms, your plan and the [Acceptable Use Policy](/en/acceptable-use-policy
 
 - **"Services"**: Logi AI, including its web and phone apps, APIs and integrations, under a **"Subscription"** (a paid or free plan).
 - **"Customer"** or **"you"**: the business that holds a workspace and accepts these Terms, including, for what is done in the Services, the people it lets into its workspace.
-- **"Workspace"**: the Customer's account with Logi AI, holding its plan, credits, seats, billing, settings and one or more **"organizations"**, each with its own conversations, agents, apps, packages, integrations and connections.
+- **"Workspace"**: the Customer's account with Logi AI, holding its plan, credits, seats, billing, settings and one or more **"organizations"**, each with its own conversations, agents, apps, packages, integrations, connections and settings.
 - **"Workspace admin"**: a person holding a workspace admin seat, who manages the workspace's people, billing and settings and reaches every organization in it.
 - **"Logi"**: the assistant in Logi AI. An **"agent"** is an assistant set up in an organization.
-- **"Integration"**: a link to an outside service, or a built-in capability, that Logi and agents use as tools. A **"connection"** is the access to an account at an outside service that an integration uses.
-- **"Conversation"**: one piece of work by Logi or an agent, with its messages, steps, results and files. A **"trigger"** starts one with nobody present.
+- **"Integration"**: a link to an outside service, or a built-in capability, that Logi and agents use as tools. A **"connection"** is the access to an account at an outside service (such as a sign-in, an API key or a bank certificate) that an integration uses.
+- **"Conversation"**: one piece of work by Logi or an agent, with its messages, steps, results and files. A **"trigger"** starts one with nobody present: a schedule, a webhook, an e-mail to an agent's address or a change to a watched file.
 - **"Customer Content"**: data, text, audio, files and other material put into or processed through the Services by you or your users. **"Outputs"**: what AI models generate from it.
 
 Accepting these Terms also accepts the cookies and browser storage described in our [Cookie Notice](/en/cookie-notice/).
@@ -45,7 +45,7 @@ Accepting these Terms also accepts the cookies and browser storage described in 
 
 ### 3.1 Workspaces, Organizations and Access
 
-Everyone uses Logi AI through a seat in a workspace. Conversations, triggers and automations run in an organization, for the Customer whose workspace holds it, within the access of the person or automation running them. Access inside an organization is **Can use** or **Can edit**, on the whole organization or on one agent, app, package or conversation.
+Everyone uses Logi AI through a seat in a workspace, as a workspace admin or a member; a person may hold seats in several workspaces. Conversations, triggers and automations run in an organization, for the Customer whose workspace holds it, within the access of the person or automation running them. Access inside an organization is **Can use** or **Can edit**, on the whole organization or on one agent, app, package or conversation.
 
 The Customer decides whom it lets in and what access they get, and is bound by what they do. Workspace admins are responsible for managing people, seats and settings appropriately (including access, credit limits, retention and the processing setting, §6.3) and for making sure everyone follows these Terms and the Acceptable Use Policy.
 
@@ -61,7 +61,7 @@ A workspace on a bureau plan may hold organizations that it runs for its clients
 
 ### 3.4 Apps
 
-An **app** is a web application built in an organization. It can be opened by people with access to the organization, by people outside the workspace whom the app admits ("outsiders") and, where the app has a link for anyone, by anonymous visitors.
+An **app** is a web application built in an organization. It can be opened by people with access to the organization, by people outside the workspace whom the app admits by invitation or sign-up ("outsiders") and, where the app has a link for anyone, by anonymous visitors.
 
 - The Customer is responsible for its apps: whom they admit, what they are used for, and giving their users the terms and notices the law requires, including a privacy notice and any notice about storage on the user's device. For personal data of an app's users, the Customer is the controller and LogicNodes its processor (§6.1).
 - Visitors can start only the agents switched on for visitors. What visitors and outsiders type is outside content (§8.5). Their use counts toward the organization's credits and stops at the app's daily credit limit when one is set.
@@ -117,7 +117,7 @@ The providers LogicNodes uses are on the [Sub-processors](/en/subprocessors/) pa
 
 ### 6.2 No AI Training
 
-LogicNodes will not use Customer Content or Outputs to train, fine-tune, benchmark or evaluate any AI or machine learning model, whether or not the data is pseudonymised or aggregated. LogicNodes may use fully anonymised, aggregate usage statistics for internal product development, as long as they cannot identify any individual or any individual Customer's content.
+LogicNodes will not use Customer Content or Outputs to train, fine-tune, benchmark or evaluate any AI or machine learning model, whether or not the data is pseudonymised or aggregated. LogicNodes may use fully anonymised, aggregate usage statistics (such as feature adoption, request volumes or how often models are chosen) for internal product development and roadmap planning, as long as they cannot identify any individual or any individual Customer's content.
 
 ### 6.3 Where Data Is Processed {#processing-modes}
 
@@ -147,8 +147,8 @@ LogicNodes will defend and indemnify you against third-party claims that the Ser
 
 A **package** is a bundle of agents, apps, triggers, knowledge and settings that can be installed in an organization (the **installer**). The **Marketplace** lists packages that **creators** offer to other organizations.
 
-- **Creators.** An organization becomes a creator on request, which LogicNodes approves. A creator's profile is public. The creator is responsible for its listings being accurate and confirms that it has the rights to everything in its packages.
-- **Listings.** A listing shows an outline of the package, never its settings, prompts or code. LogicNodes reviews listings and may decline or take one down, with a reason, including after a report. Listings from creators LogicNodes trusts may go live without prior review.
+- **Creators.** An organization becomes a creator on request, which LogicNodes approves. A creator's profile (name, handle, logo, and whether LogicNodes has verified it) is public. The creator is responsible for its listings being accurate and confirms that it has the rights to everything in its packages.
+- **Listings.** A listing shows an outline of the package (its parts, what each does, its triggers and integrations), never its settings, prompts or code. LogicNodes reviews listings and may decline or take one down, with a reason, including after a report. Listings from creators LogicNodes trusts may go live without prior review.
 - **Installing.** A package runs in the installer's organization, with the installer's connections and credits, and the installer is responsible for it there, including that it follows the law and processes personal data correctly. The creator is responsible only for what the package's or app's page states it is responsible for, and not once the installer has changed the package or app. Unless the creator grants wider rights, the installer may use and adapt it in its own organizations but not redistribute it. LogicNodes gives no warranty for creators' packages.
 - **Package issues.** When an installer reports a problem with a package, Logi sends the creator a masked issue report ([DPA](/en/data-processing-agreement/#package-issues)). The installer is responsible for what it sends. The creator may use an issue only to fix the package for that installer, must keep it confidential and must not contact anyone named in it.
 
@@ -162,7 +162,7 @@ A **package** is a bundle of agents, apps, triggers, knowledge and settings that
 
 ### 8.2 Acting in Your Name
 
-Logi and agents act through the integrations and connections of the organization they run in. What they do through a connection, including accepting a website's terms, is done in the Customer's name and binds the Customer as if it had done it. Logi can also read and change any Logi AI setting that the person it works for can change, at that person's access level.
+Logi and agents act through the integrations and connections of the organization they run in. What they do through a connection (such as sending an e-mail, booking an entry, changing a record or accepting a website's terms) is done in the Customer's name and binds the Customer as if it had done it. Logi can also read and change any Logi AI setting that the person it works for can change, at that person's access level.
 
 ### 8.3 Approvals
 
@@ -180,7 +180,7 @@ E-mails, webhook calls and files that reach the Customer's triggers, and what ap
 
 ### 8.6 High-Risk Use
 
-You must not use the Services as the primary automated decision-making system in the high-risk areas listed in §6 of the [Acceptable Use Policy](/en/acceptable-use-policy/#high-risk-use). In these areas you must keep qualified human oversight and meet the regulatory requirements that apply.
+You must not use the Services as the primary automated decision-making system in the high-risk areas listed in §6 of the [Acceptable Use Policy](/en/acceptable-use-policy/#high-risk-use) (medical, legal, retail financial and critical infrastructure). In these areas you must keep qualified human oversight and meet the regulatory requirements that apply.
 
 ---
 
@@ -204,17 +204,17 @@ Some connections let Logi AI act as the Customer at an outside service: a stored
 
 ### 9.3 Bank Connect {#bank-connect}
 
-Bank Connect lets Logi read the organization's bank accounts and send payments from them (account transfers and FI payments in Danish kroner) through Bank Connect, the Danish banks' shared channel for business systems. Access is given on request, at LogicNodes' discretion. It is for business accounts only: an organization may use it only for its own business, never for a consumer's personal account.
+Bank Connect lets Logi read the organization's bank accounts and send payments from them (account transfers and FI payments in Danish kroner) through Bank Connect, the Danish banks' shared channel for business systems. It reads daily statements, intraday account reports and, where the bank offers them, debit and credit notifications. Access is given on request in Logi AI, at LogicNodes' discretion. It is for business accounts only: an organization may use it only for its own business, never for a consumer's personal account.
 
 - **Your bank agreement and certificate.** Statements are fetched and payments sent under the Customer's agreement with its bank for this purpose, which the Customer obtains and is responsible for. The bank is not LogicNodes' sub-processor; it holds the Customer's account data as its own controller. People who can edit the organization connect the integration with the bank's activation code; Logi AI then creates a signing key, for which the bank issues the Customer a certificate. LogicNodes keeps the key encrypted, never shows it, and uses it only to sign the Customer's own payments and requests to its bank. The certificate is renewed automatically with a new key before it expires; the bank then revokes the old one.
-- **Statements.** Logi AI fetches the bank's messages at activation, then about every six hours and when asked, and stores them in the organization, where everyone with access to it can read them. Transactions Logi looks up enter the conversation and are processed by its AI model. Disconnecting does not delete statements ([Data Retention](/en/data-retention/#periods)).
+- **Statements.** Logi AI fetches the bank's messages at activation, then about every six hours (hourly while the connection reports a problem) and when asked, and stores them in the organization, where everyone with access to it can read them. Transactions Logi looks up enter the conversation and are processed by its AI model. Disconnecting does not delete statements ([Data Retention](/en/data-retention/#periods)).
 - **Approval in Logi AI.** A payment follows the standard approval for changes (§8.3). By default, Logi AI asks before an agent sends a payment. If someone chose not to be asked for the conversation, or on the agent for this tool or for everything (Auto-approve), payments are sent without asking, also when the agent runs by itself. Payments asked for from an app, a script or a custom tool are sent without asking, like any other change made from code. An agent in an app never asks when the app's outsiders, visitors or jobs start it, so anyone who can use the app can have it send payments.
-- **Limits and warnings.** Before payments can be sent, the organization sets a maximum per payment and per day; a payment above either is refused. A payment that carries a warning (a new account for a known recipient, a possible duplicate, or the same amount to the same account on the same day) is still sent, and the organization's admins are notified in Logi AI and by e-mail.
-- **Your instruction.** Every payment sent through Logi AI under the organization's settings, whether approved when asked, sent without asking, asked for from code or through a public app, is the Customer's instruction to send it and binds the Customer. The Customer decides which agents, apps and code have the integration, whether they ask for approval, and the limits, and is responsible for those choices and for checking what is shown when asked. Changed bank details on an invoice should be confirmed with the recipient before a payment is made.
+- **Limits and warnings.** Before payments can be sent, the organization sets a maximum per payment and per day for the integration; a payment above either is refused. A payment that carries a warning (a new account for a known recipient, a possible duplicate, or the same amount to the same account on the same day) is still sent, and the organization's admins are notified in Logi AI and by e-mail.
+- **Your instruction.** Every payment sent through Logi AI under the organization's settings, whether approved when asked, sent without asking, asked for from code or through an app, is the Customer's instruction to send it and binds the Customer. The Customer decides which agents, apps and code have the integration, whether they ask for approval, and the limits, and is responsible for those choices and for checking what is shown when asked. Changed bank details on an invoice should be confirmed with the recipient before a payment is made.
 - **Approval in the online bank.** Whether a payment must also be approved in the online bank is set by the Customer's agreement with its bank, not by Logi AI. By default the bank holds each payment for approval there; if the agreement has an automatic approver, a payment from Logi AI is paid without a second check. We recommend keeping approval in the online bank.
 - **We never hold the money.** A payment goes directly from the Customer's account to the recipient. LogicNodes never receives or holds the funds and does not provide payment services. The bank executes the payment under the Customer's agreement with it; its execution, cut-off times and rejections are the bank's.
 - **Duplicates and uncertain outcomes.** We refuse a payment while one of the same amount to the same recipient is approved but not yet sent, or its outcome is unknown. Once that one has been sent to the bank, a new one is sent, with a possible-duplicate warning if it has the same reference or date. If sending is interrupted, we never resend it by ourselves: its status stays unknown until the bank's status report or statement settles it. A payment counts as paid only when the bank's statement books it.
-- **Responsibility.** Towards the bank, a payment signed with the Customer's valid certificate is a payment the Customer authorised. Losses from a payment sent under the organization's settings are the Customer's, including where the recipient's details on an invoice were false, a payment was sent twice, or it was asked for through code or a public app. LogicNodes' liability for errors in the integration itself is governed by §10.
+- **Responsibility.** Towards the bank, a payment signed with the Customer's valid certificate is a payment the Customer authorised. Losses from a payment sent under the organization's settings are the Customer's, including where the recipient's details on an invoice were false, a payment was sent twice, or it was asked for through code or an app. LogicNodes' liability for errors in the integration itself is governed by §10.
 - **Holds and refusals.** We refuse payments while the organization has not stated the country it is registered in, and where §3.5 rules them out. While a sanctions check under §3.5 is open, a payment is held: nothing is sent to the bank, and a person must approve it in Logi AI once the check is done. If the check is not cleared by then, the payment is not sent.
 - **Disconnecting.** The key and certificate are deleted as in §9.2. Disconnecting does not end the bank agreement, and LogicNodes cannot revoke the certificate: the Customer must end the agreement or ask its bank to revoke the certificate, at once if it suspects misuse of the key or an activation code.
 
@@ -240,7 +240,7 @@ We may suspend or end your access if you breach these Terms or act in a way we r
 
 ### 11.2 Termination by You
 
-A workspace admin may close the workspace at any time by writing to [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai). It closes 30 days later; until then the workspace is frozen: nothing in it runs (connections stay connected), its data is only kept, and a workspace admin can restore it. The subscription renews as usual until then. When the close completes, the final billing period is invoiced and the subscription is cancelled. Alternatively, a workspace admin can cancel the paid plan, which takes effect at the end of the billing period and moves the workspace to the Free plan. No refund is given for the remaining period unless the law requires it.
+A workspace admin may close the workspace at any time by writing to [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai). It closes 30 days later; until then the workspace is frozen: nothing in it runs (connections stay connected), its data is only kept, and a workspace admin can restore it. The subscription is not renewed while the workspace is closing, and the closing period is not billed; if a workspace admin restores the workspace, billing resumes from the day it is restored. When the close completes, any usage not yet billed is invoiced and the subscription is cancelled. Alternatively, a workspace admin can cancel the paid plan, which takes effect at the end of the billing period and moves the workspace to the Free plan. No refund is given for the remaining period unless the law requires it.
 
 ### 11.3 Effect of Termination
 
@@ -258,7 +258,7 @@ These Terms are governed by the laws of **Denmark**. Disputes not resolved throu
 
 ## 13. Confidentiality
 
-Each party keeps the other's non-public information received under these Terms, including Customer Content, confidential, sharing it only with employees, contractors or advisers who need it and are bound by equivalent obligations. If the law or a court order requires disclosure, the disclosing party gives the other reasonable advance notice where legally possible. These obligations continue for **3 years** after these Terms end.
+Each party keeps the other's non-public information received under these Terms (including business plans, pricing, technical documentation and Customer Content) confidential, sharing it only with employees, contractors or advisers who need it and are bound by equivalent obligations. If the law or a court order requires disclosure, the disclosing party gives the other reasonable advance notice where legally possible. These obligations continue for **3 years** after these Terms end.
 
 ---
 

@@ -27,11 +27,11 @@ App.logicnodes.ai sets only these first-party cookies. Supabase Authentication, 
 | Cookie name | Type | Purpose | Duration |
 |---|---|---|---|
 | `sb-[ref]-auth-token` (may be split into `.0`, `.1`, …) | Strictly necessary | Keeps you signed in (holds your session tokens, which identify your account) | Until you sign out; the session ends after 30 days unused, the cookie after 400 days |
-| `sb-[ref]-auth-token-code-verifier` | Strictly necessary | Protects sign-in with Google, Microsoft or Apple (one-time PKCE value) | Deleted when sign-in finishes (400-day expiry) |
+| `sb-[ref]-auth-token-code-verifier` | Strictly necessary | Protects sign-in with Google, Microsoft or Apple against interception of the sign-in code (one-time PKCE value) | Deleted when sign-in finishes (400-day expiry) |
 | `NEXT_LOCALE` | Strictly necessary (your choice) | Remembers your language | 1 year |
 | `theme` | Strictly necessary (your choice) | Remembers your theme (light, dark or system) | 1 year |
 | `TZ` | Functional (set automatically) | Shows times in your browser's time zone | 1 year |
-| `recent_organizations` | Functional | Lists your recent organizations first; holds your user ID (personal data) | 1 year; deleted when you sign out |
+| `recent_organizations` | Functional | Lists your recent organizations first in the organization switcher; holds your user ID (personal data) | 1 year; deleted when you sign out |
 | `logi_admin_consent` | Strictly necessary | Set by our API only while a Microsoft administrator grants consent for an integration; ties Microsoft's answer to your request and protects it against forgery | 1 hour |
 
 No other cookies are set, by the app or by any third party.
@@ -43,7 +43,7 @@ The sign-in cookies, `logi_admin_consent` and the cookies that remember your cho
 The app also keeps values in your browser's storage. Only the app reads them, and they are never sent to anyone else:
 
 - **Local storage:** your choices in the app (such as the sidebar, sort orders and panel widths) and theme; unsent message drafts; dismissed announcements; an invitation you are accepting; and, if you ticked "Remember me", your e-mail address for the sign-in page.
-- **Session storage:** what the current tab needs, such as its sign-in to each organization, the organization and page it was on, a sign-in, setup or signup link or code in progress and, during a support visit, the person being visited; cleared when the tab closes.
+- **Session storage:** what the current tab needs, such as its sign-in to each organization, the organization and page it was on, a sign-in, setup or signup link or code in progress and, during a support visit, the person being visited (in the staff member's tab only); cleared when the tab closes.
 
 Signing out deletes everything except your choices in the app and a remembered e-mail address.
 
@@ -57,7 +57,7 @@ Customer apps open at `<app>.logiusercontent.ai`; public apps can also open on t
 
 ## 3. Analytics — Cookieless
 
-To understand use of the platform and find issues, we measure page views and page-load performance on app.logicnodes.ai with **Vercel Web Analytics** and **Vercel Speed Insights** (Core Web Vitals), from Vercel, our web host and [sub-processor](/en/subprocessors/). According to Vercel, neither sets cookies. The data is used only in aggregate. Accepting the Terms accepts this measurement.
+To understand use of the platform and find issues, we measure page views and page-load performance on app.logicnodes.ai with **Vercel Web Analytics** (first-party) and **Vercel Speed Insights** (Core Web Vitals), from Vercel, our web host and [sub-processor](/en/subprocessors/). According to Vercel, neither sets cookies. The data is used only in aggregate. Accepting the Terms accepts this measurement.
 
 ## 4. What We Do Not Use
 

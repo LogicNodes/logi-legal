@@ -30,11 +30,11 @@ Disse Vilkår, din plan og [Politikken for acceptabel brug](/da/acceptable-use-p
 
 - **"Tjenester"**: Logi AI, herunder web- og telefonappen, API'er og integrationer, under et **"Abonnement"** (en betalt eller gratis plan).
 - **"Kunden"** eller **"du"**: den virksomhed, der har et workspace og accepterer disse Vilkår, herunder, for det der gøres i Tjenesterne, de personer, den giver adgang til sit workspace.
-- **"Workspace"**: Kundens konto hos Logi AI med plan, credits, pladser, fakturering, indstillinger og en eller flere **"organisationer"**, hver med egne samtaler, agenter, apps, pakker, integrationer og forbindelser.
+- **"Workspace"**: Kundens konto hos Logi AI med plan, credits, pladser, fakturering, indstillinger og en eller flere **"organisationer"**, hver med egne samtaler, agenter, apps, pakker, integrationer, forbindelser og indstillinger.
 - **"Workspace-admin"**: en person med en workspace-admin-plads, som administrerer workspacets personer, fakturering og indstillinger og har adgang til alle dets organisationer.
 - **"Logi"**: assistenten i Logi AI. En **"agent"** er en assistent, der er sat op i en organisation.
-- **"Integration"**: en kobling til en ekstern tjeneste eller en indbygget funktion, som Logi og agenter bruger som værktøjer. En **"forbindelse"** er adgangen til en konto hos en ekstern tjeneste, som en integration bruger.
-- **"Samtale"**: ét stykke arbejde udført af Logi eller en agent med beskeder, trin, resultater og filer. En **"trigger"** starter en samtale, uden at nogen er til stede.
+- **"Integration"**: en kobling til en ekstern tjeneste eller en indbygget funktion, som Logi og agenter bruger som værktøjer. En **"forbindelse"** er adgangen til en konto hos en ekstern tjeneste (f.eks. et login, en API-nøgle eller et bankcertifikat), som en integration bruger.
+- **"Samtale"**: ét stykke arbejde udført af Logi eller en agent med beskeder, trin, resultater og filer. En **"trigger"** starter en samtale, uden at nogen er til stede: en tidsplan, en webhook, en e-mail til en agents adresse eller en ændring i en overvåget fil.
 - **"Kundeindhold"**: data, tekst, lyd, filer og andet materiale, som du eller dine brugere lægger ind i eller behandler via Tjenesterne. **"Output"**: det, AI-modeller genererer ud fra det.
 
 Når du accepterer disse Vilkår, accepterer du også de cookies og det browserlager, der er beskrevet i vores [cookiepolitik](/da/cookie-notice/).
@@ -45,7 +45,7 @@ Når du accepterer disse Vilkår, accepterer du også de cookies og det browserl
 
 ### 3.1 Workspaces, organisationer og adgang
 
-Alle bruger Logi AI gennem en plads i et workspace. Samtaler, triggers og automatiseringer kører i en organisation på vegne af den Kunde, hvis workspace rummer den, inden for den adgang, som den person eller automatisering, der kører dem, har. I en organisation gives adgang som **Kan bruge** eller **Kan redigere**, til hele organisationen eller til en enkelt agent, app, pakke eller samtale.
+Alle bruger Logi AI gennem en plads i et workspace, som workspace-admin eller medlem; en person kan have pladser i flere workspaces. Samtaler, triggers og automatiseringer kører i en organisation på vegne af den Kunde, hvis workspace rummer den, inden for den adgang, som den person eller automatisering, der kører dem, har. I en organisation gives adgang som **Kan bruge** eller **Kan redigere**, til hele organisationen eller til en enkelt agent, app, pakke eller samtale.
 
 Kunden bestemmer, hvem den giver adgang, og hvilken adgang de får, og er bundet af det, de gør. Workspace-admins er ansvarlige for at administrere personer, pladser og indstillinger hensigtsmæssigt (herunder adgang, kreditgrænser, opbevaring og behandlingsindstillingen, §6.3) og for at sikre, at alle overholder disse Vilkår og Politikken for acceptabel brug.
 
@@ -61,7 +61,7 @@ Et workspace på en bureau-plan kan rumme organisationer, som det driver for sin
 
 ### 3.4 Apps
 
-En **app** er en webapplikation bygget i en organisation. Den kan åbnes af personer med adgang til organisationen, af personer uden for workspacet, som appen giver adgang ("eksterne brugere"), og, hvor appen har et link for alle, af anonyme besøgende.
+En **app** er en webapplikation bygget i en organisation. Den kan åbnes af personer med adgang til organisationen, af personer uden for workspacet, som appen giver adgang ved invitation eller tilmelding ("eksterne brugere"), og, hvor appen har et link for alle, af anonyme besøgende.
 
 - Kunden er ansvarlig for sine apps: hvem de giver adgang, hvad de bruges til, og at give deres brugere de vilkår og oplysninger, loven kræver, herunder en privatlivsmeddelelse og eventuel oplysning om lagring på brugerens enhed. For personoplysninger om en apps brugere er Kunden dataansvarlig og LogicNodes databehandler (§6.1).
 - Besøgende kan kun starte de agenter, der er slået til for besøgende. Det, besøgende og eksterne brugere skriver, er indhold udefra (§8.5). Deres forbrug tæller med i organisationens credits og stopper ved appens daglige kreditgrænse, når en sådan er sat.
@@ -117,7 +117,7 @@ De udbydere, LogicNodes bruger, står på siden [Underdatabehandlere](/da/underb
 
 ### 6.2 Ingen AI-træning
 
-LogicNodes anvender ikke Kundeindhold eller Output til at træne, finjustere, benchmarke eller evaluere AI- eller maskinlæringsmodeller, uanset om dataene er pseudonymiserede eller aggregerede. LogicNodes må bruge fuldt anonymiserede, aggregerede brugsstatistikker til intern produktudvikling, forudsat at de ikke kan identificere enkeltpersoner eller en enkelt Kundes indhold.
+LogicNodes anvender ikke Kundeindhold eller Output til at træne, finjustere, benchmarke eller evaluere AI- eller maskinlæringsmodeller, uanset om dataene er pseudonymiserede eller aggregerede. LogicNodes må bruge fuldt anonymiserede, aggregerede brugsstatistikker (f.eks. hvor meget funktioner bruges, antal anmodninger eller hvor ofte modeller vælges) til intern produktudvikling og roadmap-planlægning, forudsat at de ikke kan identificere enkeltpersoner eller en enkelt Kundes indhold.
 
 ### 6.3 Hvor data behandles {#processing-modes}
 
@@ -147,8 +147,8 @@ LogicNodes forsvarer og holder dig skadesløs over for tredjepartskrav om, at Tj
 
 En **pakke** er en samling af agenter, apps, triggers, viden og indstillinger, der kan installeres i en organisation (**installatøren**). **Marketplace** viser de pakker, som **skabere** tilbyder andre organisationer.
 
-- **Skabere.** En organisation bliver skaber efter anmodning, som LogicNodes godkender. En skabers profil er offentlig. Skaberen er ansvarlig for, at sine opslag er korrekte, og bekræfter at have rettighederne til alt i sine pakker.
-- **Opslag.** Et opslag viser en oversigt over pakken, aldrig dens indstillinger, prompter eller kode. LogicNodes gennemgår opslag og kan afvise eller fjerne et opslag med en begrundelse, også efter en anmeldelse. Opslag fra skabere, som LogicNodes har tillid til, kan blive offentliggjort uden forudgående gennemgang.
+- **Skabere.** En organisation bliver skaber efter anmodning, som LogicNodes godkender. En skabers profil (navn, brugernavn (handle), logo, og om LogicNodes har verificeret den) er offentlig. Skaberen er ansvarlig for, at sine opslag er korrekte, og bekræfter at have rettighederne til alt i sine pakker.
+- **Opslag.** Et opslag viser en oversigt over pakken (dens dele, hvad hver del gør, dens triggers og integrationer), aldrig dens indstillinger, prompter eller kode. LogicNodes gennemgår opslag og kan afvise eller fjerne et opslag med en begrundelse, også efter en anmeldelse. Opslag fra skabere, som LogicNodes har tillid til, kan blive offentliggjort uden forudgående gennemgang.
 - **Installation.** En pakke kører i installatørens organisation med installatørens forbindelser og credits, og installatøren er ansvarlig for den der, herunder at den overholder loven og behandler personoplysninger korrekt. Skaberen er kun ansvarlig for det, som pakkens eller appens side angiver, at den er ansvarlig for, og ikke når installatøren har ændret pakken eller appen. Medmindre skaberen giver videre rettigheder, må installatøren bruge og tilpasse pakken i sine egne organisationer, men ikke videredistribuere den. LogicNodes giver ingen garanti for skaberes pakker.
 - **Sager om pakker.** Når en installatør melder et problem med en pakke, sender Logi skaberen en maskeret sag ([databehandleraftalen](/da/databehandleraftale/#package-issues)). Installatøren er ansvarlig for det, der sendes. Skaberen må kun bruge en sag til at rette pakken for den pågældende installatør, skal behandle den fortroligt og må ikke kontakte personer, der nævnes i den.
 
@@ -162,7 +162,7 @@ En **pakke** er en samling af agenter, apps, triggers, viden og indstillinger, d
 
 ### 8.2 Handlinger i dit navn
 
-Logi og agenter handler gennem integrationerne og forbindelserne i den organisation, de kører i. Det, de gør gennem en forbindelse, herunder at acceptere et websites vilkår, sker i Kundens navn og binder Kunden, som om Kunden selv havde gjort det. Logi kan også læse og ændre enhver indstilling i Logi AI, som den person, Logi arbejder for, kan ændre, med personens eget adgangsniveau.
+Logi og agenter handler gennem integrationerne og forbindelserne i den organisation, de kører i. Det, de gør gennem en forbindelse (f.eks. sender en e-mail, bogfører en postering, ændrer en registrering eller accepterer et websites vilkår), sker i Kundens navn og binder Kunden, som om Kunden selv havde gjort det. Logi kan også læse og ændre enhver indstilling i Logi AI, som den person, Logi arbejder for, kan ændre, med personens eget adgangsniveau.
 
 ### 8.3 Godkendelser
 
@@ -180,7 +180,7 @@ E-mails, webhook-kald og filer, der når Kundens triggers, og det, en apps ekste
 
 ### 8.6 Højrisikoanvendelse
 
-Du må ikke bruge Tjenesterne som det primære automatiserede beslutningssystem inden for de højrisikoområder, der står i §6 i [Politikken for acceptabel brug](/da/acceptable-use-policy/#high-risk-use). På disse områder skal du opretholde kvalificeret menneskeligt tilsyn og overholde de regulatoriske krav, der gælder.
+Du må ikke bruge Tjenesterne som det primære automatiserede beslutningssystem inden for de højrisikoområder, der står i §6 i [Politikken for acceptabel brug](/da/acceptable-use-policy/#high-risk-use) (medicin, jura, finansiel rådgivning til forbrugere og kritisk infrastruktur). På disse områder skal du opretholde kvalificeret menneskeligt tilsyn og overholde de regulatoriske krav, der gælder.
 
 ---
 
@@ -204,17 +204,17 @@ Visse forbindelser lader Logi AI handle som Kunden hos en ekstern tjeneste: en g
 
 ### 9.3 Bank Connect {#bank-connect}
 
-Bank Connect lader Logi læse organisationens bankkonti og sende betalinger fra dem (kontooverførsler og FI-betalinger i danske kroner) via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Adgang gives efter anmodning, efter LogicNodes' skøn. Den er kun til erhvervskonti: en organisation må kun bruge den til sin egen virksomhed, aldrig til en forbrugers private konto.
+Bank Connect lader Logi læse organisationens bankkonti og sende betalinger fra dem (kontooverførsler og FI-betalinger i danske kroner) via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Den læser daglige kontoudtog, kontorapporter i løbet af dagen og, hvor banken tilbyder dem, debet- og kreditadviseringer. Adgang gives efter anmodning i Logi AI, efter LogicNodes' skøn. Den er kun til erhvervskonti: en organisation må kun bruge den til sin egen virksomhed, aldrig til en forbrugers private konto.
 
 - **Kundens bankaftale og certifikat.** Kontoudtog hentes og betalinger sendes under Kundens aftale med sin bank til dette formål, som Kunden selv indgår og er ansvarlig for. Banken er ikke LogicNodes' underdatabehandler; den behandler Kundens kontooplysninger som selvstændig dataansvarlig. Personer, der kan redigere organisationen, forbinder integrationen med bankens aktiveringskode; Logi AI danner derefter en signeringsnøgle, som banken udsteder et certifikat til Kunden for. LogicNodes opbevarer nøglen krypteret, viser den aldrig og bruger den kun til at signere Kundens egne betalinger og forespørgsler til banken. Certifikatet fornyes automatisk med en ny nøgle, før det udløber; banken tilbagekalder derefter det gamle.
-- **Kontoudtog.** Logi AI henter bankens beskeder ved aktiveringen, derefter cirka hver sjette time og på forespørgsel, og gemmer dem i organisationen, hvor alle med adgang til den kan læse dem. Posteringer, som Logi slår op, indgår i samtalen og behandles af dens AI-model. At afbryde Bank Connect sletter ikke kontoudtogene ([Dataopbevaring](/da/data-retention/#periods)).
+- **Kontoudtog.** Logi AI henter bankens beskeder ved aktiveringen, derefter cirka hver sjette time (hver time, mens forbindelsen melder en fejl) og på forespørgsel, og gemmer dem i organisationen, hvor alle med adgang til den kan læse dem. Posteringer, som Logi slår op, indgår i samtalen og behandles af dens AI-model. At afbryde Bank Connect sletter ikke kontoudtogene ([Dataopbevaring](/da/data-retention/#periods)).
 - **Godkendelse i Logi AI.** En betaling følger den almindelige godkendelse af ændringer (§8.3). Som udgangspunkt spørger Logi AI, før en agent sender en betaling. Har nogen valgt ikke at blive spurgt i samtalen, eller på agenten for dette værktøj eller for alt (Godkend automatisk), sendes betalinger uden at spørge, også når agenten kører af sig selv. Betalinger, der bestilles fra en app, et script eller et eget værktøj, sendes uden at spørge, som enhver anden ændring fra kode. En agent i en app spørger aldrig, når appens eksterne brugere, besøgende eller jobs starter den, så alle, der kan bruge appen, kan få den til at sende betalinger.
-- **Grænser og advarsler.** Før der kan sendes betalinger, fastsætter organisationen et maksimum pr. betaling og pr. dag; en betaling over et af dem afvises. En betaling med en advarsel (en ny konto for en kendt modtager, en mulig dublet eller samme beløb til samme konto samme dag) sendes alligevel, og organisationens admins får besked i Logi AI og pr. e-mail.
-- **Kundens instruks.** Enhver betaling, der sendes via Logi AI under organisationens indstillinger, uanset om den er godkendt, da der blev spurgt, sendt uden at spørge, bestilt fra kode eller via en offentlig app, er Kundens instruks om at sende den og binder Kunden. Kunden bestemmer, hvilke agenter, apps og hvilken kode der har integrationen, om de beder om godkendelse, og grænserne, og er ansvarlig for disse valg og for at kontrollere, hvad der vises, når der bliver spurgt. Ændrede bankoplysninger på en faktura bør bekræftes med modtageren, før en betaling foretages.
+- **Grænser og advarsler.** Før der kan sendes betalinger, fastsætter organisationen et maksimum pr. betaling og pr. dag for integrationen; en betaling over et af dem afvises. En betaling med en advarsel (en ny konto for en kendt modtager, en mulig dublet eller samme beløb til samme konto samme dag) sendes alligevel, og organisationens admins får besked i Logi AI og pr. e-mail.
+- **Kundens instruks.** Enhver betaling, der sendes via Logi AI under organisationens indstillinger, uanset om den er godkendt, da der blev spurgt, sendt uden at spørge, bestilt fra kode eller via en app, er Kundens instruks om at sende den og binder Kunden. Kunden bestemmer, hvilke agenter, apps og hvilken kode der har integrationen, om de beder om godkendelse, og grænserne, og er ansvarlig for disse valg og for at kontrollere, hvad der vises, når der bliver spurgt. Ændrede bankoplysninger på en faktura bør bekræftes med modtageren, før en betaling foretages.
 - **Godkendelse i netbanken.** Om en betaling også skal godkendes i netbanken, afgøres af Kundens aftale med sin bank, ikke af Logi AI. Som udgangspunkt holder banken hver betaling til godkendelse dér; har aftalen en automatisk godkender, betales en betaling fra Logi AI uden en ekstra kontrol. Vi anbefaler at bevare godkendelsen i netbanken.
 - **Vi har aldrig pengene.** En betaling går direkte fra Kundens konto til modtageren. LogicNodes modtager eller besidder aldrig midlerne og udbyder ikke betalingstjenester. Banken gennemfører betalingen under Kundens aftale med den; bankens gennemførelse, skæringstider og afvisninger er bankens.
 - **Dubletter og uvisse udfald.** Vi afviser en betaling, mens en af samme beløb til samme modtager er godkendt, men endnu ikke sendt, eller dens udfald er ukendt. Når den er sendt til banken, sendes en ny, med en advarsel om mulig dublet, hvis den har samme reference eller dato. Bliver afsendelsen afbrudt, sender vi den aldrig igen af os selv: dens status forbliver ukendt, indtil bankens statusrapport eller kontoudtog afklarer den. En betaling regnes først for betalt, når bankens kontoudtog bogfører den.
-- **Ansvar.** Over for banken er en betaling, der er signeret med Kundens gyldige certifikat, en betaling, Kunden har godkendt. Tab ved en betaling, der er sendt under organisationens indstillinger, bæres af Kunden, også hvor modtagerens oplysninger på en faktura var falske, en betaling blev sendt to gange, eller den blev bestilt via kode eller en offentlig app. LogicNodes' ansvar for fejl i selve integrationen reguleres af §10.
+- **Ansvar.** Over for banken er en betaling, der er signeret med Kundens gyldige certifikat, en betaling, Kunden har godkendt. Tab ved en betaling, der er sendt under organisationens indstillinger, bæres af Kunden, også hvor modtagerens oplysninger på en faktura var falske, en betaling blev sendt to gange, eller den blev bestilt via kode eller en app. LogicNodes' ansvar for fejl i selve integrationen reguleres af §10.
 - **Tilbageholdelse og afvisning.** Vi afviser betalinger, så længe organisationen ikke har oplyst, hvilket land den er registreret i, og hvor §3.5 udelukker dem. Mens en sanktionskontrol efter §3.5 er åben, tilbageholdes en betaling: intet sendes til banken, og en person skal godkende den i Logi AI, når kontrollen er færdig. Er kontrollen ikke afklaret til den tid, sendes betalingen ikke.
 - **Afbrydelse.** Nøglen og certifikatet slettes som i §9.2. Afbrydelsen ophæver ikke bankaftalen, og LogicNodes kan ikke spærre certifikatet: Kunden skal opsige aftalen eller bede sin bank spærre certifikatet, straks ved mistanke om misbrug af nøglen eller en aktiveringskode.
 
@@ -240,7 +240,7 @@ Vi kan suspendere eller opsige din adgang, hvis du overtræder disse Vilkår ell
 
 ### 11.2 Din opsigelse
 
-En workspace-admin kan til enhver tid lukke workspacet ved at skrive til [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai). Det lukkes 30 dage senere; indtil da er workspacet frosset: intet kører i det (forbindelser forbliver forbundet), dets data opbevares blot, og en workspace-admin kan gendanne det. Abonnementet fornyes som normalt indtil da. Når lukningen gennemføres, faktureres den sidste faktureringsperiode, og abonnementet ophører. Alternativt kan en workspace-admin opsige den betalte plan, hvilket får virkning ved udgangen af faktureringsperioden og flytter workspacet til Free-planen. Der ydes ingen refusion for den resterende periode, medmindre loven kræver det.
+En workspace-admin kan til enhver tid lukke workspacet ved at skrive til [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai). Det lukkes 30 dage senere; indtil da er workspacet frosset: intet kører i det (forbindelser forbliver forbundet), dets data opbevares blot, og en workspace-admin kan gendanne det. Abonnementet fornyes ikke, mens workspacet lukkes, og lukkeperioden faktureres ikke; gendanner en workspace-admin workspacet, genoptages faktureringen fra den dag, det gendannes. Når lukningen gennemføres, faktureres forbrug, der endnu ikke er faktureret, og abonnementet ophører. Alternativt kan en workspace-admin opsige den betalte plan, hvilket får virkning ved udgangen af faktureringsperioden og flytter workspacet til Free-planen. Der ydes ingen refusion for den resterende periode, medmindre loven kræver det.
 
 ### 11.3 Virkning af opsigelse
 
@@ -258,7 +258,7 @@ Disse Vilkår er underlagt **dansk ret**. Tvister, der ikke løses gennem reklam
 
 ## 13. Fortrolighed
 
-Hver part behandler de ikke-offentlige oplysninger, den modtager fra den anden part i forbindelse med disse Vilkår, herunder Kundeindhold, fortroligt og deler dem kun med medarbejdere, konsulenter eller rådgivere, der har brug for dem og er bundet af tilsvarende fortrolighedsforpligtelser. Kræves videregivelse ved lov eller kendelse, giver den videregivende part den anden part rimeligt forudgående varsel, i det omfang loven tillader det. Forpligtelserne gælder i **3 år** efter disse Vilkårs ophør.
+Hver part behandler de ikke-offentlige oplysninger, den modtager fra den anden part i forbindelse med disse Vilkår (herunder forretningsplaner, priser, teknisk dokumentation og Kundeindhold) fortroligt og deler dem kun med medarbejdere, konsulenter eller rådgivere, der har brug for dem og er bundet af tilsvarende fortrolighedsforpligtelser. Kræves videregivelse ved lov eller kendelse, giver den videregivende part den anden part rimeligt forudgående varsel, i det omfang loven tillader det. Forpligtelserne gælder i **3 år** efter disse Vilkårs ophør.
 
 ---
 

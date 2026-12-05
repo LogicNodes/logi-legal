@@ -27,7 +27,7 @@ We are established in Denmark and subject to the GDPR; our lead supervisory auth
 ### 2.1 The phone app
 
 - **Sign-in** - as in the web app, plus Sign in with Apple.
-- **Biometric unlock** - if you turn it on, your e-mail and password are kept on your phone, readable only after your fingerprint or face is recognised, and used only to sign you in.
+- **Biometric unlock** - a convenience alongside e-mail and password: if you turn it on, your e-mail and password are kept on your phone, readable only after your fingerprint or face is recognised, and used only to sign you in. If the biometric check fails or you are signed out, you sign in with e-mail and password.
 - **Recording** - the app can record and upload in the background. Recordings are Customer content ([Section 6](#customer-data)).
 - **Your phone** - push token, phone model, operating system and app version, registered when you allow notifications.
 - **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token, a fixed text and random identifiers that only Logi AI can link to an item ([sub-processor list](/en/subprocessors/#eu-processing)).
@@ -35,24 +35,24 @@ We are established in Denmark and subject to the GDPR; our lead supervisory auth
 
 ### 2.2 Cookies, and what we do not collect
 
-Logi AI sets only first-party cookies: Supabase sign-in cookies (`sb-*`) and a few preference cookies. Each one, and what the app keeps in your browser's storage, is in our [Cookie Notice](/en/cookie-notice/).
+Logi AI sets only first-party cookies: Supabase sign-in cookies (`sb-*`) and a few of its own (language, theme, time zone, recent organizations and Microsoft administrator consent). Each one, and what the app keeps in your browser's storage, is in our [Cookie Notice](/en/cookie-notice/).
 
-We collect no advertising or tracking data, no marketing analytics, no third-party cookies or pixels, no device fingerprints and no precise location. We do keep your time zone, and IP addresses in our logs.
+We collect no advertising or tracking data, no marketing analytics, no third-party cookies or pixels, no device fingerprints and no precise location. Your browser's time zone is kept only in a cookie on your device; we do keep IP addresses in our logs.
 
 ## 3. Purposes and legal bases {#legal-bases}
 
-We use this data to sign you in, run Logi AI, tailor Logi's answers, bill the workspace, protect accounts and prevent abuse, support Customers, send essential messages (never marketing) and meet legal duties.
+We use this data to sign you in, run Logi AI, tailor Logi's answers, bill the workspace, protect accounts and prevent abuse, support Customers, send essential messages (service updates, security alerts, replies; never marketing) and meet legal duties.
 
 | What we do | Data | Legal basis | Kept |
 |---|---|---|---|
-| Account, preferences, access and phone | E-mail, name, photo, hashed password, sign-in identity (Google, Microsoft, Apple), two-step factor, session tokens; preferences; seats, access, teams, usage tier, invitations; guides seen, reward tasks, credits; push token, phone model, operating system, app version | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below) | Until the account is deleted. Sessions: 30 days unused. Access: until you leave the workspace. Invitations: 7 days after acceptance or expiry. Phone details: 270 days after last seen |
+| Account, preferences, access and phone | E-mail, name, photo, hashed password, sign-in identity (Google, Microsoft, Apple), two-step factor, session tokens; preferences (language, theme, notifications); seats, access, teams, usage tier, invitations; guides seen, reward tasks, credits; push token, phone model, operating system, app version | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below) | Until the account is deleted. Sessions: 30 days unused. Access: until you leave the workspace. Invitations: 7 days after acceptance or expiry. Phone details: 270 days after last seen |
 | Billing, through Stripe | Billing contact, workspace and business name, address, VAT number, plan, usage, invoices; card details (entered with Stripe) | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below); legal obligation, Art. 6(1)(c) (bogføringsloven § 12(1)) | Billing periods and usage: 5 years from end of financial year. Credit ledger and Stripe events: 13 months. Stripe: its own terms ([Section 5](#recipients)) |
 | Sanctions screening ([Terms §3.5](/en/terms/#sanctions)) | Names of the workspace and its organizations; name, country and tax ID in the billing details | Legal obligation, Art. 6(1)(c) (Regulations (EU) No 269/2014 and 833/2014) | The customer relationship, then 5 years |
 | Support visits and staff access | Staff identity, who or what was visited, reason, conversations opened, changes made, IP address | Legitimate interests, Art. 6(1)(f) (support, platform integrity) | Audit records 5 years; list in Settings → Support 3 years; staff views 1 year |
 | Audit logs | User ID, IP address, browser, event, what it concerns; for a deleted account or a removed person, their e-mail and name | Legitimate interests, Art. 6(1)(f) (security, legal claims); erasure limited by Art. 17(3)(e) | 1 or 5 years ([data retention §6.1](/en/data-retention/#audit-log)) |
 | Record of a deleted account | E-mail, name, how and by whom it was deleted | Legitimate interests, Art. 6(1)(f) (fraud, legal claims); erasure limited by Art. 17(3)(e) | 1 year |
 | Sign-in log | Sign-in and account events, IP address | Legitimate interests, Art. 6(1)(f) (security) | With your account; 3 years at most |
-| Server logs | User IDs; e-mail addresses in some entries; IP addresses of refused or failed requests | Legitimate interests, Art. 6(1)(f) (operating and securing the service) | 3 years at most |
+| Server logs | User IDs; e-mail addresses in some entries (account deletions, organization changes, invitations); IP addresses of refused or failed requests | Legitimate interests, Art. 6(1)(f) (operating and securing the service) | 3 years at most; a size limit can overwrite the oldest entries sooner |
 | Support requests and enquiries | Contact details, the request, messages, correspondence | Legitimate interests, Art. 6(1)(f) (answering you, documenting what was agreed) | Support requests: 3 years after closing ([Data Retention](/en/data-retention/#periods)); other correspondence: its duration plus a reasonable period |
 | Aggregate usage statistics | Platform metadata (such as AI model call records, without content) and Vercel Analytics | Legitimate interests, Art. 6(1)(f) (deciding what to build) | AI model call records 13 months |
 
@@ -148,7 +148,7 @@ Under the GDPR, subject to its conditions and exemptions, you have the right to:
 
 **In your settings** you can:
 
-- **"Download everything about me"**: one ZIP file with your profile, conversations and other data about you ([Data Retention](/en/data-retention/), section 4). A Customer can ask us to export an organization's data.
+- **"Download everything about me"**: one ZIP file with your profile, conversations and other data about you ([Data Retention](/en/data-retention/), section 4). A Customer can ask us to export an organization's data (such as JSON or CSV).
 - Change your name, photo and language; times are shown in your browser's time zone. For anything else, contact us.
 - **"What Logi remembers about me"**: see and delete Logi's notes about you, or "Forget everything…" in every organization.
 - **"Delete your account"** (or ask kontakt@logicnodes.ai); how and when: [Data Retention](/en/data-retention/#deletion), section 5. We keep only the audit and billing records, support requests and server logs in [Section 3](#legal-bases). Content in an organization belongs to the Customer: ask the Customer to delete it.

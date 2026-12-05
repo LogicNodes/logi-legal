@@ -23,9 +23,9 @@ LogicNodes ApS ("LogicNodes", "we", "us", or "our") provides Logi AI to business
 You must not use the platform to:
 
 - Attempt to gain unauthorized access to any system, network, account or data, including LogicNodes' infrastructure;
-- Circumvent or undermine authentication, access controls or security features of the platform or any connected service;
+- Circumvent, disable or otherwise undermine authentication, access controls or security features of the platform or any connected service;
 - Plan, launch or facilitate denial-of-service or other cyberattacks;
-- Introduce or distribute malware or any other malicious code;
+- Introduce or distribute malware or any other malicious or harmful code;
 - Exploit security vulnerabilities in the platform or any third-party service beyond good-faith proof-of-concept disclosure through responsible disclosure channels;
 - Attempt to jailbreak or otherwise circumvent the safety measures, content filters or operating constraints of any AI model available through the platform.
 
@@ -72,11 +72,11 @@ Referring customers to Logi AI, including as a reseller under an agreement with 
 Logi AI may not be used as the **primary** automated decision-making system, without qualified human oversight, in any of these high-risk domains:
 
 - **Medical and clinical decisions**, such as diagnosis, treatment or patient triage;
-- **Legal advice to third parties**, such as automated legal assessments or documents intended as legal counsel to an end user;
+- **Legal advice to third parties**, such as automated legal assessments, legal risk analysis or documents intended as legal counsel to an end user;
 - **Financial advice to retail consumers**, such as investment recommendations, suitability assessments or credit decisions. This does not cover payment processing, invoicing, expense categorisation or accounting automation, where you remain responsible for checking the payments and payment requests Logi or an agent prepares or sends, and for their approvals and limits ([Terms](/en/terms/#bank-connect));
 - **Critical infrastructure control**, such as operating, monitoring or managing energy, water, transport or emergency services.
 
-If your use involves any of these areas, you are solely responsible for keeping qualified human oversight at all times and for meeting all sector-specific regulatory requirements. LogicNodes does not warrant that the platform is suitable for any of these domains.
+If your use involves any of these areas, you are solely responsible for keeping qualified human oversight at all times and for meeting all sector-specific regulatory requirements. LogicNodes does not warrant that the platform is suitable or fit for purpose in any of these domains.
 
 ---
 

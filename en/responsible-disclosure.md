@@ -39,9 +39,9 @@ The following are **not authorized** for testing:
 
 - Third-party services, including our sub-processors (report to them directly)
 - Customers' own domains connected to their apps or e-mail
-- Bank Connect itself and the banks' systems. The Bank Connect integration inside Logi AI is in scope, on your own organization and agreement only
-- Physical security
-- Social engineering
+- Bank Connect itself and the banks' systems (report to your bank or to Bank Connect). The Bank Connect integration inside Logi AI is in scope, on your own organization and agreement only
+- Physical security (offices, data centers)
+- Social engineering (phishing, vishing, pretexting)
 - Denial of Service (DoS/DDoS)
 - Spam or bulk email testing
 - Other customers' accounts or data
@@ -54,10 +54,10 @@ The following are **not authorized** for testing:
 
 | Severity | Examples | Fix target |
 |---|---|---|
-| Critical (P0) | Authentication bypass; access to another organization's data; RCE; SQL injection with data access; exposure of keys or secrets | 24 hours from confirmation |
+| Critical (P0) | Authentication bypass; access to another organization's data; RCE; SQL injection with data access or modification; exposure of keys or secrets | 24 hours from confirmation |
 | High (P1) | XSS; CSRF on authenticated actions; IDOR; SSRF; XXE | 7 days from confirmation |
-| Medium (P2) | Privilege escalation; sensitive information disclosure; weak cryptography; insecure sessions; subdomain takeover | 30 days |
-| Low (P3) | Missing security headers; clickjacking; open redirects; verbose errors; insecure cookies | 90 days |
+| Medium (P2) | Privilege escalation; sensitive information disclosure; weak cryptography; insecure sessions; subdomain takeover with demonstrated impact | 30 days |
+| Low (P3) | Missing security headers; clickjacking; open redirects; verbose errors; mixed content; insecure cookies | 90 days |
 | Informational | Version disclosure | Backlog |
 
 ### 3.2 Out-of-Scope Vulnerability Types
@@ -149,7 +149,7 @@ Researchers who report valid, in-scope vulnerabilities are listed below, with pe
 
 ### 7.2 Bug Bounty Program
 
-There is no bug bounty program yet. For exceptional findings, write to us to discuss recognition.
+There is no bug bounty program yet. For exceptional findings (0-day, Critical), write to us to discuss recognition.
 
 ---
 
@@ -173,7 +173,7 @@ You are responsible for compliance with all applicable laws.
 
 ## 9. CVE Assignment
 
-For vulnerabilities meeting CVE criteria, LogicNodes will request a CVE and publish an advisory crediting the reporter (with permission).
+For vulnerabilities meeting CVE criteria, LogicNodes will request a CVE (via MITRE or GitHub Security Advisories) and publish an advisory crediting the reporter (with permission).
 
 ---
 
@@ -189,7 +189,7 @@ The following are not eligible to participate:
 
 ## 11. Policy Updates
 
-LogicNodes may update this policy. Material changes are announced on this page at least 14 days before they take effect, and by email to past reporters. Minor changes take effect when posted. Existing reports are governed by the policy version in effect when they were submitted.
+LogicNodes may update this policy. Material changes are announced on this page at least 14 days before they take effect, and by email to past reporters. Minor changes take effect when posted and are reflected in the "Last Updated" date. Existing reports are governed by the policy version in effect when they were submitted.
 
 ---
 

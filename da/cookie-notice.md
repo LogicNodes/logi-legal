@@ -27,11 +27,11 @@ App.logicnodes.ai sætter kun disse førstepartscookies. Supabase Authentication
 | Cookienavn | Type | Formål | Varighed |
 |---|---|---|---|
 | `sb-[ref]-auth-token` (kan være delt i `.0`, `.1`, …) | Strengt nødvendig | Holder dig logget ind (indeholder dine sessionstokens, som identificerer din konto) | Til du logger ud; sessionen udløber efter 30 dage uden brug, cookien efter 400 dage |
-| `sb-[ref]-auth-token-code-verifier` | Strengt nødvendig | Beskytter login med Google, Microsoft eller Apple (engangsværdi, PKCE) | Slettes, når login er gennemført (udløbstid 400 dage) |
+| `sb-[ref]-auth-token-code-verifier` | Strengt nødvendig | Beskytter login med Google, Microsoft eller Apple mod, at loginkoden opfanges (engangsværdi, PKCE) | Slettes, når login er gennemført (udløbstid 400 dage) |
 | `NEXT_LOCALE` | Strengt nødvendig (dit valg) | Husker dit sprog | 1 år |
 | `theme` | Strengt nødvendig (dit valg) | Husker dit tema (lyst, mørkt eller system) | 1 år |
 | `TZ` | Funktionel (sættes automatisk) | Viser tidspunkter i din browsers tidszone | 1 år |
-| `recent_organizations` | Funktionel | Viser dine seneste organisationer først; indeholder dit bruger-ID (en personoplysning) | 1 år; slettes, når du logger ud |
+| `recent_organizations` | Funktionel | Viser dine seneste organisationer først, når du skifter organisation; indeholder dit bruger-ID (en personoplysning) | 1 år; slettes, når du logger ud |
 | `logi_admin_consent` | Strengt nødvendig | Sættes af vores API, kun mens en Microsoft-administrator giver samtykke til en integration; knytter Microsofts svar til din anmodning og beskytter den mod forfalskning | 1 time |
 
 Der sættes ingen andre cookies, hverken af appen eller af tredjeparter.
@@ -43,7 +43,7 @@ Login-cookies, `logi_admin_consent` og de cookies, der husker dine valg (`NEXT_L
 Appen gemmer også værdier i din browsers lager. Kun appen læser dem, og de sendes aldrig til andre:
 
 - **Lokalt lager:** dine valg i appen (f.eks. sidepanelet, sorteringer og panelbredder) og dit tema; beskeder, du ikke har sendt endnu; meddelelser, du har lukket; en invitation, du er ved at acceptere; og, hvis du har sat flueben ved "Husk mig", din e-mailadresse til login-siden.
-- **Sessionslager:** det, den aktuelle fane har brug for, f.eks. dens login i hver organisation, den organisation og side, den var på, et login-, opsætnings- eller tilmeldingslink eller en kode, der er i gang, og under et supportbesøg den person, der besøges; ryddes, når fanen lukkes.
+- **Sessionslager:** det, den aktuelle fane har brug for, f.eks. dens login i hver organisation, den organisation og side, den var på, et login-, opsætnings- eller tilmeldingslink eller en kode, der er i gang, og under et supportbesøg den person, der besøges (kun i medarbejderens fane); ryddes, når fanen lukkes.
 
 Når du logger ud, slettes alt undtagen dine valg i appen og en husket e-mailadresse.
 
@@ -57,7 +57,7 @@ Kunders apps åbner på `<app>.logiusercontent.ai`; offentlige apps kan også å
 
 ## 3. Analyse — uden cookies
 
-For at forstå brugen af platformen og finde fejl måler vi sidevisninger og sideindlæsningens ydeevne på app.logicnodes.ai med **Vercel Web Analytics** og **Vercel Speed Insights** (Core Web Vitals) fra Vercel, vores webhost og [underdatabehandler](/da/underbehandlere/). Ifølge Vercel sætter ingen af dem cookies. Dataene bruges kun samlet. Når du accepterer Vilkårene, accepterer du disse målinger.
+For at forstå brugen af platformen og finde fejl måler vi sidevisninger og sideindlæsningens ydeevne på app.logicnodes.ai med **Vercel Web Analytics** (førstepart) og **Vercel Speed Insights** (Core Web Vitals) fra Vercel, vores webhost og [underdatabehandler](/da/underbehandlere/). Ifølge Vercel sætter ingen af dem cookies. Dataene bruges kun samlet. Når du accepterer Vilkårene, accepterer du disse målinger.
 
 ## 4. Hvad vi ikke anvender
 
