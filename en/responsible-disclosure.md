@@ -37,11 +37,11 @@ A vulnerability in a third-party dependency is in scope if it affects Logi AI; r
 
 The following are **not authorized** for testing:
 
-- Third-party services (for example Supabase, Vercel, Hetzner, Mailgun, Stripe and the AI providers — report directly to them)
+- Third-party services, including our sub-processors (report to them directly)
 - Customers' own domains connected to their apps or e-mail
-- Bank Connect itself and the banks' systems (report to your bank or to Bank Connect). The Bank Connect integration inside Logi AI is in scope, on your own organization and agreement only
-- Physical security (offices, data centers)
-- Social engineering (phishing, vishing, pretexting)
+- Bank Connect itself and the banks' systems. The Bank Connect integration inside Logi AI is in scope, on your own organization and agreement only
+- Physical security
+- Social engineering
 - Denial of Service (DoS/DDoS)
 - Spam or bulk email testing
 - Other customers' accounts or data
@@ -54,20 +54,20 @@ The following are **not authorized** for testing:
 
 | Severity | Examples | Fix target |
 |---|---|---|
-| Critical (P0) | Authentication bypass; access to another organization's data; remote code execution (RCE); SQL injection with data access or modification; exposure of API keys, signing secrets or vault secrets | Within 24 hours of confirmation |
-| High (P1) | Cross-site scripting (XSS: reflected, stored or DOM-based); CSRF on authenticated actions; IDOR bypassing authorization; SSRF; XXE | Within 7 days of confirmation |
-| Medium (P2) | Privilege escalation (e.g. member → admin); disclosure of sensitive information (stack traces, internal config); weak cryptography or short keys; session fixation or insecure session storage; subdomain takeover with demonstrated impact | Within 30 days |
-| Low (P3) | Missing security headers (HSTS, CSP, X-Frame-Options); clickjacking; open redirects; verbose errors exposing versions or paths; mixed content or insecure cookies | Within 90 days |
+| Critical (P0) | Authentication bypass; access to another organization's data; RCE; SQL injection with data access; exposure of keys or secrets | 24 hours from confirmation |
+| High (P1) | XSS; CSRF on authenticated actions; IDOR; SSRF; XXE | 7 days from confirmation |
+| Medium (P2) | Privilege escalation; sensitive information disclosure; weak cryptography; insecure sessions; subdomain takeover | 30 days |
+| Low (P3) | Missing security headers; clickjacking; open redirects; verbose errors; insecure cookies | 90 days |
 | Informational | Version disclosure | Backlog |
 
 ### 3.2 Out-of-Scope Vulnerability Types
 
 The following will not be accepted as valid reports:
 
-- The activities excluded in section 2.2 (DoS, social engineering, physical attacks)
+- The activities excluded in section 2.2
 - Brute force attacks
 - SPF/DKIM/DMARC misconfigurations (unless they lead to account compromise)
-- Rate limiting absence (unless it enables DoS or brute force)
+- Absence of rate limiting (unless it enables DoS or brute force)
 - Software version disclosure in headers (informational only)
 
 ---
@@ -98,28 +98,17 @@ The following will not be accepted as valid reports:
 
 ### 5.1 Contact
 
-Email **kontakt@logicnodes.ai**, encrypted with our [PGP key](/en/pgp/) if you wish; plain email is fine. Response times are in section 6.1, and our other contacts on the [Support](/en/support/#contact) page.
+Email **kontakt@logicnodes.ai**, encrypted with our [PGP key](/en/pgp/) if you wish. Response times are in section 6.1.
 
 ### 5.2 Report Format
 
-**Required:**
+**Required:** vulnerability type; affected system or endpoint; your severity assessment; numbered steps to reproduce; proof of concept.
 
-1. Vulnerability type (e.g., XSS, authorization bypass)
-2. Affected system or endpoint
-3. Severity assessment (your view: Critical / High / Medium / Low)
-4. Steps to reproduce (numbered, detailed)
-5. Proof of concept (screenshots, HTTP requests, or sample code)
-
-**Optional:**
-
-6. Impact assessment
-7. Suggested remediation
-8. Your name or handle (if you want credit)
-9. Preferred disclosure timeline
+**Optional:** impact, suggested fix, your name or handle for credit, preferred disclosure timeline.
 
 ### 5.3 Anonymous Reporting
 
-You may report from an anonymous mailbox (such as Proton Mail or Tutanota). If you say in your report that you wish to remain anonymous, we will not publish your identity.
+You may report anonymously. If you say in your report that you wish to remain anonymous, we will not publish your identity.
 
 ---
 
@@ -136,7 +125,7 @@ You may report from an anonymous mailbox (such as Proton Mail or Tutanota). If y
 
 ### 6.2 Communication
 
-During investigation we will provide weekly progress updates on Critical and High findings. After remediation we will notify you, offer an optional re-test window, and coordinate public disclosure.
+We give weekly updates on Critical and High findings during investigation. After remediation we notify you, offer a re-test, and coordinate public disclosure.
 
 **Standard embargo:** 90 days from initial report.
 
@@ -150,19 +139,17 @@ During investigation we will provide weekly progress updates on Critical and Hig
 
 ### 7.1 Hall of Fame
 
-Researchers who report valid, in-scope vulnerabilities are listed below (with permission). We publish name or handle, severity, and month/year — never exploit details.
-
-Anonymous reporters are not listed (section 5.3). A duplicate report is acknowledged but gets no additional credit.
+Researchers who report valid, in-scope vulnerabilities are listed below, with permission: name or handle, severity and month, never exploit details. Anonymous reporters are not listed, and duplicate reports get no additional credit.
 
 | Researcher | Handle | Severity | Month |
 |------------|--------|----------|-------|
 | — | — | — | — |
 
-*No reports have been received yet. Be the first.*
+*No reports have been received yet.*
 
 ### 7.2 Bug Bounty Program
 
-There is no bug bounty program yet. One is planned, on HackerOne or Bugcrowd with rewards of $500–$5,000 depending on severity, subject to revenue milestones. Until then we offer the Hall of Fame, direct communication with the engineering team and priority handling for severe reports; for exceptional findings (0-day, Critical) write to us to discuss recognition.
+There is no bug bounty program yet. For exceptional findings, write to us to discuss recognition.
 
 ---
 
@@ -178,7 +165,7 @@ LogicNodes will not initiate legal action against researchers who:
 - Creating test accounts for vulnerability research
 - Viewing your own data or publicly accessible data
 
-It does not cover breaking the testing rules (section 4), violating third-party terms of service (for example Supabase, Vercel, Stripe) or using vulnerabilities for personal gain.
+It does not cover breaking the testing rules (section 4), violating third parties' terms of service or using vulnerabilities for personal gain.
 
 You are responsible for compliance with all applicable laws.
 
@@ -186,7 +173,7 @@ You are responsible for compliance with all applicable laws.
 
 ## 9. CVE Assignment
 
-For vulnerabilities meeting CVE criteria, LogicNodes will request a CVE via MITRE or GitHub Security Advisories. CVEs will credit the reporter (with permission) and be accompanied by a published advisory.
+For vulnerabilities meeting CVE criteria, LogicNodes will request a CVE and publish an advisory crediting the reporter (with permission).
 
 ---
 
@@ -202,7 +189,7 @@ The following are not eligible to participate:
 
 ## 11. Policy Updates
 
-LogicNodes may update this policy. Material changes are announced on this page at least 14 days before they take effect, and by email to past reporters. Minor changes take effect when posted and are reflected in the "Last Updated" date. Existing reports are governed by the policy version in effect at the time of submission.
+LogicNodes may update this policy. Material changes are announced on this page at least 14 days before they take effect, and by email to past reporters. Minor changes take effect when posted. Existing reports are governed by the policy version in effect when they were submitted.
 
 ---
 

@@ -10,9 +10,9 @@ last_updated: 2026-12-02
 
 <p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%-d. %B %Y" }}</p>
 
-Denne cookiepolitik gælder for **Logi AI** på **app.logicnodes.ai** og for det, Logi AI selv gemmer i browseren på de apps, som Kunder bygger på platformen (afsnit 2.3). Webstedet logiai.dk er ikke omfattet; se meddelelsen dér.
+Denne cookiepolitik gælder for **Logi AI** på **app.logicnodes.ai** og for det, Logi AI selv gemmer i browseren på apps, som Kunder bygger på platformen (afsnit 2.3). Webstedet logiai.dk har sin egen meddelelse.
 
-**Accept af Vilkårene.** Når du accepterer vores [vilkår](/da/vilkaar/), accepterer du også de cookies, det browserlager og de målinger, der er beskrevet i denne cookiepolitik.
+**Accept af Vilkårene.** Når du accepterer vores [vilkår](/da/vilkaar/), accepterer du også de cookies, det browserlager og de målinger, der står i denne cookiepolitik.
 
 ## 1. Hvad er en cookie?
 
@@ -22,59 +22,59 @@ En cookie er en lille tekstfil, som et websted gemmer på din enhed. De samme re
 
 ### 2.1 Cookies på app.logicnodes.ai
 
-App.logicnodes.ai sætter udelukkende følgende førstepartscookies. Login-cookies placeres af Supabase Authentication, som vi anvender til sessionsstyring; de øvrige sættes af Logi AI selv.
+App.logicnodes.ai sætter kun disse førstepartscookies. Supabase Authentication, der styrer vores sessioner, sætter login-cookies; Logi AI sætter de øvrige.
 
 | Cookienavn | Type | Formål | Varighed |
 |---|---|---|---|
-| `sb-[ref]-auth-token` (kan være delt i `.0`, `.1`, …) | Strengt nødvendig | Holder dig logget ind. Den indeholder din login-session (et adgangstoken og et opdateringstoken, som identificerer din konto). Uden den kan du ikke forblive logget ind. | Til du logger ud; sessionen udløber efter 30 dage uden brug, cookien efter 400 dage |
-| `sb-[ref]-auth-token-code-verifier` | Strengt nødvendig | Gemmer PKCE-kodeverifikatoren, mens du logger ind med Google, Microsoft eller Apple. Denne engangsværdi beskytter mod, at loginkoden opfanges. | Kun under login (sat med en udløbstid på 400 dage; slettes, når login er gennemført) |
-| `NEXT_LOCALE` | Strengt nødvendig (dit valg af sprog) | Husker det sprog, du har valgt til brugerfladen, så siderne åbner på dit sprog | 1 år |
-| `theme` | Strengt nødvendig (dit valg af udseende) | Husker det lyse, mørke eller systemtema, du har valgt, så siden vises korrekt fra første øjeblik | 1 år |
-| `motion` | Strengt nødvendig (dit valg af udseende) | Husker, at du har valgt reduceret bevægelse; fjernes, når du slår det fra | 1 år |
-| `TZ` | Funktionel (sættes automatisk) | Din browsers tidszone, så tidspunkter vises korrekt. Appen sætter den selv, ikke fordi du har valgt noget. | 1 år |
-| `recent_organizations` | Funktionel (skift af organisation) | Dit bruger-ID og de organisationer, du senest har brugt, så de vises først, når du skifter organisation. Den indeholder dit bruger-ID, som er en personoplysning. | 1 år; slettes, når du logger ud |
+| `sb-[ref]-auth-token` (kan være delt i `.0`, `.1`, …) | Strengt nødvendig | Holder dig logget ind (indeholder dine sessionstokens, som identificerer din konto) | Til du logger ud; sessionen udløber efter 30 dage uden brug, cookien efter 400 dage |
+| `sb-[ref]-auth-token-code-verifier` | Strengt nødvendig | Beskytter login med Google, Microsoft eller Apple (engangsværdi, PKCE) | Slettes, når login er gennemført (udløbstid 400 dage) |
+| `NEXT_LOCALE` | Strengt nødvendig (dit valg) | Husker dit sprog | 1 år |
+| `theme` | Strengt nødvendig (dit valg) | Husker dit tema (lyst, mørkt eller system) | 1 år |
+| `motion` | Strengt nødvendig (dit valg) | Husker reduceret bevægelse; fjernes, når du slår det fra | 1 år |
+| `TZ` | Funktionel (sættes automatisk) | Viser tidspunkter i din browsers tidszone | 1 år |
+| `recent_organizations` | Funktionel | Viser dine seneste organisationer først; indeholder dit bruger-ID (en personoplysning) | 1 år; slettes, når du logger ud |
 
-Der sættes ingen andre cookies af applikationen, og ingen sættes af tredjeparter.
+Der sættes ingen andre cookies, hverken af appen eller af tredjeparter.
 
-Login-cookies og de cookies, der husker et valg, du har truffet (`NEXT_LOCALE`, `theme`, `motion`), er strengt nødvendige for en tjeneste, du udtrykkeligt har bedt om. Efter cookiebekendtgørelsens § 4, stk. 1, nr. 2 og artikel 5, stk. 3, i EU's ePrivacy-direktiv er en sådan lagring undtaget fra både samtykkekravet og oplysningskravet. `TZ` og `recent_organizations` er funktionelle, og når du accepterer Vilkårene, accepterer du dem. Hvor en cookie indeholder personoplysninger, f.eks. kontoens identitet i login-cookies eller bruger-ID'et i `recent_organizations`, gælder vores [privatlivspolitik](/da/privatlivspolitik/) også.
+Login-cookies og de cookies, der husker dine valg (`NEXT_LOCALE`, `theme`, `motion`), er strengt nødvendige for en tjeneste, du har bedt om, og er derfor efter cookiebekendtgørelsens § 4, stk. 1, nr. 2 og artikel 5, stk. 3, i ePrivacy-direktivet undtaget fra både samtykkekravet og oplysningskravet. `TZ` og `recent_organizations` er funktionelle, og når du accepterer Vilkårene, accepterer du dem. Hvor en cookie indeholder personoplysninger (kontoens identitet i login-cookies, bruger-ID'et i `recent_organizations`), gælder vores [privatlivspolitik](/da/privatlivspolitik/) også.
 
 ### 2.2 Browserlager på app.logicnodes.ai
 
 Appen gemmer også nogle få værdier i din browsers lager, som aldrig sendes til andre:
 
 - **Lokalt lager:** `sidebar.choice`, om sidepanelet er åbent eller lukket.
-- **Sessionslager:** under et supportbesøg gemmes, hvilken person der besøges, kun i medarbejderens browserfane. Sessionslageret ryddes, når fanen lukkes.
+- **Sessionslager:** under et supportbesøg, hvilken person der besøges, kun i medarbejderens fane; ryddes, når fanen lukkes.
 
 ### 2.3 Apps bygget på Logi AI
 
-Kunder kan bygge apps på Logi AI. De åbner på `<app>.logiusercontent.ai`, og offentlige apps kan også åbne på Kundens eget domæne.
+Kunders apps åbner på `<app>.logiusercontent.ai`; offentlige apps kan også åbne på Kundens eget domæne.
 
-- **Kunden er ansvarlig** for cookie- og privatlivsmeddelelsen for sine apps, herunder alt det, appens egen kode gemmer i browseren.
-- **Det, Logi AI selv gemmer dér:** Logi AI's egen kode sætter **ingen cookies** på disse domæner. I det lokale lager gemmer den appens tilstand (`ln.state.<key>`) og en seernøgle; når seernøglen skifter, slettes appens gemte data. En offentlig apps indgang gemmer sit adgangsbevis i det lokale lager (`apps.door.proof.<slug>`): et besøgsbevis, der gælder i 90 dage, eller login-sessionen for en person, der er logget ind med en e-mailkode. Nogle få værdier overføres mellem sider i sessionslageret under login. Har du allerede en `NEXT_LOCALE`-sprogcookie, læser en offentlig apps indgang den.
-- Vercel Web Analytics og Speed Insights kører ikke på apps' domæner. De kører på Kundens egne domæner.
+- **Kunden er ansvarlig** for cookie- og privatlivsmeddelelsen for sine apps, herunder alt, hvad appens egen kode gemmer.
+- **Det, Logi AI selv gemmer dér:** **ingen cookies**. I det lokale lager: appens tilstand (`ln.state.<key>`) og en seernøgle (når den skifter, slettes appens gemte data); og en offentlig apps adgangsbevis (`apps.door.proof.<slug>`): et besøgsbevis, der gælder i 90 dage, eller sessionen for en person, der er logget ind med en e-mailkode. I sessionslageret: nogle få værdier, der overføres mellem sider under login. En offentlig apps indgang læser en eksisterende `NEXT_LOCALE`-cookie.
+- Vercel Web Analytics og Speed Insights kører på Kundens egne domæner, ikke på apps' domæner.
 
 ## 3. Analyse — uden cookies
 
-Vi indsamler grundlæggende sidevisnings- og ydeevnedata for at forstå, hvordan platformen anvendes, og for at identificere fejl, med to værktøjer fra Vercel, vores webhost, på app.logicnodes.ai: **Vercel Web Analytics** (førstepartsanalyse af sidevisninger) og **Vercel Speed Insights** (Core Web Vitals, målinger af sideindlæsningens ydeevne). Ifølge Vercel sætter ingen af værktøjerne cookies. Dataene bruges kun samlet, og Vercel står på vores liste over [underdatabehandlere](/da/underbehandlere/). Når du accepterer Vilkårene, accepterer du også disse målinger.
+For at forstå brugen af platformen og finde fejl måler vi sidevisninger og sideindlæsningens ydeevne på app.logicnodes.ai med **Vercel Web Analytics** og **Vercel Speed Insights** (Core Web Vitals) fra Vercel, vores webhost og [underdatabehandler](/da/underbehandlere/). Ifølge Vercel sætter ingen af dem cookies. Dataene bruges kun samlet. Når du accepterer Vilkårene, accepterer du disse målinger.
 
 ## 4. Hvad vi ikke anvender
 
-Ingen reklame-, adfærds- eller tværgående sporing, ingen tredjepartscookies overhovedet og ingen sporings- eller analyseværktøjer som Google Analytics, Google Tag Manager, Meta Pixel, LinkedIn Insight Tag, Hotjar, Mixpanel eller Segment.
+Ingen reklame-, adfærds- eller tværgående sporing, ingen tredjepartscookies og ingen sporings- eller analyseværktøjer som Google Analytics eller Meta Pixel.
 
 ## 5. Dine valgmuligheder
 
-**Strengt nødvendige cookies** kan ikke deaktiveres uden at ødelægge platformens kernefunktionalitet. Hvis du sletter eller blokerer `sb-[ref]-auth-token`-cookien, vil du blive logget ud og ikke kunne anvende platformen. Sletter du præferencecookies, bruger appen sine standardvalg og sætter dem igen ud fra dine indstillinger. Browserlageret i afsnit 2.2 er strengt nødvendigt på samme måde og kræver derfor heller ikke samtykke.
+**Strengt nødvendige cookies** kan ikke slås fra, uden at platformen holder op med at virke: uden `sb-[ref]-auth-token` bliver du logget ud og kan ikke bruge den. Slettede præferencecookies sættes igen ud fra dine indstillinger. Browserlageret i afsnit 2.2 er strengt nødvendigt på samme måde og kræver derfor heller ikke samtykke.
 
-Du kan til enhver tid administrere cookies via dine browserindstillinger.
+Du kan til enhver tid administrere cookies i dine browserindstillinger.
 
 ## 6. Ændringer i denne cookiepolitik
 
-Vi opdaterer denne cookiepolitik, når vores brug af cookies ændrer sig, og datoen øverst viser den seneste revision. Væsentlige ændringer meddeles desuden i appen eller pr. e-mail til hvert workspaces admins og faktureringskontakt.
+Vi opdaterer cookiepolitikken, når vores brug af cookies ændrer sig; datoen øverst viser den seneste revision. Væsentlige ændringer meddeles desuden i appen eller pr. e-mail til hvert workspaces admins og faktureringskontakt.
 
 ## 7. Kontakt og dine rettigheder
 
-Spørgsmål til denne cookiepolitik eller vores brug af cookies: **kontakt@logicnodes.ai** (øvrige kontakter: [Support](/da/support/#contact)).
+Spørgsmål: **kontakt@logicnodes.ai** (øvrige kontakter: [Support](/da/support/#contact)).
 
-Dine rettigheder over personoplysninger i cookies, og hvordan du klager til Datatilsynet, står i vores privatlivspolitik: [Dine rettigheder](/da/privatlivspolitik/#your-rights) og [Klage](/da/privatlivspolitik/#complaint).
+Dine rettigheder over personoplysninger i cookies, og hvordan du klager til Datatilsynet: privatlivspolitikken, [Dine rettigheder](/da/privatlivspolitik/#your-rights) og [Klage](/da/privatlivspolitik/#complaint).
 
 ---

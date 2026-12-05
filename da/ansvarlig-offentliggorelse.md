@@ -38,11 +38,11 @@ En sårbarhed i en tredjeparts-afhængighed er omfattet, hvis den påvirker Logi
 
 Følgende er **ikke autoriseret** til test:
 
-- Tredjepartstjenester (for eksempel Supabase, Vercel, Hetzner, Mailgun, Stripe og AI-udbyderne — rapporter direkte til dem)
+- Tredjepartstjenester, herunder vores underdatabehandlere (rapportér direkte til dem)
 - Kunders egne domæner, der er koblet til deres apps eller e-mail
-- Bank Connect selv og bankernes systemer (rapportér til din bank eller til Bank Connect). Bank Connect-integrationen i Logi AI er omfattet, men kun på din egen organisation og aftale
-- Fysisk sikkerhed (kontorer, datacentre)
-- Social engineering (phishing, vishing, pretexting)
+- Bank Connect selv og bankernes systemer. Bank Connect-integrationen i Logi AI er omfattet, men kun på din egen organisation og aftale
+- Fysisk sikkerhed
+- Social engineering
 - Denial of Service (DoS/DDoS)
 - Spam eller massemail-test
 - Andre kunders konti eller data
@@ -55,17 +55,17 @@ Følgende er **ikke autoriseret** til test:
 
 | Sværhedsgrad | Eksempler | Mål for afhjælpning |
 |---|---|---|
-| Kritisk (P0) | Authentication bypass; adgang til en anden organisations data; remote code execution (RCE); SQL-injektion med dataadgang eller -ændring; eksponering af API-nøgler, signeringssecrets eller vault-secrets | Inden for 24 timer efter bekræftelse |
-| Høj (P1) | Cross-site scripting (XSS: reflected, stored eller DOM-based); CSRF på autentificerede handlinger; IDOR, der omgår autorisation; SSRF; XXE | Inden for 7 dage efter bekræftelse |
-| Mellem (P2) | Privilege escalation (f.eks. medlem → admin); eksponering af følsomme oplysninger (stack traces, intern konfiguration); svag kryptografi eller korte nøgler; session fixation eller usikker sessionsopbevaring; subdomain takeover med påvist konsekvens | Inden for 30 dage |
-| Lav (P3) | Manglende sikkerhedsheadere (HSTS, CSP, X-Frame-Options); clickjacking; åbne omdirigeringer; verbøse fejlmeddelelser, der afslører versioner eller stier; blandet indhold eller usikre cookies | Inden for 90 dage |
+| Kritisk (P0) | Authentication bypass; adgang til en anden organisations data; RCE; SQL-injektion med dataadgang; eksponering af nøgler eller hemmeligheder | 24 timer efter bekræftelse |
+| Høj (P1) | XSS; CSRF på autentificerede handlinger; IDOR; SSRF; XXE | 7 dage efter bekræftelse |
+| Mellem (P2) | Privilege escalation; eksponering af følsomme oplysninger; svag kryptografi; usikre sessioner; subdomain takeover | 30 dage |
+| Lav (P3) | Manglende sikkerhedsheadere; clickjacking; åbne omdirigeringer; verbøse fejlmeddelelser; usikre cookies | 90 dage |
 | Informativ | Versionsoffentliggørelse | Backlog |
 
 ### 3.2 Sårbarheder uden for anvendelsesområdet
 
 Følgende accepteres ikke som gyldige rapporter:
 
-- De aktiviteter, der er udelukket i afsnit 2.2 (DoS, social engineering, fysiske angreb)
+- De aktiviteter, der er udelukket i afsnit 2.2
 - Brute force-angreb
 - SPF/DKIM/DMARC-fejlkonfigurationer (medmindre de fører til kontokompromittering)
 - Fravær af rate limiting (medmindre det muliggør DoS eller brute force)
@@ -99,28 +99,17 @@ Følgende accepteres ikke som gyldige rapporter:
 
 ### 5.1 Kontakt
 
-Skriv til **kontakt@logicnodes.ai**, gerne krypteret med vores [PGP-nøgle](/da/pgp/); almindelig e-mail er også fint. Svartiderne står i afsnit 6.1 og vores øvrige kontakter på siden [Support](/da/support/#contact).
+Skriv til **kontakt@logicnodes.ai**, gerne krypteret med vores [PGP-nøgle](/da/pgp/). Svartiderne står i afsnit 6.1.
 
 ### 5.2 Rapportformat
 
-**Påkrævet:**
+**Påkrævet:** sårbarhedstype; berørt system eller endpoint; din vurdering af sværhedsgraden; nummererede trin til reproduktion; proof of concept.
 
-1. Sårbarheds-type (f.eks. XSS, authorization bypass)
-2. Berørt system eller endpoint
-3. Sværhedsgrads-vurdering (din vurdering: Kritisk / Høj / Mellem / Lav)
-4. Trin til reproduktion (nummererede, detaljerede)
-5. Proof of concept (screenshots, HTTP-forespørgsler eller eksempelkode)
-
-**Valgfrit:**
-
-6. Konsekvensvurdering
-7. Foreslået afhjælpning
-8. Dit navn eller handle (hvis du ønsker kredit)
-9. Foretrukken offentliggørelsestidslinje
+**Valgfrit:** konsekvens, forslag til afhjælpning, dit navn eller handle, hvis du ønsker kredit, og ønsket tidslinje for offentliggørelse.
 
 ### 5.3 Anonym rapportering
 
-Du kan rapportere fra en anonym postkasse (for eksempel Proton Mail eller Tutanota). Skriver du i rapporten, at du ønsker at forblive anonym, offentliggør vi ikke din identitet.
+Du kan rapportere anonymt. Skriver du i rapporten, at du ønsker at forblive anonym, offentliggør vi ikke din identitet.
 
 ---
 
@@ -137,11 +126,11 @@ Du kan rapportere fra en anonym postkasse (for eksempel Proton Mail eller Tutano
 
 ### 6.2 Kommunikation
 
-Under undersøgelse giver vi ugentlige statusopdateringer på Kritiske og Høje fund. Efter afhjælpning underretter vi dig, tilbyder et valgfrit gen-testvindue og koordinerer offentlig offentliggørelse.
+Vi giver ugentlige statusopdateringer på Kritiske og Høje fund under undersøgelsen. Efter afhjælpning underretter vi dig, tilbyder en gentest og koordinerer offentliggørelsen.
 
 **Standard embargo:** 90 dage fra indledende rapport.
 
-- **Tidlig offentliggørelse:** Hvis fix er deployed inden for 30 dage, kan vi aftale tidligere koordineret offentliggørelse.
+- **Tidlig offentliggørelse:** Hvis rettelsen er udrullet inden for 30 dage, kan vi aftale tidligere koordineret offentliggørelse.
 - **Udvidet embargo:** For komplekse arkitekturændringer kan vi anmode om op til 180 dage (med forskers samtykke).
 - **Forsker-initieret offentliggørelse:** Hvis LogicNodes ikke har afhjulpet inden for 90 dage, kan forskeren offentliggøre. Vi anmoder om 7 dages varsel for at advare berørte parter.
 
@@ -151,19 +140,17 @@ Under undersøgelse giver vi ugentlige statusopdateringer på Kritiske og Høje 
 
 ### 7.1 Hall of Fame
 
-Forskere der rapporterer gyldige, in-scope sårbarheder er listet nedenfor (med tilladelse). Vi offentliggør navn eller handle, sværhedsgrad og måned/år — aldrig exploit-detaljer.
-
-Anonyme rapportører listes ikke (afsnit 5.3). En dubleret rapport bekræftes, men giver ikke yderligere kredit.
+Forskere, der rapporterer gyldige sårbarheder inden for anvendelsesområdet, listes nedenfor med tilladelse: navn eller handle, sværhedsgrad og måned, aldrig exploit-detaljer. Anonyme rapportører listes ikke, og dublerede rapporter giver ingen yderligere kredit.
 
 | Forsker | Handle | Sværhedsgrad | Måned |
 |---------|--------|-------------|-------|
 | — | — | — | — |
 
-*Der er endnu ikke modtaget rapporter. Bliv den første.*
+*Der er endnu ikke modtaget rapporter.*
 
 ### 7.2 Bug bounty-program
 
-Der er endnu intet bug bounty-program. Et er planlagt på HackerOne eller Bugcrowd med belønninger på $500–$5.000 afhængigt af sværhedsgrad; det afhænger af indtægtsmilepæle. Indtil da tilbyder vi Hall of Fame, direkte kommunikation med ingeniørteamet og prioriteret håndtering af alvorlige rapporter; ved ekstraordinære fund (0-day, Kritisk) kan du skrive til os for at drøfte anerkendelse.
+Der er endnu intet bug bounty-program. Ved ekstraordinære fund kan du skrive til os for at drøfte anerkendelse.
 
 ---
 
@@ -172,14 +159,14 @@ Der er endnu intet bug bounty-program. Et er planlagt på HackerOne eller Bugcro
 LogicNodes vil ikke indlede retssag mod forskere der:
 
 1. Overholder denne politik, herunder testreglerne (afsnit 4) og embargoen (afsnit 6.2)
-2. Gør en god-faith indsats for at undgå skade (ingen datatyveri, DoS, privatlivskrænkelser)
+2. Gør en indsats i god tro for at undgå skade (intet datatyveri, DoS eller krænkelser af privatlivet)
 
 **Hvad safe harbor dækker:**
-- Adgang til in-scope systemer til testformål
-- Oprettelse af testkonti til sårbarheds-forskning
+- Adgang til systemer inden for anvendelsesområdet til testformål
+- Oprettelse af testkonti til sårbarhedsforskning
 - Visning af egne data eller offentligt tilgængelige data
 
-Den dækker ikke brud på testreglerne (afsnit 4), overtrædelse af tredjeparters servicevilkår (for eksempel Supabase, Vercel, Stripe) eller udnyttelse af sårbarheder til personlig vinding.
+Den dækker ikke brud på testreglerne (afsnit 4), overtrædelse af tredjeparters servicevilkår eller udnyttelse af sårbarheder til personlig vinding.
 
 Du er ansvarlig for overholdelse af alle gældende love.
 
@@ -187,7 +174,7 @@ Du er ansvarlig for overholdelse af alle gældende love.
 
 ## 9. CVE-tildeling
 
-For sårbarheder der opfylder CVE-kriterierne anmoder LogicNodes om en CVE via MITRE eller GitHub Security Advisories. CVE'er krediterer rapportøren (med tilladelse) og ledsages af et offentliggjort advisory.
+For sårbarheder, der opfylder CVE-kriterierne, anmoder LogicNodes om en CVE og offentliggør et advisory, der krediterer rapportøren (med tilladelse).
 
 ---
 
@@ -203,7 +190,7 @@ Følgende er ikke berettiget til at deltage:
 
 ## 11. Politikopdateringer
 
-LogicNodes kan opdatere denne politik. Væsentlige ændringer annonceres på denne side mindst 14 dage, før de træder i kraft, og pr. e-mail til tidligere rapportører. Mindre ændringer træder i kraft ved offentliggørelse og afspejles i datoen "Senest opdateret". Eksisterende rapporter er underlagt den politikversion der var gældende på tidspunktet for indsendelse.
+LogicNodes kan opdatere denne politik. Væsentlige ændringer annonceres på denne side mindst 14 dage, før de træder i kraft, og pr. e-mail til tidligere rapportører. Mindre ændringer træder i kraft ved offentliggørelse. Eksisterende rapporter er underlagt den politikversion, der gjaldt, da de blev indsendt.
 
 ---
 
