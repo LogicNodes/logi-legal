@@ -35,7 +35,6 @@ Du må ikke anvende platformen til at:
 
 Du må ikke anvende platformen til at generere, behandle, lagre eller distribuere indhold, der er ulovligt efter gældende ret, herunder indhold, der falder ind under de forbudte AI-praksisser i artikel 5 i forordning (EU) 2024/1689 (EU's AI-forordning), og indhold, der er strafbart efter dansk eller EU-ret. Det omfatter navnlig:
 
-- Intimbilleder uden samtykke eller syntetiske medier (deepfakes), der fremstiller virkelige personer uden deres udtrykkelige samtykke;
 - Indhold, der udgiver sig for at være en virkelig person eller organisation for at vildlede, bedrage eller manipulere, herunder i udgående kommunikation eller agentpersonaer;
 - Indhold, der i stort omfang krænker tredjeparters intellektuelle ejendomsrettigheder via automatiseret generering eller distribution.
 
@@ -60,6 +59,7 @@ Du må ikke:
 - Proxye eller re-eksponere platformens API eller grænseflader under et andet navn, brand eller produkt;
 - Anvende platformen til at benchmarke, evaluere eller generere træningsdata til et konkurrerende AI-produkt eller en konkurrerende AI-tjeneste;
 - Skrabe eller systematisk kopiere platformdata, brugerflader eller proprietært indhold i større omfang;
+- Bruge browseren til at crawle eller massekopiere websites, også hvor et website tillader det;
 - Generere eller distribuere falske anmeldelser, anbefalinger, engagementsmetrikker eller andet indhold, der skal vildlede om et produkt eller en tjeneste.
 
 Henvisning af kunder til Logi AI, også som forhandler under en aftale med LogicNodes, er tilladt. Hver henvist kunde har sit eget workspace og accepterer selv Vilkår og Betingelser. En forhandler optjener provision efter sin aftale og ser navn, plantype og status for hvert henvist workspace, men aldrig dets forbrug eller indhold, og får ingen adgang til workspacet.

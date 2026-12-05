@@ -35,7 +35,6 @@ You must not use the platform to:
 
 You must not use the platform to generate, process, store or distribute content that is unlawful under applicable law, including content within the prohibited AI practices in Article 5 of Regulation (EU) 2024/1689 (the EU AI Act) and content that is criminal under Danish or EU law. This includes in particular:
 
-- Non-consensual intimate imagery, or synthetic media (deepfakes) depicting real individuals without their explicit consent;
 - Content that impersonates a real person or organization to deceive, defraud or mislead, including through outbound communications or agent personas;
 - Content that infringes third-party intellectual property rights at scale through automated generation or distribution.
 
@@ -60,6 +59,7 @@ You must not:
 - Proxy or re-expose the platform's API or interfaces under a different name, brand or product;
 - Use the platform to benchmark, evaluate or generate training data for a competing AI product or service;
 - Scrape or systematically copy platform data, interfaces or proprietary content at scale;
+- Use the browser to crawl or bulk-copy websites, also where a website allows it;
 - Generate or distribute fake reviews, testimonials, engagement metrics or other content designed to mislead about a product or service.
 
 Referring customers to Logi AI, including as a reseller under an agreement with LogicNodes, is permitted. Each referred customer holds its own workspace and accepts the Terms & Conditions itself. A reseller earns a commission under its agreement and sees each referred workspace's name, plan type and status, never its usage or content, and gets no access to the workspace.
