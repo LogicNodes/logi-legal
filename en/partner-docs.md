@@ -1,268 +1,40 @@
 ---
 layout: legal
-title: Partner Documentation Hub
-last_updated: 2026-10-15
+title: Security & Compliance Documentation Hub
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/partner-dokumentation/
 ---
 
-# Partner Documentation Hub
+# Security & Compliance Documentation Hub
 
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-**Comprehensive Security, Privacy & Integration Resources**
+Logi AI is provided by LogicNodes ApS, Denmark. This page lists the legal and security documents for evaluating Logi AI and answering questionnaires.
 
-## Welcome Partners!
+## Documentation Index
 
-This documentation hub provides everything you need to evaluate, integrate, and maintain LogicNodes in your environment. Whether you're conducting security due diligence, integrating our API, or ensuring compliance, you'll find the resources here.
+### Security
 
-## 📋 Documentation Index
+- **[Security Architecture]({{ '/en/security-architecture/' | relative_url }})**: sign-in and access, isolation between organizations, [encryption]({{ '/en/security-architecture/' | relative_url }}#encryption) and secrets, [staff access]({{ '/en/security-architecture/' | relative_url }}#staff-access), backups, certifications.
+- **[Sub-processors]({{ '/en/subprocessors/' | relative_url }})**: every sub-processor and the data it receives; [where processing happens]({{ '/en/subprocessors/' | relative_url }}#where-processing-happens) and which choices move it outside the EU; how [changes]({{ '/en/subprocessors/' | relative_url }}#changes) are announced.
 
-### 🔒 Security Documentation
+### Privacy & Compliance
 
-#### [Security Architecture]({{ '/en/security-architecture/' | relative_url }})
-**Target Audience:** Technical decision-makers, security teams, compliance officers
+- **[Data Processing Agreement]({{ '/en/data-processing-agreement/' | relative_url }})**: the GDPR Article 28 agreement on the Commission's standard contractual clauses (2021/915), including [roles]({{ '/en/data-processing-agreement/' | relative_url }}#roles), [special category data]({{ '/en/data-processing-agreement/' | relative_url }}#sensitive-data) and [support visits]({{ '/en/data-processing-agreement/' | relative_url }}#staff-access). You do not need to sign it: it is [concluded with the Terms]({{ '/en/data-processing-agreement/' | relative_url }}#acceptance), and a signed copy is available on request.
+- **[Privacy Policy]({{ '/en/privacy-policy/' | relative_url }})**: when LogicNodes is [controller]({{ '/en/privacy-policy/' | relative_url }}#controller) and when [processor]({{ '/en/privacy-policy/' | relative_url }}#customer-data); [legal bases]({{ '/en/privacy-policy/' | relative_url }}#legal-bases), [transfers]({{ '/en/privacy-policy/' | relative_url }}#transfers), [your rights]({{ '/en/privacy-policy/' | relative_url }}#your-rights) and how to [complain]({{ '/en/privacy-policy/' | relative_url }}#complaint).
+- **[Data Retention & Deletion]({{ '/en/data-retention/' | relative_url }})**: [retention periods]({{ '/en/data-retention/' | relative_url }}#periods), export, [deletion]({{ '/en/data-retention/' | relative_url }}#deletion), [logs]({{ '/en/data-retention/' | relative_url }}#logs) and [backups]({{ '/en/data-retention/' | relative_url }}#backups).
+- **[Cookie Notice]({{ '/en/cookie-notice/' | relative_url }})**: cookies and browser storage on the platform and in apps.
+- **[Terms & Conditions]({{ '/en/terms/' | relative_url }})** (definitions in §2) and **[Acceptable Use Policy]({{ '/en/acceptable-use-policy/' | relative_url }})**: the contract, plans, billing and termination; permitted and prohibited uses.
 
-**Key Topics:**
-- Authentication & Authorization (JWT, API keys, shadow users)
-- Multi-tenant security architecture (triple-layer defense)
-- Secrets management (Supabase Vault encryption)
-- Data retention & automated cleanup
-- Audit logging (5 years)
-- Partner admin capabilities (org/user management)
-- Infrastructure security (encryption, RLS, rate limiting)
-- Compliance status (GDPR, SOC 2 roadmap)
+### Security Reporting
 
-**When to Use:**
-- Security questionnaire responses
-- Technical due diligence
-- Integration planning
-- Security team evaluation
+- **[Responsible Disclosure Policy]({{ '/en/responsible-disclosure/' | relative_url }})**: scope, safe harbor, how to report (with our [PGP key]({{ '/en/pgp/' | relative_url }})) and how we respond.
 
-### 🛡️ Privacy & Compliance
+## Contact and Document Updates
 
-#### [Privacy Policy]({{ '/en/privacy-policy/' | relative_url }})
-**Target Audience:** Legal teams, compliance officers, end-users
+Contacts and response times are on the [Support]({{ '/en/support/' | relative_url }}#contact) page. Changes are announced as set out in the [Terms]({{ '/en/terms/' | relative_url }}) §15 and [DPA]({{ '/en/data-processing-agreement/' | relative_url }}#amendments) B.22.
 
-**Key Topics:**
-- Data controller vs processor roles
-- What data we collect (and don't collect)
-- How we use, share, and protect data
-- Data retention & deletion policies
-- GDPR rights (access, deletion, portability)
-- CCPA compliance (California residents)
-- International data transfers (SCCs)
+## License & Usage
 
-**When to Use:**
-- GDPR compliance review
-- Privacy impact assessments (DPIA)
-- End-user privacy disclosures
-- Legal team evaluation
-
-#### [Data Processing Agreement]({{ '/en/data-processing-agreement/' | relative_url }})
-**Target Audience:** Legal teams, procurement
-
-**Key Topics:**
-- GDPR Article 28 compliant DPA
-- Processing details (subject matter, duration, data types)
-- LogicNodes obligations (security, breach notification, data subject rights)
-- Sub-processor authorization & notification
-- International data transfers (SCCs)
-- Audit rights & certifications
-- Liability & indemnification
-
-**When to Use:**
-- Contract negotiation
-- GDPR compliance (required for EU data)
-- Legal review before integration
-- Procurement process
-
-### 🐛 Security Reporting
-
-#### [Responsible Disclosure Policy]({{ '/en/responsible-disclosure/' | relative_url }})
-**Target Audience:** Security researchers, penetration testers
-
-**Key Topics:**
-- Scope (in-scope systems, vulnerability types)
-- Testing guidelines (do's and don'ts)
-- Safe harbor (legal protections)
-- Reporting process (format, timeline)
-- Response process (24hr acknowledgment, 90-day embargo)
-- Recognition & rewards
-
-**When to Use:**
-- Security research authorization
-- Vulnerability reporting
-- Penetration testing scope definition
-- Bug bounty reference (when launched)
-
-## 🎯 Quick Start by Role
-
-### For Security Teams
-**Start Here:**
-1. [Security Architecture]({{ '/en/security-architecture/' | relative_url }}) - Full technical security overview
-2. [Privacy Policy]({{ '/en/privacy-policy/' | relative_url }}) - Data handling & privacy
-3. [Responsible Disclosure Policy]({{ '/en/responsible-disclosure/' | relative_url }}) - Security reporting
-
-**Key Questions Answered:**
-- How is multi-tenant isolation enforced? → Security Architecture (Section 2)
-- How are secrets encrypted? → Security Architecture (Section 4)
-- What's your GDPR compliance status? → Privacy Policy + Security Architecture (Section 9)
-- Do you have SOC 2? → Security Architecture (Section 8)
-
-### For Legal/Compliance Teams
-**Start Here:**
-1. [Privacy Policy]({{ '/en/privacy-policy/' | relative_url }}) - GDPR/CCPA compliance
-2. [Data Processing Agreement]({{ '/en/data-processing-agreement/' | relative_url }}) - DPA template
-3. [Security Architecture]({{ '/en/security-architecture/' | relative_url }}) - Technical safeguards
-
-**Key Questions Answered:**
-- Are you GDPR compliant? → Yes (see Privacy Policy)
-- Can we sign a DPA? → Yes (see DPA template)
-- Where is data stored? → EU (AWS eu-central-1, Frankfurt)
-- How long is data retained? → 1-90 days (configurable), audit logs 5 years
-
-### For Developers
-**Start Here:**
-1. Widget Integration Guide - Frontend integration (Coming soon)
-2. Secret Management API - Backend integration (Coming soon)
-3. [Security Architecture]({{ '/en/security-architecture/' | relative_url }}) - Best practices
-
-**Key Questions Answered:**
-- How do I integrate the widget? → Widget Integration Guide
-- How do I provision secrets? → Secret Management API
-- How do I generate JWTs? → Widget Integration Guide
-- What are security best practices? → Security Architecture (Section 10)
-
-### For Executives/Decision Makers
-**Start Here:**
-1. [Security Architecture]({{ '/en/security-architecture/' | relative_url }}) - Executive Summary
-2. [Privacy Policy]({{ '/en/privacy-policy/' | relative_url }}) - Introduction
-
-**Key Questions Answered:**
-- Is LogicNodes secure? → Yes (enterprise-grade architecture)
-- Are we GDPR compliant if we use LogicNodes? → Yes (DPA available)
-- What certifications do you have? → SOC 2 ready, pen test planned Q1 2027
-- Can we delete user data on demand? → Yes (API-driven deletion, 24hr timeline)
-
-## 📞 Contact Information
-
-### Security Team
-**Email:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Purpose:** Security questions, vulnerability reports, incident response
-**Response Time:** 24 hours
-
-### Privacy/Compliance Team
-**Email:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Purpose:** GDPR/CCPA requests, DPA execution, privacy questions
-**Response Time:** 5 business days
-
-### Sales & Partnerships
-**Email:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Purpose:** Contract questions, custom agreements, security questionnaires
-**Response Time:** 2 business days
-
-### Technical Support
-**Email:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-**Purpose:** Integration help, API questions, troubleshooting
-**Response Time:** 4 business hours
-
-## 🛠️ Using These Documents
-
-### Security Questionnaires
-
-Most security questionnaires can be answered using these documents:
-
-**Common Questions → Document Sections:**
-
-| Question | Document | Section |
-|----------|----------|---------|
-| "Describe your authentication mechanism" | Security Architecture | Authentication |
-| "How do you enforce multi-tenancy?" | Security Architecture | Data Security |
-| "Do you encrypt data at rest?" | Security Architecture | Infrastructure |
-| "What is your data retention policy?" | Privacy Policy | Data Retention |
-| "Do you have SOC 2?" | Security Architecture | Compliance |
-| "Are you GDPR compliant?" | Privacy Policy | All sections |
-| "Can you sign a DPA?" | DPA Template | All sections |
-| "What sub-processors do you use?" | DPA | Sub-processors |
-
-### Vendor Security Assessments
-
-**Common Assessment Frameworks:**
-
-**CAIQ (Consensus Assessments Initiative Questionnaire):**
-- Primary document: Security Architecture
-- Supplement with: Privacy Policy, DPA
-
-**SIG (Standardized Information Gathering):**
-- Primary document: Security Architecture
-- Supplement with: Privacy Policy, DPA, Responsible Disclosure
-
-**VSA (Vendor Security Assessment):**
-- Custom questionnaires: Use all documents as reference
-- Contact kontakt@logicnodes.ai for assistance
-
-## 🔄 Document Updates
-
-All documents are version-controlled and updated regularly:
-
-**Update Frequency:**
-- Security Architecture: Quarterly (or after major changes)
-- Privacy Policy: As needed (7-day notice for material changes)
-- DPA: As needed (in sync with Privacy Policy)
-- Responsible Disclosure: Annually (or as bug bounty program evolves)
-
-**Notification:**
-Partners will be notified via email of material changes to:
-- Privacy Policy (7 days advance notice)
-- DPA (7 days advance notice)
-- Sub-processor list (7 days advance notice)
-
-## 📚 Additional Resources
-
-### External Links
-
-**Supabase (Infrastructure Provider):**
-- [SOC 2 Report](https://supabase.com/security)
-- [Security Docs](https://supabase.com/docs/guides/security)
-
-**GDPR Resources:**
-- [Official Text](https://gdpr-info.eu/)
-- [Article 28 (DPA Requirements)](https://gdpr-info.eu/art-28-gdpr/)
-
-**Security Standards:**
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [CWE Top 25](https://cwe.mitre.org/top25/)
-
-## 🎓 Glossary
-
-**Shadow User:** Synthetic user account created during partner authentication (no password; uses synthetic, non-routable email addresses generated from user and partner identifiers)
-
-**RLS (Row-Level Security):** Database security policies that enforce multi-tenant isolation at the row level
-
-**JWT (JSON Web Token):** Signed token used for authentication, containing user identity claims
-
-**Vault:** Supabase encrypted secrets storage (for API keys, credentials)
-
-**DPA (Data Processing Agreement):** GDPR Article 28 contract between data controller and processor
-
-**SCC (Standard Contractual Clauses):** EU-approved contract for international data transfers
-
-**Sub-Processor:** Third party engaged by processor to process personal data (e.g., Supabase, AWS)
-
-**Data Controller:** Entity that determines purposes and means of processing (the Partner)
-
-**Data Processor:** Entity that processes data on behalf of controller (LogicNodes)
-
-## 📄 License & Usage
-
-**Usage Rights:**
--  Share with internal teams (legal, security, engineering)
--  Reference in security questionnaires (with proper attribution)
--  Include in internal compliance documentation
--  Publicly distribute without permission
--  Modify or create derivative works
-
-**Questions:** Contact [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) for usage permissions.
-
-**For the complete partner documentation repository, contact [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)**
+You may share these documents within your organization and cite them, with attribution, in security questionnaires and internal compliance documentation. Public redistribution and modified versions need our written permission: ask at [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai), which is also where to ask for further documentation.

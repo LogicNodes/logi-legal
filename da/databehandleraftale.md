@@ -1,777 +1,666 @@
 ---
 layout: legal
 title: Databehandleraftale
-last_updated: 2026-12-01
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/data-processing-agreement/
+description: "Databehandleraftale mellem LogicNodes ApS (databehandler) og Kunden (dataansvarlig), bygget på Europa-Kommissionens standardkontraktbestemmelser efter GDPR artikel 28, stk. 7 (afgørelse (EU) 2021/915). Accepteres sammen med Vilkår & Betingelser."
 ---
 
 # Databehandleraftale (DPA)
 
-
-Mellem den Dataansvarlige og **LogicNodes ApS** (Databehandler)
-
----
-
-**Databehandler:** LogicNodes ApS  
-**Ikrafttrædelse:** [DATO]  
-**CVR (Behandler):** DK45318362  
+Mellem Kunden (dataansvarlig) og **LogicNodes ApS** (databehandler)
 
 ---
 
-## 1. Definitioner
-
-### 1.1 Definerede Begreber
-
-For formålet med denne Databehandleraftale (“DBA”) gælder følgende definitioner:
-
-**"GDPR"**
-
-Europa-Parlamentets og Rådets forordning (EU) 2016/679 af 27. april 2016 om beskyttelse af fysiske personer i forbindelse med behandling af personoplysninger og om fri udveksling af sådanne oplysninger.
-
-**"Databeskyttelseslovgivning"**
-
-Alle gældende love og regler vedrørende privatliv og databeskyttelse, herunder GDPR, UK GDPR og Data Protection Act 2018, den schweiziske FADP, CCPA/CPRA og andre gældende love.
-
-**"Personoplysninger"**
-
-Enhver information vedrørende en identificeret eller identificerbar fysisk person, som behandles af LogicNodes på vegne af den Dataansvarlige i forbindelse med Ydelserne.
-
-**"Behandling"**
-
-Enhver handling eller række af handlinger, der foretages med Personoplysninger, såsom indsamling, registrering, organisering, strukturering, opbevaring, tilpasning, genfinding, konsultation, anvendelse, videregivelse, sletning eller tilintetgørelse.
-
-**"Registrerede"**
-
-Den fysiske person, som Personoplysninger vedrører (den Dataansvarliges slutbrugere).
-
-**"Ydelser"**
-
-LogicNodes’ indlejrbare AI-agentplatform med tilhørende funktioner og integrationer.
-
-**"Underdatabehandler"**
-
-Enhver tredjepart, som LogicNodes anvender til at behandle Personoplysninger på vegne af den Dataansvarlige.
-
-**"Tilsynsmyndighed"**
-
-En uafhængig offentlig myndighed etableret af en EU-medlemsstat i henhold til GDPR artikel 51.
-
-**"Databrud"**
-
-Et brud på persondatasikkerheden som defineret i GDPR: et sikkerhedsbrud, der fører til utilsigtet eller ulovlig tilintetgørelse, tab, ændring, uautoriseret videregivelse af eller adgang til Personoplysninger, der er transmitteret, opbevaret eller på anden vis behandlet.
+**Databehandler:** LogicNodes ApS, CVR DK45318362  
+**Version:** 7. december 2026  
+**Indgås:** når Kunden accepterer [Vilkår & Betingelser](/da/vilkaar/), uden underskrift ([B.2](#acceptance))
 
 ---
 
-## 2. Anvendelsesområde & Roller
+Denne databehandleraftale er aftalen efter GDPR artikel 28, stk. 3, mellem Kunden og LogicNodes om de personoplysninger, LogicNodes behandler for Kunden i Logi AI. Alle forpligtelser står i dette dokument eller i de dele af andre sider, det udtrykkeligt indarbejder ([B.5](#processing-modes), [bilag II](#annex-ii)). Den har tre dele:
 
-### 2.1 Forhold
-
-Denne DPA regulerer behandlingen af Personoplysninger af LogicNodes (Databehandler) på vegne af den Dataansvarlige (Dataansvarlig) i forbindelse med Ydelserne.
-
-### 2.2 Anvendelighed
-
-Denne DPA gælder for alle Personoplysninger, som behandles af LogicNodes på den Dataansvarliges vegne, herunder men ikke begrænset til:
-- Slutbrugeridentitetsoplysninger (e-mail, navn, organisation)
-- Agenteksekverings-logs (agent-prompts, -svar og API-anmodninger/svar)
-- Stemmeoptagelser (lydoptagelser fra stemmebaserede agenter) og voiceprints (biometriske data, Art. 9 — jf. §2.3)
-- Uploadede og hentede filer
-- Revisionslogfiler
-
-### 2.3 Følsomme Data — Den Dataansvarliges Ansvar
-
-**Voiceprints og biometriske data:** Platformen tilbyder valgfri stemmeidentifikation, der anvender biometriske stemmeprofiler ("voiceprints") til at identificere talere i lydoptagelser. Voiceprints udgør biometriske data i henhold til GDPR artikel 9, stk. 1, og behandles udelukkende med henblik på talaridentifikation. Hvert voiceprint er knyttet til et selvvalgt navn.
-
-**Alle Personoplysninger:** Den Dataansvarlige kan instruere LogicNodes i at behandle alle former for Personoplysninger via platformen, herunder Personoplysninger underlagt skærpede krav i henhold til GDPR artikel 8, 9 og 10 eller gældende national ret. LogicNodes stiller ingen teknisk begrænsning på de kategorier af Personoplysninger, som den Dataansvarlige må introducere; det er udelukkende den Dataansvarliges ansvar at sikre, at alle gældende juridiske krav er opfyldt, inden LogicNodes instrueres til at behandle sådanne oplysninger.
-
-**Den Dataansvarliges ansvar:** Den Dataansvarlige, som dataansvarlig, er eneansvarlig for at sikre et gyldigt retsgrundlag i henhold til GDPR og al gældende national ret for Personoplysninger, der introduceres i Ydelserne, herunder overholdelse af eventuelle skærpede krav, der gælder for specifikke kategorier af Personoplysninger, og overholdelse af GDPR artikel 22, hvor den Dataansvarliges brug af Ydelserne indebærer automatiseret beslutningstagning. LogicNodes behandler Personoplysninger udelukkende som databehandler på baggrund af den Dataansvarliges dokumenterede instrukser og verificerer ikke lovligheden af disse instrukser. LogicNodes implementerer ikke GDPR artikel 22-beskyttelsesforanstaltninger på den Dataansvarliges vegne. LogicNodes er ikke ansvarlig for den Dataansvarliges manglende overholdelse af gældende lovgivning.
-
-**DPIA-forpligtelse:** Hvor den Dataansvarliges påtænkte behandling via Ydelserne sandsynligvis vil medføre høj risiko for de Registrerede — herunder hvor den involverer storstilet behandling af særlige kategorier af Personoplysninger eller nationale identifikationsnumre — er den Dataansvarlige eneansvarlig for at gennemføre en konsekvensanalyse vedrørende databeskyttelse (DPIA) i henhold til GDPR artikel 35, inden sådan behandling påbegyndes. Hvis en DPIA viser, at forudgående høring af en Tilsynsmyndighed er nødvendig i henhold til GDPR artikel 36, skal den Dataansvarlige underrette LogicNodes, inden behandlingen påbegyndes. Erstatningsforpligtelsen i §9.3 finder anvendelse på krav opstået som følge af den Dataansvarliges manglende gennemførelse af en påkrævet DPIA.
-
-### 2.4 Databehandling udelukkende inden for EU
-
-Den Dataansvarliges workspace-administratorer kan slå databehandling udelukkende inden for EU til i platformens indstillinger, for hele workspacet eller for én organisation, eller den Dataansvarlige kan anmode om det ved at kontakte kontakt@logicnodes.ai. Når denne funktion er aktiveret, gælder følgende begrænsninger og garantier:
-
-- **Stemmetransskription og beskedoplæsning deaktiveret** — når databehandling udelukkende inden for EU er aktiveret, er stemmetransskription og den valgfrie tekst-til-tale-oplæsningsfunktion ikke tilgængelige. Stemmeoptagelser og beskedtekst transmitteres ikke til ElevenLabs (LogicNodes' transskriptions- og oplæsningsudbyder), da ElevenLabs ikke kan garantere, at behandling finder sted udelukkende inden for EU. Den Dataansvarlige, der har behov for stemmetransskription eller beskedoplæsning, må ikke aktivere databehandling udelukkende inden for EU.
-- **Valg af AI-model begrænset** — kun AI-modeller, hvor behandling finder sted udelukkende inden for EU, kan anvendes. Pr. 8. december 2026 er dette: Anthropics Claude-modeller leveret af Google Cloud via Vertex AI (Google Clouds EU-multiregion, hvor Google opbevarer og behandler data; Anthropic modtager dem ikke), Mistral AI (Frankrig), Google Cloud Platform Gemini (EU-region) og Microsoft Azure OpenAI Service (EU-region).
-- **EU-behandlingsgaranti** — når databehandling udelukkende inden for EU er aktiveret, bekræfter LogicNodes, at alle Personoplysninger behandles og opbevares udelukkende inden for Den Europæiske Union.
-
-Listen over AI-modeller, der er tilgængelige under databehandling udelukkende inden for EU, holdes opdateret og gennemgås løbende.
+- **Del A: standardkontraktbestemmelserne**, som Europa-Kommissionen har vedtaget for aftaler mellem dataansvarlige og databehandlere (Kommissionens gennemførelsesafgørelse (EU) 2021/915 af 4. juni 2021), gengivet ordret.
+- **Del B: supplerende vilkår**, som tilføjer de praktiske detaljer for Logi AI. De er tilføjet efter bestemmelse 2, punkt b), og læses i overensstemmelse med Del A; strider noget i Del B mod Del A, har Del A forrang (bestemmelse 4).
+- **Bilag I–IV**, som udfylder bestemmelserne: parterne, beskrivelsen af behandlingen, de tekniske og organisatoriske foranstaltninger og underdatabehandlerne.
 
 ---
 
-## 3. Behandling af Personoplysninger
+## Del A: Standardkontraktbestemmelser
 
-### 3.1 Den Dataansvarliges instrukser
+Teksten nedenfor er bilaget til Kommissionens gennemførelsesafgørelse (EU) 2021/915 af 4. juni 2021 om standardkontraktbestemmelser mellem dataansvarlige og databehandlere i henhold til artikel 28, stk. 7, i Europa-Parlamentets og Rådets forordning (EU) 2016/679 og artikel 29, stk. 7, i Europa-Parlamentets og Rådets forordning (EU) 2018/1725 (EUT L 199 af 7.6.2021, s. 18), som offentliggjort på [EUR-Lex](https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32021D0915). De valgte alternativer er:
 
-LogicNodes må kun behandle Personoplysninger:
-1. På dokumenterede instruktioner fra den Dataansvarlige (gennem platformen eller skriftlig anmodning til kontakt@logicnodes.ai)
-2. I det omfang det er nødvendigt for at levere Ydelserne
-3. Som krævet ved gældende lovgivning (med meddelelse til den Dataansvarlige, hvis lovgivningen tillader det)
+- bestemmelse 1, punkt a): alternativ 1 (GDPR artikel 28, stk. 3 og 4);
+- bestemmelse 5 (dockingklausul): anvendes ikke;
+- bestemmelse 7.7, punkt a): alternativ 2 (generel skriftlig godkendelse) med varsel mindst 14 dage på forhånd;
+- bestemmelse 8, punkt c), nr. 4), 9.1, punkt b) og c), og 9.2: alternativ 1 (forordning (EU) 2016/679).
 
-**Instrukser fra den Dataansvarlige inkluderer:**
-- Brugerautentificering via SDK (den Dataansvarlige leverer JWT'er med brugeridentitets-claims)
-- Organisation/bruger-sletning (via platformens brugergrænseflade eller skriftlig anmodning til kontakt@logicnodes.ai)
-- Håndtering af hemmeligheder (via platformens brugergrænseflade eller skriftlig anmodning til kontakt@logicnodes.ai)
-- Konfiguration af dataopbevaringsperiode (default_retention_period indstilling)
+I bestemmelserne er Kunden den dataansvarlige og LogicNodes ApS databehandleren, som anført i [bilag I](#annex-i). Hvor Kunden har en organisation for en Klient, se [B.4](#roles).
 
-### 3.2 Uautoriseret Behandling
+### AFDELING I {#section-i}
 
-Hvis LogicNodes har grund til at tro, at en specifik instruktion er i konflikt med Databeskyttelseslovgivningen, vil LogicNodes straks underrette den Dataansvarlige, så den kan gennemgås og afklares.
+#### Bestemmelse 1 – Formål og anvendelsesområde {#clause-1}
 
-### 3.3 Behandlingsdetaljer
+a) Formålet med disse standardkontraktbestemmelser (herefter bestemmelserne) er at sikre overholdelse af artikel 28, stk. 3 og 4, i Europa-Parlamentets og Rådets forordning (EU) 2016/679 af 27. april 2016 om beskyttelse af fysiske personer i forbindelse med behandling af personoplysninger og om fri udveksling af sådanne oplysninger og om ophævelse af direktiv 95/46/EF (generel forordning om databeskyttelse).
 
-**FORMÅL:** 
+b) De dataansvarlige og databehandlerne, der er opført i bilag I, har accepteret disse bestemmelser for at sikre overholdelse af artikel 28, stk. 3 og 4, i forordning (EU) 2016/679 og artikel 29, stk. 3 og 4, i forordning (EU) 2018/1725.
 
-Levering af AI-agent-automatiseringsplatform
+c) Disse bestemmelser finder anvendelse på behandling af personoplysninger som anført i bilag II.
 
-**VARIGHED:** 
+d) Bilag I-IV er en integrerende del af bestemmelserne.
 
-Denne DBAs løbetid + opbevaringsperiode (som konfigureret af den Dataansvarlige)
+e) Disse bestemmelser berører ikke de forpligtelser, som den dataansvarlige er underlagt i henhold til forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725.
 
-**ART OG FORMÅL:**
-- Godkendelse af slutbrugere via JWT-validering
-- Eksekvering af AI-agenter på vegne af slutbrugere
-- Opbevaring af eksekveringskontekst med henblik på samtalekontinuitet
-- Levering af fejlfinding og transparensværktøjer
+f) Disse bestemmelser sikrer ikke i sig selv, at forpligtelserne vedrørende internationale overførsler i henhold til kapitel V i forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725 overholdes.
 
-**TYPER AF PERSONOPLYSNINGER:**
-- Identitetsoplysninger: E-mail, navn, bruger-ID, organisations-ID
-- Brugsdata: Agentkørsler, agent-prompts og -svar, transkriptioner
-- Tekniske data: IP-adresse, user agent (af sikkerhedsmæssige årsager)
-- Stemmeoptagelser: Lydoptagelser fra stemmebaserede agenter; inkl. voiceprints knyttet til selvvalgte navne (biometriske data, Art. 9 — jf. §2.3; valgfri funktionalitet)
-- Uploadede filer: Indsendte og hentede dokumenter
-- Alle Personoplysninger, herunder særlige kategorier (GDPR art. 9(1)) og Personoplysninger underlagt national ret, når de introduceres af den Dataansvarlige — den Dataansvarlige er dataansvarlig for alle sådanne data og bærer eneansvar for det retsgrundlag, der finder anvendelse (jf. §2.3)
+#### Bestemmelse 2 – Bestemmelsernes uforanderlighed {#clause-2}
 
-**KATEGORIER AF REGISTREREDE:**
-- Den Dataansvarliges slutbrugere (medarbejdere, kunder, konsulenter)
+a) Parterne forpligter sig til ikke at ændre bestemmelserne, bortset fra at tilføje oplysninger til bilagene eller ajourføre oplysninger i dem.
 
----
+b) Dette forhindrer ikke parterne i at medtage de standardkontraktbestemmelser, der er fastsat i disse bestemmelser, i en bredere kontrakt eller i at tilføje andre bestemmelser eller yderligere garantier, forudsat at de ikke direkte eller indirekte er i strid med bestemmelserne eller indskrænker de registreredes grundlæggende rettigheder eller frihedsrettigheder.
 
-## 4. LogicNodes' Forpligtelser
+#### Bestemmelse 3 – Fortolkning {#clause-3}
 
-### 4.1 Fortrolighed
+a) Hvor disse bestemmelser anvender de udtryk, der er defineret i henholdsvis forordning (EU) 2016/679 eller forordning (EU) 2018/1725, har disse udtryk samme betydning som i nævnte forordning.
 
-LogicNodes skal sikre, at alt personale autoriseret til at behandle Personoplysninger:
-1. Er underlagt fortrolighedsforpligtelser (ansættelseskontrakter, NDA'er)
-2. Har gennemført obligatorisk sikkerhedsbevidsthedstræning og obligatorisk træning i personoplysninger og GDPR inden adgang gives
-3. Kun får adgang til Personoplysninger som nødvendigt for deres rolle
+b) Disse bestemmelser skal læses og fortolkes i lyset af bestemmelserne i henholdsvis forordning (EU) 2016/679 eller forordning (EU) 2018/1725.
 
-### 4.2 Sikkerhedsforanstaltninger
+c) Disse bestemmelser må ikke fortolkes på en måde, der strider mod de rettigheder og forpligtelser, der er fastsat i forordning (EU) 2016/679/forordning (EU) 2018/1725, eller på en måde, som berører de registreredes grundlæggende rettigheder eller frihedsrettigheder.
 
-LogicNodes implementerer passende tekniske og organisatoriske foranstaltninger til beskyttelse af Personoplysninger, herunder:
+#### Bestemmelse 4 – Hierarki {#clause-4}
 
-**Tekniske Foranstaltninger:**
-- Kryptering af data i hvile (database, hemmeligheder, opbevaring)
-- Kryptering under transmission (TLS 1.2+, HTTPS-håndhævelse)
-- Multi-tenant-isolation (RLS-politikker, applikationslags-adgangskontrol)
-- Adgangskontrol (JWT-baseret autentificering, rollebaserede tilladelser)
-- Revisionslogning (5 år — se App. B §12)
-- Hastighedsbegrænsning (forebyggelse af misbrug)
-- Automatiserede backups (dagligt, krypteret)
+I tilfælde af uoverensstemmelse mellem disse bestemmelser og bestemmelserne i tilknyttede aftaler mellem parterne, der eksisterer på det tidspunkt, hvor disse bestemmelser aftales eller indgås, har disse bestemmelser forrang.
 
-**Organisatoriske Foranstaltninger:**
-- Baggrundstjek for medarbejdere med produktionsadgang
-- Mindst-privilegium adgangsprincip
-- Hændelsesresponsplan (24-timers svartid)
-- Sikkerhedsbevidsthedstræning (årligt)
-- Leverandørrisikostyring (underdatabehandler-gennemgange)
-- NDA og obligatorisk træning i personoplysninger/GDPR kræves inden enhver administrationsadgang gives
-- Alle handlinger i administrationssystemet er knyttet til et ansvarligt personalmedlem og er revisionslogget
-- Administrationsadgang tilbagekaldes øjeblikkeligt ved ophør af ansættelses- eller konsulentaftale
+#### Bestemmelse 5 – Valgfri – Dockingklausul {#clause-5}
 
-**Overholdelse (fremadrettet):**
-- SOC 2 Type II-forberedelser er påbegyndt (rapport målrettet 2026/2027; ikke endnu certificeret)
-- Årlig penetrationstest (første engagement planlagt Q1 2027, herefter årlig kadence)
-- Automatiseret sårbarhedsscanning (via GitHub Dependabot)
+Anvendes ikke.
 
-### 4.3 Anmodninger fra Registrerede
+### AFDELING II – PARTERNES FORPLIGTELSER {#section-ii}
 
-LogicNodes skal assistere den Dataansvarlige med at opfylde Registreredes rettigheder i henhold til Databeskyttelseslovgivningen uden unødig forsinkelse.
+#### Bestemmelse 6 – Beskrivelse af behandlingen/behandlingerne {#clause-6}
 
-**Ret til Indsigt (GDPR Art. 15):**
-- Eksport af agentkørselshistorik via platformens brugergrænseflade eller per anmodning til kontakt@logicnodes.ai
-- JSON-format til maskinlæsbar eksport
-- Svartid: Inden for 30 dage
+Nærmere oplysninger om behandlingsaktiviteterne, navnlig de kategorier af personoplysninger og formålene med den behandling, hvortil personoplysningerne behandles på vegne af den dataansvarlige, er anført i bilag II.
 
-**Ret til Berigtigelse (GDPR Art. 16):**
-- Den Dataansvarlige kan opdatere slutbrugerens identitetsoplysninger (navn, e-mail) via platformen
-- Ændringer reflekteres øjeblikkeligt
+#### Bestemmelse 7 – Parternes forpligtelser {#clause-7}
 
-**Ret til Sletning (GDPR Art. 17):**
-- Sletning af bruger/organisation via platformens brugergrænseflade eller per anmodning til kontakt@logicnodes.ai
-- Kaskade-sletning sikrer fuldstændig fjernelse
-- Sletningsperiode: Øjeblikkeligt (produktion), 30 dage (backups)
+##### 7.1. Instrukser {#clause-7-1}
 
-**Ret til Dataportabilitet (GDPR Art. 20):**
-- Data kan eksporteres i JSON-format via platformens brugergrænseflade eller per anmodning til kontakt@logicnodes.ai
-- Strukturerede, maskinlæsbare data
+a) Databehandleren behandler kun personoplysninger efter dokumenterede instrukser fra den dataansvarlige, medmindre dette kræves i henhold til EU-retten eller medlemsstaternes nationale ret, som databehandleren er underlagt. I så fald underretter databehandleren den dataansvarlige om dette retlige krav inden behandling, medmindre loven forbyder dette af hensyn til vigtige samfundsinteresser. Efterfølgende instrukser kan også gives af den dataansvarlige under hele behandlingen af personoplysninger. Disse instrukser skal altid dokumenteres.
 
-**Ret til Begrænsning af Behandling (GDPR Art. 18):**
-- Den Dataansvarlige kan deaktivere brugerkonti
-- Behandling stoppes (data bevares, men anvendes ikke)
+b) Databehandleren underretter straks den dataansvarlige, hvis instrukser fra den dataansvarlige efter databehandlerens opfattelse er i strid med forordning (EU) 2016/679/forordning (EU) 2018/1725 eller de gældende databeskyttelsesbestemmelser i anden EU-ret eller medlemsstaternes nationale ret.
 
-**Ret til Indsigelse (GDPR Art. 21):**
-- Den Dataansvarlige evaluerer indsigelsen og instruerer LogicNodes
-- Hvis berettiget, slettes data via platformens brugergrænseflade eller per anmodning til kontakt@logicnodes.ai
+##### 7.2. Formålsbegrænsning {#clause-7-2}
 
-**Assistance:**
-LogicNodes vil besvare anmodninger fra den Dataansvarlige inden for 5 arbejdsdage og levere rimelig assistance (dokumentation, API-vejledning, teknisk support).
+Databehandleren må kun behandle personoplysningerne til det eller de specifikke formål med behandlingen, som er fastsat i bilag II, medmindre han modtager yderligere instrukser fra den dataansvarlige.
 
-### 4.4 Underretning om Databrud
+##### 7.3. Varigheden af behandlingen af personoplysninger {#clause-7-3}
 
-I tilfælde af et Databrud skal LogicNodes:
+Behandlingen foretaget af databehandleren må kun finde sted i den periode, der er anført i bilag II.
 
-**Juridisk forpligtelse (GDPR Art. 33):**
-LogicNodes skal underrette den Dataansvarlige **uden unødig forsinkelse** og, hvor det er muligt, inden for 72 timer efter at have fået kendskab til Databruddet.
+##### 7.4. Behandlingssikkerhed {#clause-7-4}
 
-**Internt SLA-mål (inden for 24 timer):**
-1. Inddæmme bruddet (stoppe uautoriseret adgang)
-2. Underrette den Dataansvarlige via e-mail (sikkerhedskontakt)
-3. Levere foreløbig hændelsesrapport (omfang, berørte data, grundårsag)
+a) Databehandleren gennemfører som minimum de tekniske og organisatoriske foranstaltninger, der er anført i bilag III, for at garantere personoplysningernes sikkerhed. Dette omfatter beskyttelse af data mod brud på sikkerheden, der fører til hændelig eller ulovlig tilintetgørelse, tab, ændring, uautoriseret videregivelse af eller adgang til oplysningerne (brud på persondatasikkerheden). Ved vurderingen af det passende sikkerhedsniveau tager parterne behørigt hensyn til det aktuelle tekniske niveau, gennemførelsesomkostningerne, behandlingens karakter, omfang, kontekst og formål samt de risici, der består for de registrerede.
 
-**Opfølgende Handlinger (inden for 72 timer):**
-1. Detaljeret hændelsesrapport (tidslinje, konsekvensanalyse, berørte Registrerede)
-2. Afhjælpningsplan (trin taget, forebyggende foranstaltninger)
-3. Assistance med underretning til Tilsynsmyndighed (hvis krævet af GDPR Art. 33)
+b) Databehandleren giver kun sine medarbejdere adgang til personoplysninger, der behandles, i det omfang, det er strengt nødvendigt for gennemførelsen, forvaltningen og overvågningen af kontrakten. Databehandleren sikrer, at de personer, der er bemyndiget til at behandle de modtagne personoplysninger, har forpligtet sig til at iagttage fortrolighed eller er underlagt en passende lovbestemt tavshedspligt.
 
-**Den Dataansvarliges forpligtelser:**
-- Den Dataansvarlige er ansvarlig for at underrette Registrerede (hvis krævet af GDPR Art. 34)
-- LogicNodes vil levere rimelig assistance (lister over berørte brugere, konsekvensanalyse)
+##### 7.5. Følsomme oplysninger {#clause-7-5}
 
-### 4.5 Konsekvensanalyse vedrørende Databeskyttelse (DPIA)
+Hvis behandlingen omfatter personoplysninger om racemæssig eller etnisk baggrund, politisk, religiøs eller filosofisk overbevisning eller fagforeningsmæssigt tilhørsforhold, genetiske data eller biometriske data med det formål entydigt at identificere en fysisk person, helbredsoplysninger eller oplysninger om en persons seksuelle forhold eller seksuelle orientering eller oplysninger om straffedomme og lovovertrædelser (»følsomme oplysninger«), anvender databehandleren specifikke begrænsninger og/eller supplerende garantier.
 
-LogicNodes skal levere rimelig assistance, hvis den Dataansvarlige er forpligtet til at udføre en DPIA i henhold til GDPR artikel 35, herunder:
-- Beskrivelse af behandlingsoperationer
-- Sikkerhedsforanstaltninger implementeret
-- Risikovurdering (sandsynlighed for Databrud, konsekvens)
-- Information om underdatabehandlere
+##### 7.6. Dokumentation og overholdelse {#clause-7-6}
 
-### 4.6 Forudgående Høring
+a) Parterne skal kunne påvise, at de overholder disse bestemmelser.
 
-Hvis en DPIA indikerer høj risiko, og den Dataansvarlige skal konsultere en Tilsynsmyndighed (GDPR Art. 36), vil LogicNodes levere nødvendige oplysninger og assistance. Enhver videregivelse vil være begrænset til oplysninger, der er strengt nødvendige for konsultationen.
+b) Databehandleren behandler omgående og fyldestgørende forespørgsler fra den dataansvarlige om behandlingen af data i henhold til disse bestemmelser.
 
----
+c) Databehandleren stiller alle de oplysninger til rådighed for den dataansvarlige, der er nødvendige for at påvise overholdelse af de forpligtelser, der er fastsat i disse bestemmelser, og som følger direkte af forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725. På den dataansvarliges anmodning skal databehandleren også tillade og bidrage til revisioner af de behandlingsaktiviteter, der er omfattet af disse bestemmelser, med rimelige mellemrum, eller hvis der er tegn på manglende overholdelse. Når den dataansvarlige træffer afgørelse om en gennemgang eller revision, kan denne tage hensyn til relevante certificeringer, som databehandleren er i besiddelse af.
 
-## 5. Underdatabehandling
+d) Den dataansvarlige kan vælge selv at gennemføre revisionen eller bemyndige en uafhængig revisor. Revisionen kan også omfatte inspektioner i databehandlerens lokaler eller fysiske faciliteter og skal, hvor det er relevant, gennemføres med et rimeligt varsel.
 
-### 5.1 Autoriserede Underdatabehandlere
+e) Parterne stiller på anmodning de oplysninger, der er omhandlet i denne bestemmelse, herunder resultaterne af eventuelle revisioner, til rådighed for de(n) kompetente tilsynsmyndighed(er).
 
-Den Dataansvarlige giver generel autorisation til LogicNodes til at engagere Underdatabehandlere, underlagt betingelserne i dette afsnit.
+##### 7.7. Anvendelse af underdatabehandlere {#sub-processors}
 
-**Komplet Underdatabehandler-liste:** https://legal.logicnodes.ai/da/underbehandlere
+a) ALTERNATIV 2: GENEREL SKRIFTLIG GODKENDELSE: Databehandleren har den dataansvarliges generelle godkendelse til at indgå aftale med underdatabehandlere fra en aftalt liste. Databehandleren underretter specifikt den dataansvarlige skriftligt om eventuelle påtænkte ændringer af denne liste som følge af, at underdatabehandlere tilføjes til listen eller erstattes, mindst 14 dage på forhånd og giver derved den dataansvarlige mulighed for at gøre indsigelse mod sådanne ændringer, inden aftale indgås med den eller de pågældende underdatabehandler(e). Databehandleren giver den dataansvarlige de oplysninger, der er nødvendige for, at den dataansvarlige kan udøve sin indsigelsesret.
 
-**Resumé:**
+b) Hvis databehandleren indgår aftale med en underdatabehandler med henblik på at udføre specifikke behandlingsaktiviteter (på vegne af den dataansvarlige), skal databehandleren gøre dette i form af en kontrakt, der i det væsentlige pålægger underdatabehandleren de samme databeskyttelsesforpligtelser som dem, der pålægges databehandleren i overensstemmelse med disse bestemmelser. Databehandleren skal sikre, at underdatabehandleren opfylder de forpligtelser, som databehandleren er underlagt i henhold til disse bestemmelser og til forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725.
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
+c) Databehandleren forelægger på den dataansvarliges anmodning en kopi af en sådan aftale med en underdatabehandler og eventuelle efterfølgende ændringer for den dataansvarlige. I det omfang det er nødvendigt for at beskytte forretningshemmeligheder eller andre fortrolige oplysninger, herunder personoplysninger, kan databehandleren redigere aftaleteksten, inden kopien videregives.
 
-Den autoritative og opdaterede liste over Underdatabehandlere vedligeholdes på https://legal.logicnodes.ai/da/underbehandlere og opdateres med 7 dages forhåndsvarsel ved ændringer.
+d) Databehandleren forbliver fuldt ud ansvarlig over for den dataansvarlige for opfyldelsen af underdatabehandlerens forpligtelser i henhold til dennes kontrakt med databehandleren. Databehandleren underretter den dataansvarlige om enhver manglende opfyldelse fra underdatabehandlerens side af dennes kontraktlige forpligtelser.
 
-**Bring Your Own Key (BYOK) — AI-inferenstjenester:**
-Den Dataansvarlige kan til enhver tid vælge at anvende egne API-nøgler til AI-tjenester. Når egne nøgler anvendes, behandler AI-udbyderen data direkte på den Dataansvarliges vegne og er den Dataansvarliges direkte databehandler — ikke LogicNodes' underdatabehandler.
+e) Databehandleren indgår en aftale om tredjemandsløfte med underdatabehandleren, hvorefter den dataansvarlige — i tilfælde af at databehandleren faktisk eller retligt set er ophørt med at eksistere eller er blevet insolvent — har ret til at opsige kontrakten med underdatabehandleren og til at give underdatabehandleren en instruks om at slette eller tilbagelevere personoplysningerne.
 
-**Underdatabehandleres underdatabehandlere:** Underdatabehandlere kan engagere egne underdatabehandlere (f.eks. benytter Supabase AWS; Vercel benytter AWS/Google Cloud; Hetzner behandler data udelukkende i egne EU-datacentre). Disse er dækket af de respektive leverandørers DPA'er.
+##### 7.8. Internationale overførsler {#transfers}
 
-### 5.2 Krav til Underdatabehandlere
+a) Databehandlerens overførsel af oplysninger til et tredjeland eller en international organisation må kun ske på grundlag af dokumenterede instrukser fra den dataansvarlige eller for at opfylde et specifikt krav i henhold til EU-retten eller medlemsstaternes nationale ret, som databehandleren er underlagt, og skal finde sted i overensstemmelse med kapitel V i forordning (EU) 2016/679 eller forordning (EU) 2018/1725.
 
-LogicNodes skal sikre, at alle Underdatabehandlere (med undtagelse af BYOK-valgte AI-udbydere, som er den Dataansvarliges direkte databehandlere):
-1. Er bundet af databeskyttelsesforpligtelser svarende til denne DPA
-2. Implementerer passende tekniske og organisatoriske sikkerhedsforanstaltninger
-3. Er bundet af Databehandleraftaler eller tilsvarende kontraktuelle mekanismer, herunder Standardkontraktbestemmelser (SCC EU 2021/914) for behandlere uden for EØS
-4. Undergår regelmæssige sikkerhedsvurderinger
+b) Den dataansvarlige er enig i, at hvis databehandleren gør brug af en underdatabehandler i overensstemmelse med bestemmelse 7.7 til at udføre specifikke behandlingsaktiviteter (på vegne af den dataansvarlige), og disse behandlingsaktiviteter indebærer en overførsel af personoplysninger som omhandlet i kapitel V i forordning (EU) 2016/679, kan databehandleren og underdatabehandleren sikre overensstemmelse med kapitel V i forordning (EU) 2016/679 ved hjælp af standardkontraktbestemmelser vedtaget af Kommissionen i overensstemmelse med artikel 46, stk. 2, i forordning (EU) 2016/679, forudsat at betingelserne for anvendelse af disse standardkontraktbestemmelser er opfyldt.
 
-**LogicNodes' forpligtelser:** LogicNodes sikrer, at hver Underdatabehandler har underskrevet en GDPR-kompatibel databehandleraftale og, hvor påkrævet, Standardkontraktbestemmelser. LogicNodes garanterer ikke, at Underdatabehandlere er i besiddelse af sikkerhedscertificeringer (såsom SOC 2 eller ISO 27001), medmindre dette er udtrykkeligt angivet i denne DPA.
+#### Bestemmelse 8 – Bistand til den dataansvarlige {#assistance}
 
-### 5.3 Nye Underdatabehandlere
+a) Databehandleren underretter straks den dataansvarlige om enhver anmodning, han har modtaget fra den registrerede. Databehandleren må ikke selv besvare anmodningen, medmindre den dataansvarlige har givet tilladelse hertil.
 
-**Underretning:**
-LogicNodes vil underrette den Dataansvarlige mindst **7 dage** før engagement af nye Underdatabehandlere eller væsentlig ændring af eksisterende Underdatabehandlere.
+b) Databehandleren bistår den dataansvarlige med at opfylde dennes forpligtelse til at besvare registreredes anmodninger om udøvelse af deres rettigheder under hensyntagen til behandlingens karakter. Ved opfyldelsen af sine forpligtelser i henhold til punkt a) og b) skal databehandleren overholde den dataansvarliges instrukser.
 
-**Underretningsmetode:**
-- E-mail til den Dataansvarliges sikkerhedskontakt
-- Opdatering til den offentlige underdatabehandler-side på https://legal.logicnodes.ai/da/underbehandlere
+c) Ud over databehandlerens forpligtelse til at bistå den dataansvarlige i henhold til bestemmelse 8, punkt b), bistår databehandleren desuden den dataansvarlige med at sikre overholdelse af følgende forpligtelser under hensyntagen til databehandlingens karakter og de oplysninger, som databehandleren har til rådighed:
 
-**Indsigelse:**
-Den Dataansvarlige kan gøre indsigelse mod ny Underdatabehandler på rimelige databeskyttelsesgrunde ved at underrette LogicNodes inden for 7 dage.
+1) forpligtelsen til at foretage en vurdering af de påtænkte behandlingsaktiviteters indvirkning på beskyttelsen af personoplysninger (en »konsekvensanalyse vedrørende databeskyttelse«), hvis en type behandling sandsynligvis vil medføre en høj risiko for fysiske personers rettigheder og frihedsrettigheder
 
-**Hvis den Dataansvarlige Gør Indsigelse:**
-- LogicNodes vil ikke engagere Underdatabehandleren
-- ELLER: LogicNodes vil arbejde med den Dataansvarlige om at løse bekymringer
-- ELLER: Hvis intet alternativ, kan den Dataansvarlige opsige Vilkår & Betingelser (ingen straf)
+2) forpligtelsen til at høre de(n) kompetente tilsynsmyndighed(er) forud for behandling, hvis en konsekvensanalyse vedrørende databeskyttelse viser, at behandlingen vil medføre en høj risiko, hvis den dataansvarlige ikke træffer foranstaltninger til at mindske risikoen
 
-### 5.4 Underdatabehandler-ansvar
+3) forpligtelsen til at sikre, at personoplysningerne er korrekte og ajourførte, ved straks at underrette den dataansvarlige, hvis databehandleren bliver opmærksom på, at de personoplysninger, der behandles, er ukorrekte eller er blevet forældede
 
-LogicNodes forbliver fuldt ansvarlig over for den Dataansvarlige for Underdatabehandlers præstation. Hvis Underdatabehandler fejler i at opfylde databeskyttelsesforpligtelser, er LogicNodes ansvarlig over for den Dataansvarlige, som hvis LogicNodes selv havde udført behandlingen. Ansvaret gælder ikke for AI-tjenester, som den Dataansvarlige anvender via egne API-nøgler (BYOK), idet disse udbydere i så fald er den Dataansvarliges direkte databehandlere.
+4) forpligtelserne i artikel 32 i forordning (EU) 2016/679.
+
+d) Parterne fastsætter i bilag III de passende tekniske og organisatoriske foranstaltninger, som databehandleren skal anvende til at bistå den dataansvarlige ved anvendelsen af denne bestemmelse, samt anvendelsesområdet for og omfanget af den nødvendige bistand.
+
+#### Bestemmelse 9 – Anmeldelse af brud på persondatasikkerheden {#breach}
+
+I tilfælde af brud på persondatasikkerheden samarbejder databehandleren med og bistår den dataansvarlige med henblik på, at den dataansvarlige opfylder sine forpligtelser i henhold til artikel 33 og 34 i forordning (EU) 2016/679 eller i henhold til artikel 34 og 35 i forordning (EU) 2018/1725, hvor det er relevant, under hensyntagen til behandlingens karakter og de oplysninger, som databehandleren har adgang til.
+
+##### 9.1. Brud på datasikkerheden vedrørende oplysninger, der behandles af den dataansvarlige {#clause-9-1}
+
+I tilfælde af brud på persondatasikkerheden vedrørende oplysninger, der behandles af den dataansvarlige, bistår databehandleren den dataansvarlige:
+
+a) med at anmelde bruddet på persondatasikkerheden til de(n) kompetente tilsynsmyndighed(er) uden unødig forsinkelse, efter at den dataansvarlige har fået kendskab til det, hvis det er relevant (medmindre bruddet på persondatasikkerheden sandsynligvis ikke vil medføre en risiko for fysiske personers rettigheder og frihedsrettigheder)
+
+b) med at indhente følgende oplysninger, som i henhold til artikel 33, stk. 3, i forordning (EU) 2016/679 skal angives i den dataansvarliges meddelelse, og skal som minimum omfatte:
+
+1) personoplysningernes art, herunder, hvis det er muligt, kategorierne og det omtrentlige antal berørte registrerede samt kategorierne og det omtrentlige antal berørte personoplysninger
+
+2) de sandsynlige konsekvenser af bruddet på persondatasikkerheden
+
+3) de foranstaltninger, som den dataansvarlige har truffet eller foreslår at træffe for at afhjælpe bruddet på persondatasikkerheden, herunder, hvor det er relevant, foranstaltninger til at afbøde dets mulige negative virkninger.
+
+Hvis og i det omfang det ikke er muligt at give alle disse oplysninger samtidig, skal den oprindelige anmeldelse indeholde de oplysninger, der er til rådighed, og yderligere oplysninger skal efterfølgende gives uden unødig forsinkelse, i takt med at de foreligger.
+
+c) i henhold til artikel 34 i forordning (EU) 2016/679 med at overholde forpligtelsen til uden unødig forsinkelse at underrette den registrerede om bruddet på persondatasikkerheden, hvis bruddet på persondatasikkerheden sandsynligvis vil medføre en høj risiko for fysiske personers rettigheder og frihedsrettigheder.
+
+##### 9.2. Brud på datasikkerheden vedrørende oplysninger, der behandles af databehandleren {#clause-9-2}
+
+I tilfælde af brud på persondatasikkerheden vedrørende oplysninger, der behandles af databehandleren, underretter databehandleren uden unødig forsinkelse den dataansvarlige, efter at databehandleren har fået kendskab til bruddet. Meddelelsen skal som minimum indeholde:
+
+a) en beskrivelse af overtrædelsens art (herunder om muligt kategorierne og det omtrentlige antal berørte registrerede og berørte personoplysninger)
+
+b) nærmere oplysninger om et kontaktpunkt, hvor der kan indhentes flere oplysninger om bruddet på persondatasikkerheden
+
+c) dets sandsynlige konsekvenser og de foranstaltninger, der er truffet eller foreslås truffet for at afhjælpe bruddet, herunder for at afbøde dets eventuelle negative virkninger.
+
+Hvis og i det omfang det ikke er muligt at give alle disse oplysninger samtidig, skal den oprindelige anmeldelse indeholde de oplysninger, der er til rådighed, og yderligere oplysninger skal efterfølgende gives uden unødig forsinkelse, i takt med at de foreligger.
+
+Parterne fastsætter i bilag III alle andre elementer, som databehandleren skal fremlægge, når denne bistår den dataansvarlige i overensstemmelse med den dataansvarliges forpligtelser i henhold til artikel 33 og 34 i forordning (EU) 2016/679.
+
+### AFDELING III – AFSLUTTENDE BESTEMMELSER {#section-iii}
+
+#### Bestemmelse 10 – Manglende overholdelse af bestemmelserne og ophævelse {#clause-10}
+
+a) Med forbehold af eventuelle bestemmelser i forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725 kan den dataansvarlige i tilfælde af, at databehandleren misligholder sine forpligtelser i henhold til disse bestemmelser, give databehandleren en instruks om at suspendere behandlingen af personoplysninger, indtil sidstnævnte overholder disse bestemmelser, eller kontrakten ophæves. Databehandleren underretter straks den dataansvarlige, hvis denne af en eller anden grund ikke er i stand til at overholde disse bestemmelser.
+
+b) Den dataansvarlige har ret til at opsige kontrakten, for så vidt den vedrører behandling af personoplysninger i henhold til disse bestemmelser, hvis:
+
+1) databehandlerens behandling af personoplysninger er blevet suspenderet af den dataansvarlige i henhold til punkt a), og hvis overholdelsen af disse bestemmelser ikke er blevet genoprettet inden for en rimelig frist og under alle omstændigheder senest en måned efter suspensionen
+
+2) databehandleren i væsentlig eller vedvarende grad misligholder disse bestemmelser eller sine forpligtelser i henhold til forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725
+
+3) databehandleren ikke overholder en bindende afgørelse fra en kompetent domstol eller de(n) kompetente tilsynsmyndighed(er) vedrørende sine forpligtelser i henhold til disse bestemmelser eller til forordning (EU) 2016/679 og/eller forordning (EU) 2018/1725.
+
+c) Databehandleren har ret til at opsige kontrakten, for så vidt den vedrører behandling af personoplysninger i henhold til disse bestemmelser, hvis den dataansvarlige efter at være blevet underrettet om, at dennes instrukser er i strid med gældende retlige krav i overensstemmelse med bestemmelse 7.1, punkt b), insisterer på, at instrukserne overholdes.
+
+d) Når kontrakten er bragt til ophør, sletter databehandleren efter den dataansvarliges valg alle personoplysninger, som denne har behandlet på vegne af den dataansvarlige, og attesterer over for den dataansvarlige, at oplysningerne er blevet slettet, eller tilbageleverer alle personoplysninger til den dataansvarlige og sletter eksisterende kopier, medmindre EU-retten eller medlemsstaternes nationale ret kræver, at personoplysningerne gemmes. Indtil oplysningerne er slettet eller leveret tilbage, skal databehandleren fortsat sikre, at disse bestemmelser overholdes.
 
 ---
 
-## 6. Internationale Dataoverførsler
+## Del B: Supplerende vilkår
 
-### 6.1 Datalokation
+### B.1 Anvendelsesområde
 
-**Primær Opbevaring:** Den Europæiske Union (AWS eu-central-1, Frankfurt via Supabase)
+Del B gælder for alle personoplysninger, som LogicNodes behandler for Kunden i Logi AI, som beskrevet i [bilag II](#annex-ii).
 
-**US Data-residens (Valgfrit):** Den Dataansvarlige kan anmode om dataopbevaring i USA. Yderligere gebyrer kan forekomme.
+### B.2 Sådan indgås aftalen {#acceptance}
 
-**Præcisering — AI-inferens:** Uanset valg af datalagringsregion indebærer standardbrug af platformen, at agent-prompts og -svar transmitteres til LLM-udbydere (OpenAI, Anthropic, Google Cloud, xAI) med servere i USA ved hver agentkørsel. Disse inferenskald udgør internationale dataoverførsler, der er dækket af SCC og de respektive Underdatabehandleres DPA'er som beskrevet i §5 og Appendiks C. Den Dataansvarlige kan reducere omfanget af sådanne overførsler ved at anvende egne API-nøgler (BYOK), hvorved LLM-udbyderen bliver den Dataansvarliges direkte databehandler.
+1. Kunden accepterer denne databehandleraftale ved at acceptere [Vilkår & Betingelser](/da/vilkaar/), uden særskilt underskrift. Accepten gælder som Kundens underskrift af bestemmelserne og af bilag I, og datoen for accepten er undertegnelses- og tiltrædelsesdatoen.
+2. LogicNodes accepterer denne databehandleraftale ved at tilbyde den sammen med Vilkår & Betingelser.
+3. Efter anmodning til kontakt@logicnodes.ai udleverer LogicNodes en kopi underskrevet af LogicNodes.
+4. Aftalen omfatter alle organisationer i Kundens workspace.
 
-**Databehandling udelukkende inden for EU:** Hvis den Dataansvarlige har aktiveret databehandling udelukkende inden for EU (§2.4), behandles og opbevares alle Personoplysninger — herunder AI-inferenskald — udelukkende inden for EU. Internationale dataoverførsler til LLM-udbydere uden for EU finder ikke sted, og ovenstående præcisering om AI-inferens finder ikke anvendelse.
+### B.3 Definitioner
 
-### 6.2 Overførselsmekanismer
+Udtryk, der er defineret i GDPR (forordning (EU) 2016/679), har den betydning, de har dér (bestemmelse 3). Desuden gælder:
 
-**Standard:** Data opbevaret i EU (ingen international overførsel for EU-kunder)
+- **"Databeskyttelseslovgivning"**: al gældende lovgivning om privatliv og databeskyttelse, herunder GDPR.
+- **"Kunden"**: den virksomhed, der har accepteret Vilkår & Betingelser og har et workspace i Logi AI: LogicNodes' aftalepart og dataansvarlig efter denne aftale (for Klienter, se [B.4](#roles)).
+- **"Klient"**: en virksomhed, som Kunden har en organisation for i sit eget workspace. En Klient har ingen aftale med LogicNodes.
+- **"Workspace"**: Kundens konto i Logi AI, som rummer abonnement, fakturering, pladser og indstillinger samt én eller flere organisationer.
+- **"Organisation"**: en virksomhedsenhed i et workspace, som dataene i Logi AI hører til.
+- **"Workspace-admin"**: en person med en workspace-admin-plads, som administrerer workspacets indstillinger og har adgang til alle workspacets organisationer.
+- **"Faktureringskontakt"**: workspacets e-mailadresse for fakturering.
+- **"Ydelserne"**: Logi AI og dets funktioner.
+- **"Underdatabehandler"**: en tredjepart, som LogicNodes anvender til at behandle personoplysninger på Kundens vegne.
+- **"Standardbehandling"** (standard) og **"EU-behandling"**: de to indstillinger for, hvor behandlingen sker ([B.5](#processing-modes)).
 
-For overførsler af Personoplysninger til lande uden en tilstrækkeligheds-afgørelse (hvis den Dataansvarlige anmoder om US-residens), stoler LogicNodes på:
+### B.4 Roller {#roles}
 
-**Standardkontraktbestemmelser (SCC'er):**
-- EU-Kommissionens afgørelse 2021/914 (Modul 2: Dataansvarlig til Databehandler)
-- Inkorporeret ved reference i denne DPA
-- Fuld tekst tilgængelig på: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
+| Situation | Dataansvarlig | Databehandler | Underdatabehandler |
+|---|---|---|---|
+| Kundens egne organisationer | Kunden | LogicNodes | LogicNodes' underdatabehandlere ([bilag IV](#annex-iv)) |
+| Organisationer, Kunden har for en Klient | Klienten | Kunden | LogicNodes og, under LogicNodes, LogicNodes' underdatabehandlere |
 
-**UK-tillæg / IDTA:** For overførsler underlagt UK-lovgivning gælder ICO International Data Transfer Addendum (eller IDTA) ved inkorporering.
+LogicNodes' aftale er kun med Kunden, og meddelelser efter denne aftale sendes til Kunden. Ét workspace kan rumme begge slags organisationer.
 
-**Schweizisk tillæg:** For overførsler underlagt schweizisk FADP skal henvisninger til GDPR og "EU" i SCC'erne læses som henvisninger til FADP og "Schweiz".
+**Organisationer for Klienter.** LogicNodes er Kundens underdatabehandler efter GDPR artikel 28, stk. 4. Kunden accepterer Del A som den databehandler, der anvender LogicNodes: Kunden udøver den dataansvarliges rettigheder, modtager den dataansvarliges meddelelser og videregiver sin Klients instrukser gennem platformen og skriftligt. Forpligtelserne i denne aftale gælder for LogicNodes som de forpligtelser, Kunden pålægger sin underdatabehandler. Kunden er ansvarlig for at have en databehandleraftale med hver Klient, der tillader brugen af LogicNodes og LogicNodes' underdatabehandlere, for at underrette Klienten om ændringer af underdatabehandlerne (bestemmelse 7.7) og for at videregive Klientens anmodninger, indsigelser og revisionsanmodninger.
 
-**Supabase SCC'er:**
-- Supabase har underskrevet SCC'er med LogicNodes
-- LogicNodes har underskrevet SCC'er med den Dataansvarlige (via denne DPA)
+**LogicNodes som selvstændig dataansvarlig.** LogicNodes er selvstændig dataansvarlig, uden for denne aftale og efter [privatlivspolitikken](/da/privatlivspolitik/), for:
 
-### 6.3 Yderligere Beskyttelsesforanstaltninger
+- konti og login for Kundens personer samt Kundens fakturerings-, kontakt- og aftaleoplysninger;
+- sine egne revisions-, sikkerheds- og supportbesøgsregistreringer og serverlogge;
+- supportanmodninger og anden korrespondance med LogicNodes.
 
-Ud over SCC'er implementerer LogicNodes supplerende foranstaltninger som krævet af Schrems II:
+Hvor de samme oplysninger også behandles for Kunden, behandler LogicNodes dem som databehandler til Kundens formål og er kun dataansvarlig til formålene ovenfor. Udtræk af revisionsloggen for Kundens organisationer ([bilag III](#annex-iii), punkt 9) leveres som databehandler.
 
-**Kryptering:**
-- Data krypteret i hvile med AES-256 (database, hemmeligheder, opbevaring)
-- Transportkryptering med TLS 1.2 eller højere
-- HTTPS-håndhævelse med HSTS-headers
+### B.5 Behandlingsformer {#processing-modes}
 
-**Nøglehåndtering:**
-- AWS KMS-administrerede krypteringsnøgler
-- Automatisk nøglerotation mindst årligt
-- Adgang til nøgler begrænset til tjenesterolle
-- Alle dekrypteringsoperationer revisionslogges
+Hvilken funktion der behandles hvor, står på underdatabehandlerlisten under [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens), som er en del af denne aftale. Er de forskellige, har denne aftale forrang. LogicNodes ændrer kun afsnittet efter [B.12](#sub-processor-terms) og [B.22](#amendments).
 
-**Adgangskontrol:**
-- Multi-tenant-isolation via PostgreSQL Row-Level Security (RLS)
-- JWT-baseret autentificering (RS256, 1-times udløb)
-- Rollebaseret adgangskontrol (admin, medlem, viewer)
-- Applikationslags-adgangskontrol (cross-tenant adgang forhindres by design)
-- Mindst-privilegium princip for medarbejderadgang
+1. **Standardbehandling gælder som udgangspunkt.** Standard-AI-modellen er Claude via Anthropics API (USA). Websøgning (Brave, USA) og stemmefunktionerne transskription, livediktering og oplæsning (ElevenLabs, USA, hvis vilkår ikke tillader særlige kategorier af personoplysninger) er slået til under standardbehandling; en workspace-admin slår dem kun fra ved at slå EU-behandling til. Kunden kan vælge AI-udbydere uden for EU ([bilag IV](#annex-iv)). Under begge indstillinger indeholder push-beskeder via Apple og Google (USA) kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig navne, organisationens navn, titler på godkendelser eller indhold.
+2. **EU-behandling.** AI-modeller kører kun via EU-ruterne i [bilag IV](#annex-iv), som standard Claude via Google Cloud Vertex AI (EU), og Mistral AI (Frankrig)<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->. Et modelkald uden en EU-rute afvises og flyttes aldrig ud af EU. Websøgning og stemmefunktionerne er slået fra. Workspacets egne AI-konti ([B.12](#sub-processor-terms)) bruges kun, hvor kontoen er sat til en EU-region (for en egen deployment som oplyst af Kunden).
+3. **Indstillingen.** EU-behandling gælder for en organisation, når den selv eller dens workspace er sat til det. Kun workspace-admins ændrer indstillingen, i indstillingerne eller ved at bede Logi om det. At slå EU-behandling fra venter altid på en person på et kort, også når nogen har valgt ikke at blive spurgt ([Vilkår §8.3](/da/vilkaar/#ai-outputs)), og kortet og indstillingerne advarer om, at særlige kategorier af oplysninger og oplysninger om strafbare forhold kun hører hjemme under EU-behandling. Ændringer registreres i revisionsloggen.
+4. **Valget er en instruks.** Under standardbehandling er hver brug af en underdatabehandler, der kun er tilgængelig under standardbehandling, Kundens dokumenterede instruks (bestemmelse 7.1 og 7.8, punkt a)) om at bruge den og overføre personoplysninger til den til behandling i USA efter EU-US Data Privacy Framework eller SCC ([B.13](#transfer-terms)). Kunden har ansvaret for ikke at sende særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser ([B.6](#sensitive-data)) eller oplysninger, som udbyderens vilkår ikke tillader, gennem dem, og for, om standardbehandling passer til Kundens data.
 
-**Dataminimering:**
-- Konfigurerbare opbevaringsperioder (1-90 dage for operationelle data)
-- Automatisk daglig oprydning
-- Ingen brug af kundedata til AI-modeltræning eller -analyse
-- Formålsbegrænsning håndhævet by design
+### B.6 Følsomme oplysninger og Kundens ansvar (bestemmelse 7.5) {#sensitive-data}
 
-**Transparens & Tilsyn:**
-- Revisionslogning (5 år — se App. B §12)
-- Dataeksport-API'er (JSON-format, maskinlæsbart)
-- Den Dataansvarliges adgang til revisionslogfiler via platform eller på anmodning
-- Årlige sikkerhedsvurderinger
+**Følsomme oplysninger kun under EU-behandling.** Kunden kan behandle særlige kategorier af personoplysninger (GDPR artikel 9) og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 10) i organisationer med EU-behandling, med de begrænsninger og garantier, der står i [bilag II](#annex-ii).
 
-**Myndighedsadgangsanmodninger:**
-- Vi underretter den Dataansvarlige omgående, medmindre det er juridisk forbudt
-- Vi anvender rimelige juridiske midler til at anfægte eller indsnævre alt for brede anmodninger
-- Vi videregiver kun det minimum af Personoplysninger, der kræves ved lov
-- Alle myndighedsanmodninger dokumenteres og rapporteres til den Dataansvarlige
+**Ikke via funktioner kun under standardbehandling og ikke med e-mail.** Kunden må ikke sende sådanne oplysninger gennem udbydere eller funktioner, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)), herunder websøgning og stemmefunktionerne, eller med e-mail via Logi AI. Personer, der bruger websøgning, holder følsomme oplysninger ude af søgeforespørgsler. Det er Kundens ansvar: LogicNodes gennemser ikke indhold, så platformen kontrollerer det ikke.
 
-### 6.4 Myndighedsadgangsanmodninger
+**Kundens retsgrundlag.** Kunden er som dataansvarlig eneansvarlig for et gyldigt retsgrundlag efter GDPR og national ret (i Danmark databeskyttelsesloven) for alle personoplysninger, der lægges ind i Ydelserne, herunder en betingelse i artikel 9, stk. 2, og overholdelse af artikel 10, og for at overholde GDPR artikel 22, hvor Kundens brug indebærer automatiserede afgørelser; LogicNodes gennemfører ikke garantier efter artikel 22 på Kundens vegne.
 
-Hvis LogicNodes modtager en lovlig anmodning fra offentlige myndigheder om adgang til Personoplysninger:
-1. Underretter vi omgående den Dataansvarlige, medmindre det er juridisk forbudt
-2. Anvender vi rimelige juridiske midler til at anfægte eller indsnævre anmodningen
-3. Videregiver vi kun det minimum af Personoplysninger, der kræves ved lov, og dokumenterer anmodningen og videregivelsen
+**Instruksernes lovlighed.** LogicNodes kontrollerer ikke systematisk instrukser eller indhold og er ikke ansvarlig for Kundens egen manglende overholdelse af loven. Bestemmelse 7.1, punkt b), og LogicNodes' forpligtelser som databehandler, herunder sikkerheden (GDPR artikel 32 og bestemmelse 7.4), berøres ikke.
+
+**Konsekvensanalyse.** Kunden er eneansvarlig for enhver konsekvensanalyse, som Kundens behandling kræver efter GDPR artikel 35, og skal underrette LogicNodes, inden en behandling påbegyndes, der kræver forudgående høring efter artikel 36. LogicNodes bistår efter bestemmelse 8, punkt c), og [B.14](#assistance-terms).
+
+### B.7 Instrukser (bestemmelse 7.1) {#instructions}
+
+LogicNodes behandler personoplysninger efter Kundens dokumenterede instrukser, givet gennem platformen eller skriftligt til kontakt@logicnodes.ai, herunder om overførsler til tredjelande ([B.13](#transfer-terms)). Følgende er dokumenterede instrukser:
+
+- **Konfiguration:** Kundens indstillinger for workspace og organisationer samt Kundens agenter, apps, pakker og viden.
+- **Samtaler og godkendelser:** det, Kundens personer beder Logi og agenter om, og deres svar på godkendelseskort, herunder et valg om ikke at blive spurgt igen.
+- **Triggers**, som Kundens personer opsætter (tidsplaner, webhooks, e-mailadresser, filovervågning). En triggers opsætning (prompt, agent og agentens instrukser, værktøjer og godkendelsesindstillinger) er Kundens stående instruks, også når den kører uden nogen til stede. Indhold, der kommer ind, håndteres inden for opsætningen og kan ikke ændre den, men kan styre, hvad der gøres inden for den, herunder kode, der køres fra et godkendt kort ([Vilkår §8.3, §8.5](/da/vilkaar/#ai-outputs)); Kunden bestemmer, hvem der kan sende til dens triggers ([Vilkår §8](/da/vilkaar/#ai-outputs)).
+- **Forbindelser** oprettet af Kundens personer, brugt som beskrevet i [Vilkår §9.1](/da/vilkaar/#integrations). En person, der forbinder sin egen konto, bringer den kontos data ind i organisationens samtaler.
+- **Bank Connect:** at forbinde Bank Connect er en instruks om at hente Kundens kontodata, indtil Bank Connect afbrydes, gemme dem i organisationen og sende de betalinger, der bedes om under organisationens indstillinger. Hver betaling, der sendes under disse indstillinger, er en instruks om at videregive betalingsoplysningerne (betalerkonto, modtagers navn og konto, beløb, dato og reference) til Kundens bank ([Vilkår §9.3](/da/vilkaar/#bank-connect)).
+- **Sletning** af data, personer, organisationer og workspacet, via platformen eller skriftligt til kontakt@logicnodes.ai.
+- **At melde en Pakkesag:** en instruks om at sende den til pakkens skaber ([B.10](#package-issues)).
+
+### B.8 Integrationer og forbindelser {#integrations}
+
+Når LogicNodes henter data fra eller sender data til en tjeneste, som Kundens personer forbinder, sker det på Kundens instruks ([B.7](#instructions)). Den forbundne tjeneste behandler data under Kundens egen aftale med den og er ikke LogicNodes' underdatabehandler. Integrationer, som LogicNodes kører på sine egne konti, såsom websøgning og e-mail, bruger underdatabehandlerne i [bilag IV](#annex-iv).
+
+**Bank Connect.** LogicNodes henter Kundens kontoudtog, kontorapporter og adviseringer fra Kundens bank og sender betalingsfiler til banken på Kundens instruks ([Vilkår §9.3](/da/vilkaar/#bank-connect)). Banken er selvstændigt dataansvarlig, og de it-leverandører, der driver Bank Connect, behandler data for bankerne; ingen af dem er LogicNodes' underdatabehandler. At sende en betalingsfil til Kundens bank er en videregivelse til en selvstændigt dataansvarlig.
+
+### B.9 Apps, der bruges af personer uden for Kunden {#apps}
+
+**App-brugere** åbner Kundens apps uden en plads i Kundens workspace: eksterne brugere, der logger ind med en kode pr. e-mail, og anonyme besøgende via et offentligt link. For deres personoplysninger er Kunden dataansvarlig og LogicNodes Kundens databehandler. Kunden giver App-brugerne sin egen privatlivsmeddelelse og er ansvarlig for ethvert samtykke, appen kræver, herunder for det, appen gemmer i deres browser ([cookiepolitik](/da/cookie-notice/)).
+
+### B.10 Pakker, apps og Pakkesager {#package-issues}
+
+**Installerede pakker og apps.** En pakke eller app, der er installeret fra en anden organisation, kører i installatørens organisation som en del af Kundens konfiguration ([B.7](#instructions)), og installatøren er ansvarlig for den, herunder for at den behandler personoplysninger lovligt. Dens skaber er ikke databehandler efter denne aftale, medmindre dens side på Marketplace angiver, hvad skaberen er ansvarlig for; dette ansvar ophører, hvis installatøren ændrer den.
+
+**Pakkesager.** Når en person melder et problem med en pakke, der er installeret fra en anden organisation, skriver Logi en **Pakkesag** og sender den til skaberens organisation på personens instruks. Den indeholder demoværdier i stedet for rigtige værdier, et maskeret uddrag (personer, personnumre, konti, e-mailadresser og telefonnumre maskeret) og et formspor (typer og længder, aldrig værdier) samt installationens tilstand, ikke hvem der skrev beskederne. Lukkede Pakkesager slettes 24 måneder efter lukning. At sende en Pakkesag er installatørens instruks og ansvar, også for eventuelle personoplysninger, der er tilbage i den. Skaberen modtager den som den modtager, installatøren har valgt, ikke som LogicNodes' underdatabehandler, må kun bruge den til at rette pakken for den installatør, holder den fortrolig og må ikke kontakte nogen, der er nævnt i den ([vilkårene §7.3](/da/vilkaar/#packages)).
+
+### B.11 Medarbejderes adgang og supportbesøg (bestemmelse 7.4, punkt b)) {#staff-access}
+
+LogicNodes' medarbejdere får kun adgang til Kundens data gennem et **Supportbesøg** (adgang til en organisations data gennem platformens supportværktøjer), som beskrevet her, og kun et lille antal medarbejdere, der er bundet af en NDA og uddannet i sikkerhed og GDPR.
+
+**Indstillingen for supportadgang.** Hver organisation har en indstilling for supportadgang under Indstillinger → Support, **slået til som standard**. Kunden accepterer Supportbesøg ved at acceptere Vilkår & Betingelser. Organisationens redaktører eller workspace-admins kan slå den fra.
+
+**Typer af Supportbesøg:**
+
+- **Stående besøg:** mens supportadgang er slået til, kan medarbejdere åbne et besøg i én organisation i op til 24 timer uden en anmodning og med en begrundelse på én linje, som organisationen kan se. Medarbejderne kan læse samtaler, men handler ikke som nogen.
+- **Besøg som en person:** medarbejdere kan besøge som en person i op til 24 timer, med en begrundelse og nyligt bekræftet totrinslogin, i de af personens organisationer, der har supportadgang slået til, eller inden for et tidsrum godkendt af Kunden (nedenfor). Medarbejderne kan gøre det, personen kan, bortset fra at overtage kontoen, se hemmeligheder eller stemmedata, røre ved penge, ændre supportadgangen, bruge ekstern AI og markere ting som læst.
+- **Tidsrum godkendt af Kunden:** når supportadgang er slået fra, spørger medarbejderne først, og en redaktør eller workspace-admin kan godkende et tidsrum fra 1 time op til 7 dage, på niveauet Kan bruge eller Kan redigere, med eller uden samtaler.
+- **Nødadgang:** kun af hensyn til sikkerhed, ved misbrug eller ved en anmodning fra myndigheder (behandlet efter B.18) kan medarbejdere med nyligt bekræftet totrinslogin og en skriftlig begrundelse åbne adgang uden godkendelse i 1 til 24 timer, også når supportadgang er slået fra. Den åbner aldrig andre personers samtaler og handler aldrig som en person.
+
+Medarbejdere svarer aldrig i en samtale. Et besøg kan afsluttes når som helst; et besøg som en person af personen eller en workspace-admin.
+
+**Meddelelser.** Når et besøg åbnes, får organisationens redaktører og workspace-admins (og ved et besøg som en person også personen og dennes workspace-admins) straks besked i Indbakken og, hvor push er slået til, som push-besked; ved nødadgang desuden pr. e-mail.
+
+**Registreringer.** Hvert besøg, de samtaler, der blev åbnet, og de ændringer, der blev foretaget, vises under Indstillinger → Support i 3 år og revisionslogges med medarbejderens identitet, IP-adresse og tidspunkt. Revisionsregistreringen er LogicNodes' egen registrering som dataansvarlig og opbevares i 5 år ([B.4](#roles)).
+
+**AI-forbrug under et besøg** betales af LogicNodes, medmindre et besøg som en person er sat til at tælle med i Kundens credits (slået fra som standard; markeret under Indstillinger → Support).
+
+**Supportanmodninger.** En løst supportanmodning lukkes efter 14 dage uden nye beskeder, og medarbejderne mister derefter adgangen til de samtaler, der er knyttet til den.
+
+**Tilladte formål.** Medarbejdere åbner kun et Supportbesøg for at løse problemer rejst af Kunden eller Kundens personer eller for at finde og rette utilsigtet platformsadfærd. De ser kun de nødvendige data og bruger, gemmer eller håndterer kun Kundens data, hvor det er strengt nødvendigt; følsomme oplysninger, der ses under et besøg, bruges ikke til andet. Fakturering og kontoadministration bruger kontooplysninger, ikke Kundens indhold.
+
+**AI-værktøjer.** Medarbejderne bruger Claude Code via Anthropic kun til arbejde på platformen (kode, fejlmeddelelser og konfiguration), indstillet til ikke at træne på det, den modtager, og aldrig med Kundens data eller produktionslogge, så Anthropic er ikke underdatabehandler ([underdatabehandlerlisten](/da/underbehandlere/#eu-processing)). Hvor support kræver Kundens data, bruger medarbejderne Claude Code via Google Cloud Vertex AI i EU ([bilag IV](#annex-iv)).
+
+### B.12 Underdatabehandlere: detaljer (bestemmelse 7.7) {#sub-processor-terms}
+
+**Den aftalte liste** efter bestemmelse 7.7, punkt a), er [bilag IV](#annex-iv). Den har forrang for den mere detaljerede løbende [underdatabehandlerliste](/da/underbehandlere/).
+
+**Varsel om ændringer.** LogicNodes giver mindst **14 dages** skriftligt varsel, før en underdatabehandler tilføjes eller erstattes, eller før der sker en væsentlig ændring vedrørende en eksisterende, pr. e-mail til workspace-admins og Faktureringskontakt og ved en opdatering af [underdatabehandlerlisten](/da/underbehandlere/).
+
+**Hvis Kunden ikke accepterer en ændring.** Underdatabehandlere gælder for hele platformen. Fortsat brug efter varselsperioden udgør accept. En Kunde, der ikke accepterer en ændring, kan når som helst lukke sit workspace uden omkostninger ([Vilkår & Betingelser](/da/vilkaar/) §11.2).
+
+**Krav.** Ud over bestemmelse 7.7, punkt b), sikrer LogicNodes, at hver underdatabehandler har passende sikkerhedsforanstaltninger, en GDPR-kompatibel databehandleraftale og, hvis den er uden for EØS, et overførselsgrundlag efter [B.13](#transfer-terms), og at den gennemgår regelmæssige sikkerhedsvurderinger. LogicNodes garanterer ingen certificering hos underdatabehandlere (såsom SOC 2 eller ISO 27001), som denne aftale ikke angiver.
+
+**Underdatabehandleres egne underdatabehandlere** er omfattet af hver underdatabehandlers aftale med LogicNodes.
+
+**Workspacets egne AI-konti.** Når workspacets egen konto hos en AI-udbyder, forbundet af en workspace-admin, bruges, er udbyderen Kundens egen databehandler, ikke LogicNodes' underdatabehandler, og bestemmelse 7.7, punkt d), omfatter den ikke. Indhold fra en anden organisation kører altid på LogicNodes' egen konto.
+
+Kun de tjenester, der står i [bilag IV](#annex-iv), er LogicNodes' underdatabehandlere. Tjenester, som Kunden forbinder (integrationer, banker, egne AI-konti, eksterne AI-assistenter), er det ikke ([B.8](#integrations)).
+
+### B.13 Internationale overførsler: detaljer (bestemmelse 7.8) {#transfer-terms}
+
+**Mellem parterne.** Begge parter er etableret i EØS, så der kræves intet overførselsgrundlag mellem dem.
+
+**Hvilke data der forlader EØS.** Under standardbehandling forlader personoplysninger EØS, når de på Kundens instruks sendes til udbydere, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)). For underdatabehandlere, der er amerikanskejede eller yder support fra USA, kan fjernadgang fra uden for EØS og amerikansk lovgivning udgøre en overførsel; det grundlag, der står i [bilag IV](#annex-iv), dækker den.
+
+**Overførselsgrundlag.** LogicNodes overfører kun personoplysninger uden for EØS til underdatabehandlere i [bilag IV](#annex-iv) og, bortset fra undtagelserne nedenfor, kun efter GDPR kapitel V:
+
+- EU-US Data Privacy Framework (afgørelse (EU) 2023/1795), hvor modtageren er certificeret; ellers
+- standardkontraktbestemmelserne i afgørelse (EU) 2021/914, modul 3 (databehandler til databehandler), som bestemmelse 7.8, punkt b), giver mulighed for ([fuld tekst](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj)), med LogicNodes ApS ([bilag I](#annex-i)), der handler efter Kundens instrukser, som dataeksportør og underdatabehandlerne uden for EØS som dataimportører, omfattet af godkendelsen og varslet på 14 dage i bestemmelse 7.7 og [B.12](#sub-processor-terms).
+
+Hvor LogicNodes har aftale med en underdatabehandlers enhed i EØS, foretager LogicNodes ingen overførsel; en eventuel videreoverførsel er underdatabehandlerens, på dens eget grundlag ([bilag IV](#annex-iv)), og underdatabehandleren er fortsat bundet af bestemmelse 7.7. Behandling udelukkende i EØS er ingen overførsel.
+
+**Undtagelser.** Apple Inc. (push-beskeder) har intet overførselsgrundlag, da Apple ikke tilbyder et; Apple modtager kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig indhold. Brave Software, Inc. (websøgning) modtager søgeforespørgsler under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; Kunden holder følsomme oplysninger ude af søgninger ([B.6](#sensitive-data)).
+
+**Storbritannien og Schweiz.** For overførsler underlagt britisk ret gælder ICO's International Data Transfer Addendum til standardkontraktbestemmelserne (eller IDTA). For overførsler underlagt den schweiziske FADP læses henvisninger til GDPR og EU-retten som henvisninger til FADP og schweizisk ret.
+
+**Supplerende foranstaltninger.** LogicNodes anvender desuden foranstaltningerne i [bilag III](#annex-iii): kryptering under overførsel og ved lagring, håndtering af hemmeligheder, adgangskontrol og dataminimering. Foranstaltningerne forhindrer ikke en modtager i at læse indhold, som den skal behandle i klartekst, sådan som AI-modeller og transskription gør.
+
+### B.14 Bistand til Kunden: detaljer (bestemmelse 8) {#assistance-terms}
+
+LogicNodes bistår med de registreredes rettigheder med værktøjerne i [bilag III](#annex-iii), afsnit 13, besvarer anmodninger om bistand inden for 5 arbejdsdage og yder rimelig bistand (dokumentation, teknisk vejledning, support).
+
+**Konsekvensanalyser og forudgående høring (bestemmelse 8, punkt c), nr. 1) og 2)).** LogicNodes yder rimelig bistand med en konsekvensanalyse, herunder en beskrivelse af behandlingen, sikkerhedsforanstaltningerne, en risikovurdering og oplysninger om underdatabehandlere. Ved en høring efter GDPR artikel 36 giver LogicNodes de nødvendige oplysninger og den nødvendige bistand, begrænset til det, høringen strengt kræver.
+
+### B.15 Brud på persondatasikkerheden: tidsplan (bestemmelse 9) {#breach-timetable}
+
+Dette afsnit tilføjer en tidsplan til bestemmelse 9.2 og fastsætter sammen med bestemmelse 9, hvad LogicNodes leverer, når LogicNodes bistår med GDPR artikel 33 og 34.
+
+**Underretning.** LogicNodes underretter Kunden om et brud på persondatasikkerheden vedrørende Kundens data **uden unødig forsinkelse** og senest **48 timer** efter at have fået kendskab til det, med de oplysninger, der foreligger på det tidspunkt.
+
+**Inden for 24 timer (internt mål):**
+
+1. inddæmme bruddet;
+2. underrette Kunden pr. e-mail til workspace-admins og Faktureringskontakt med angivelse af et kontaktpunkt;
+3. levere en foreløbig rapport (omfang, berørte data, grundårsag).
+
+**Inden for 72 timer:**
+
+1. en detaljeret rapport (tidslinje, konsekvenser, berørte registrerede);
+2. en afhjælpningsplan (trin taget, forebyggende foranstaltninger);
+3. bistand med anmeldelsen til tilsynsmyndigheden, hvor GDPR artikel 33 kræver det.
+
+Oplysninger, der endnu ikke foreligger, følger uden unødig forsinkelse (bestemmelse 9.2). Rapporter efter hændelsen følger inden for 5 arbejdsdage.
+
+**Registrerede.** Kunden underretter de registrerede om et brud, hvor GDPR artikel 34 kræver det. LogicNodes bistår (bestemmelse 9.1, punkt c)), f.eks. med lister over berørte brugere og en konsekvensanalyse.
+
+**Bank Connect-nøgler.** Hvis et brud kan berøre en Bank Connect-nøgle eller et Bank Connect-certifikat, beder Kunden straks sin bank om at spærre aftalen, da kun banken kan tilbagekalde certifikatet. LogicNodes oplyser det i sin første underretning og sletter derefter nøglen.
+
+### B.16 Sådan gennemføres revisioner (bestemmelse 7.6) {#audits}
+
+Dette afsnit beskriver, hvordan revisioner normalt gennemføres; det begrænser ikke Kundens rettigheder efter bestemmelse 7.6.
+
+**Oplysninger.** LogicNodes opretholder sikkerhedspraksis efter branchestandard og udleverer på rimelig anmodning:
+
+- sammenfatninger af penetrationstest og en SOC 2 Type II-rapport, under NDA, når de foreligger ([bilag III](#annex-iii), afsnit 4 og 11);
+- sikkerhedsdokumentation for underdatabehandlere og, efter bestemmelse 7.7, punkt c), kopier af aftaler med underdatabehandlere;
+- sikkerhedspolitikker og -procedurer;
+- svar på standardiserede sikkerhedsspørgeskemaer;
+- revisionslogge for Kundens organisationer.
+
+**Hyppighed.** Normalt én gang pr. kalenderår og derudover, hvis der er tegn på manglende overholdelse, eller efter et brud på persondatasikkerheden.
+
+**Omfang.** Sikkerhedsforanstaltninger (gennemgang af dokumentation), aftaler med underdatabehandlere, dataopbevaring, procedurer for hændelseshåndtering og revisionslogge for Kundens organisationer.
+
+**Metode.** Revisioner begynder normalt som fjernrevision med gennemgang af dokumentation, et sikkerhedsspørgeskema og spørgsmål og svar. Kunden kan tage hensyn til tredjepartsvurderingerne ovenfor (bestemmelse 7.6, punkt c)). En inspektion af lokaler (bestemmelse 7.6, punkt d)) foretaget af Kunden eller en uafhængig revisor, Kunden bemyndiger, sker med et rimeligt varsel, normalt 60 dage (kortere, hvis tegn på manglende overholdelse eller et brud kræver det), i arbejdstiden og normalt inden for 1–2 arbejdsdage. Datacentrene tilhører hostingudbyderne i [bilag IV](#annex-iv).
+
+**Omkostninger.** Revisioner inden for dette afsnit er uden beregning. Går en revision ud over det, eller er den urimelig i omfang, hyppighed eller indsats, aftaler parterne omkostningerne på forhånd.
+
+**Fortrolighed.** Kunden og Kundens revisor behandler LogicNodes' fortrolige oplysninger fortroligt og underskriver en NDA, hvis LogicNodes beder om det.
+
+**Andre kunder.** Revisioner må ikke forstyrre LogicNodes' drift urimeligt og omfatter ikke andre kunders data eller systemer uden relation til Kundens data.
+
+### B.17 Ophør, sletning og tilbagelevering (bestemmelse 10, punkt d)) {#deletion}
+
+**Ophør af Ydelserne.** Når Kunden lukker sit workspace, eller Vilkår & Betingelser i øvrigt ophører, lukkes workspacet over 30 dage, hvor det er frosset, og lukningen kan fortrydes ([Vilkår & Betingelser](/da/vilkaar/) §11.2). Derefter slettes organisationerne, deres data og workspacet, og sikkerhedskopier udløber inden for 30 dage derefter. Efter Kundens valg:
+
+- **Sletning:** som ovenfor. En skriftlig attestering efter bestemmelse 10, punkt d), underskrevet af en autoriseret repræsentant, gives efter anmodning.
+- **Tilbagelevering:** efter anmodning til kontakt@logicnodes.ai, inden lukningen er gennemført, eksporterer LogicNodes organisationernes data i et struktureret, almindeligt anvendt og maskinlæsbart format (såsom JSON eller CSV) inden for 10 arbejdsdage; sletningen sættes i bero, indtil eksporten er leveret. Derefter slettes data som ovenfor.
+
+**Sletning i løbet af aftalen.** Kunden kan til enhver tid slette data via platformen eller skriftligt til kontakt@logicnodes.ai. Sletningen får virkning efter perioderne i [bilag II](#annex-ii); sikkerhedskopier udløber inden for 30 dage derefter.
+
+**Det, der opbevares.** Revisionslogge og regnskabsmateriale for fakturering er LogicNodes' egne registreringer ([B.4](#roles)). De opbevares i deres perioder på siden om [dataopbevaring](/da/data-retention/#logs), også efter at den pågældende konto er slettet, og slettes ikke efter anmodning.
+
+### B.18 Anmodninger fra offentlige myndigheder
+
+Hvis LogicNodes modtager en lovlig anmodning fra en offentlig myndighed om personoplysninger, som LogicNodes behandler for Kunden, vil LogicNodes:
+
+1. omgående underrette Kunden, medmindre det er forbudt ved lov;
+2. bruge rimelige juridiske midler til at anfægte eller indsnævre anmodningen;
+3. kun videregive det minimum af personoplysninger, loven kræver, dokumentere anmodningen og videregivelsen og oplyse Kunden om den, medmindre loven forbyder det.
+
+### B.19 Ansvar og skadesløsholdelse {#liability}
+
+**Begrænsning.** Hver part er ansvarlig for tab, der direkte skyldes partens overtrædelse af denne aftale. Ingen af parterne er ansvarlig for indirekte tab, følgeskader eller tab af data. Hver parts samlede ansvar efter denne aftale er begrænset som i [Vilkår & Betingelser](/da/vilkaar/#liability) §10 (de betalte gebyrer i de 12 måneder før kravet). Under et gratis Abonnement har LogicNodes, i det omfang loven tillader det, intet ansvar efter denne aftale. Disse begrænsninger og loftet gælder ikke, hvor loven forbyder dem, eller for tab forårsaget af forsæt eller grov uagtsomhed. Intet i denne aftale begrænser de registreredes rettigheder efter GDPR artikel 82.
+
+**Kundens skadesløsholdelse.** Kunden holder LogicNodes skadesløs for tredjeparters krav, tab og rimelige sagsomkostninger, herunder omkostninger ved tilsynsmyndigheders undersøgelser og registreredes krav efter GDPR artikel 82 rettet mod LogicNodes, i det omfang de skyldes:
+
+- a) Kundens instrukser, der er i strid med Databeskyttelseslovgivningen;
+- b) særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser (GDPR artikel 9 og 10), som Kunden eller Kundens personer har sendt i strid med [B.6](#sensitive-data); eller
+- c) Kundens tilsidesættelse af [B.4](#roles) (aftaler med sine Klienter), [B.6](#sensitive-data) (retsgrundlag og eventuel konsekvensanalyse), [B.9](#apps) (oplysning og samtykke for App-brugere) eller [Vilkår & Betingelser](/da/vilkaar/) §6.4 (optagelser).
+
+Holdes LogicNodes solidarisk ansvarlig efter GDPR artikel 82 for et sådant forhold, godtgør Kunden de beløb, LogicNodes har betalt til registrerede. Skadesløsholdelsen omfatter ikke bøder.
+
+### B.20 Varighed, ophør og fortsat gyldighed
+
+Denne aftale træder i kraft, når Kunden accepterer Vilkår & Betingelser, og ophører automatisk, når de ophører. Bestemmelse 10 i Del A gælder for suspension og ophævelse. Efter ophør gælder fortsat:
+
+- sikkerheden (bestemmelse 7.4 og [bilag III](#annex-iii)) og sletning og tilbagelevering (bestemmelse 10, punkt d), og [B.17](#deletion)), indtil data er slettet;
+- underretning om brud (bestemmelse 9 og [B.15](#breach-timetable)) for brud i aftalens løbetid;
+- ansvar og skadesløsholdelse ([B.19](#liability)) i den lovbestemte forældelsesfrist.
+
+### B.21 Lovvalg
+
+Denne aftale er underlagt dansk ret. GDPR og gældende national databeskyttelsesret gælder uanset dette.
+
+### B.22 Ændringer {#amendments}
+
+LogicNodes kan opdatere Del B og bilagene, herunder de afsnit om dataopbevaring, der indgår i [bilag II](#annex-ii), med mindst 14 dages skriftligt varsel pr. e-mail til workspace-admins og Faktureringskontakt. Ændringer af underdatabehandlerne følger bestemmelse 7.7 og [B.12](#sub-processor-terms). Fortsat brug efter varslets udløb udgør accept; en Kunde, der ikke accepterer en opdatering, kan når som helst lukke sit workspace ([Vilkår & Betingelser](/da/vilkaar/) §11.2). Ingen ændring kan ændre teksten i Del A, som parterne kun kan udfylde eller ajourføre i bilagene (bestemmelse 2, punkt a)), eller bringe Del B i strid med den.
+
+### B.23 Rangorden, ugyldighed og hele aftalen
+
+**Rangorden.** Denne aftale, herunder bilag I–IV, som er en integrerende del af bestemmelserne (bestemmelse 1, punkt d)), og de dele af andre sider, den indarbejder (underdatabehandlerlistens afsnit [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) i [B.5](#processing-modes) og opbevaringsperioderne i [bilag II](#annex-ii)), har forrang for Vilkår & Betingelser i databeskyttelsesspørgsmål. Teksten i denne aftale har forrang for en indarbejdet side. [Privatlivspolitikken](/da/privatlivspolitik/) dækker LogicNodes' behandling som dataansvarlig, ikke behandlingen efter denne aftale.
+
+**Ugyldighed.** Er en bestemmelse i Del B ugyldig eller ikke kan håndhæves, forbliver resten i kraft, og bestemmelsen erstattes af en gyldig bestemmelse, der opnår dens hensigt.
+
+**Hele aftalen.** Denne aftale udgør hele aftalen om databehandling mellem parterne.
 
 ---
 
-## 7. Dataopbevaring & Sletning
+## Bilag I – Liste over parter {#annex-i}
 
-### 7.1 Opbevaringsperioder
+**Dataansvarlig(e):**
 
-| Datatype | Opbevaring | Sletningsmetode |
-|-----------|-----------|-----------------|
-| Agent-kørsler, events | 1-90 dage (konfigurerbar af den Dataansvarlige) | Automatisk daglig oprydning |
-| Transskriptioner | 1-90 dage (konfigurerbar af den Dataansvarlige) | Automatisk daglig oprydning |
-| Agent-udførelseskontekst (checkpoints) | 1-90 dage (konfigurerbar af den Dataansvarlige) | Automatisk daglig oprydning |
-| Brugerkontodata | Indtil sletningsanmodning | Manuel eller initieret af den Dataansvarlige |
-| Identitetsgravstenspost (slettet bruger) | 5 år fra kontosletning | Automatisk efter 5 år |
-| Fakturaknyttede identitetsoplysninger | 5 år fra regnskabsårets afslutning (bogføringsloven §10) | Automatisk efter 5 år |
-| Revisionslogfiler | 5 år fra hændelsesdatoen | Automatisk efter 5 år |
+1. Navn: Kunden, som identificeret i sit workspace i Logi AI (virksomhedens navn og de oplysninger, der er angivet for workspacet og dets fakturering).  
+   Adresse: Kundens adresse som angivet for workspacet.  
+   Kontaktpersonens navn, stilling og kontaktoplysninger: Kundens workspace-admins og Faktureringskontakt.  
+   Undertegnelses- og tiltrædelsesdato: accept af [Vilkår & Betingelser](/da/vilkaar/), som gælder som underskrift, på datoen for accepten ([B.2](#acceptance)).
+2. Hvor Kunden har en organisation for en Klient, er Klienten dataansvarlig for personoplysningerne i den, og Kunden handler som Klientens databehandler over for LogicNodes ([B.4](#roles)).
 
-Backups er krypteret i hvile (AES-256).
+**Databehandler(e):**
 
-### 7.2 Ophør af Ydelse
+1. Navn: LogicNodes ApS, CVR DK45318362.  
+   Adresse: Sletvej 2D, 8310 Tranbjerg, Danmark.  
+   Kontaktpersonens navn, stilling og kontaktoplysninger: legal@logicnodes.ai; databeskyttelsesrådgiver: dpo@logicnodes.ai; praktiske anmodninger efter denne aftale (instrukser, sletning, eksporter, udtræk af revisionsloggen, en underskrevet kopi) til kontakt@logicnodes.ai.  
+   Undertegnelses- og tiltrædelsesdato: LogicNodes' tilbud om denne aftale sammen med Vilkår & Betingelser, på den dato, Kunden accepterer dem. En kopi underskrevet af LogicNodes kan fås efter anmodning ([B.2](#acceptance)).
 
-Ved opsigelse eller udløb af Vilkår & Betingelser skal LogicNodes (efter den Dataansvarliges valg):
+## Bilag II – Beskrivelse af behandlingen {#annex-ii}
 
-**Mulighed A: Sletning**
-- Slet alle Personoplysninger inden for 30 dage
-- Lever skriftlig bekræftelse på sletning, underskrevet af en autoriseret repræsentant
+**Kategorier af registrerede, hvis personoplysninger behandles**
 
-**Mulighed B: Returnering**
-- Eksportér alle Personoplysninger i JSON-format
-- Lever til den Dataansvarlige inden for 30 dage
-- Slet efter den Dataansvarlige bekræfter modtagelse
+- Kundens personer (workspace-medlemmer og -admins) og Klienternes personer, hvor Kunden har organisationer for Klienter.
+- Personer, hvis data indgår i Kundens indhold og forbundne tjenester (for eksempel Kundens egne kunder, leverandører, kontakter og medarbejdere).
+- Personer i optagelser.
+- App-brugere.
+- Afsendere af e-mail til agenter, modtagere af agenters e-mail og afsendere af webhook-kald.
+- Modparter i bankdata.
 
-**Undtagelse:** LogicNodes kan opbevare Personoplysninger i det omfang, som kræves af gældende lovgivning (f.eks. revisionslogfiler til overholdelse).
+**Kategorier af personoplysninger, der behandles**
 
-### 7.3 Den Dataansvarliges Sletning
+- Identitets-, konto- og adgangsoplysninger (e-mail, navn, billede, sprog, præferencer, login-identiteter, totrinsfaktorer, pladser, teams og adgange).
+- Samtaleindhold (beskeder, prompts, svar, værktøjskald og deres resultater, vedhæftninger, uploadede og hentede filer).
+- Optagelser og transskriptioner (med talere adskilt som "Taler 1", "Taler 2").
+- Hukommelse og viden (det, Logi husker om en person, agenters hukommelse, organisationens viden). De er Kundens indhold og bruges ikke til LogicNodes' egne formål, heller ikke til at udvikle platformen.
+- Data fra forbundne tjenester (e-mail, dokumenter, kalendere, kontakter, webshop-ordrer og -kunder og lignende).
+- Konto- og betalingsdata fra Bank Connect (kontonumre, posteringer, betalinger med beløb, dato og reference, modparters navne og konti, hvem der godkendte en betaling, bankens svar).
+- Agenters e-mails med vedhæftninger og webhook-kald.
+- Apps' data samt App-brugeres e-mailadresser og besøgsbeviser.
+- Enhedsdata (telefonmodel, OS-version) og push-token for telefonappen.
+- Alle andre personoplysninger, som Kundens personer lægger ind i Ydelserne.
 
-Den Dataansvarlige kan til enhver tid slette data via:
-- Platformens brugergrænseflade
-- Skriftlig anmodning til kontakt@logicnodes.ai
+**Følsomme oplysninger, der behandles (hvis relevant), og anvendte begrænsninger eller garantier**
 
-LogicNodes sletter øjeblikkeligt fra produktionsdatabasen (synkron CASCADE) og fjerner fra backups inden for 30 dage.
+Kunden kan lægge særlige kategorier af personoplysninger og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 9 og 10) ind i organisationer med EU-behandling ([B.6](#sensitive-data)). Begrænsninger og garantier:
 
-Revisionslogfiler er undtaget fra dette afsnit. De kan ikke slettes på anmodning fra den Dataansvarlige eller slutbruger.
+- **EU-behandling:** AI-modeller kører kun via EU-ruter ([B.5](#processing-modes)). Sådanne oplysninger må ikke sendes gennem udbydere eller funktioner, der kun er tilgængelige under standardbehandling, eller med e-mail via Logi AI.
+- **Medarbejderes adgang:** kun via Supportbesøg til de tilladte formål, hvert registreret; Kunden kan slå supportadgang fra ([B.11](#staff-access)).
+- **Sikkerhed:** foranstaltningerne i [bilag III](#annex-iii), herunder kryptering og adskillelse af organisationer.
+- **Ingen træning:** LogicNodes bruger ikke kundedata til at træne AI-modeller.
 
----
+**Behandlingens art**
 
-## 8. Revision & Overholdelse
+Hosting og opbevaring; login; kørsel af Logi, agenter, apps og triggers, herunder afsendelse af indhold til den anvendte AI-modeludbyder; transskription, oplæsning og websøgning (kun standardbehandling); agenters e-mail og webhooks; hentning af data fra og handlinger i tjenester og websteder, Kunden forbinder, herunder Bank Connect; adgang for eksterne AI-assistenter, som Kunden forbinder; forbindelse til Kundens egne databaser og netværk; hukommelse og viden; afsendelse af Pakkesager til skabere; support, sikkerhedskopiering, sikkerhed og sletning.
 
-### 8.1 Den Dataansvarliges Revisionsrettigheder
+**Formål, hvortil personoplysningerne behandles på vegne af den dataansvarlige**
 
-Den Dataansvarlige har ret til at revidere LogicNodes' overholdelse af denne DPA, underlagt:
+Levering af Logi AI efter Kundens dokumenterede instrukser ([B.7](#instructions)); forebyggelse af misbrug og platformens sikkerhed ([B.11](#staff-access)).
 
-**HYPPIGHED:** Én gang per kalenderår (eller flere hvis Databrud forekommer)
+**Behandlingens varighed**
 
-**Omfang:**
-- Sikkerhedsforanstaltninger (gennemgang af dokumentation)
-- Underdatabehandler-aftaler
-- Dataopbevaringspolitikker
-- Hændelsesrespons-procedurer
+Løbetiden for Vilkår & Betingelser samt opbevarings- og sletningsperioderne i [B.17](#deletion) og på siden om [dataopbevaring](/da/data-retention/#periods) (afsnit 2, 3 og 7), som indgår i dette bilag og kun ændres efter [B.22](#amendments).
 
-**Metode:**
-- **Primær:** Fjernrevision via gennemgang af dokumentation, sikkerhedsspørgeskema og Q&A
-- **Alternativ:** LogicNodes kan opfylde revisionsanmodninger ved at stille nylige tredjepartsvurderinger til rådighed (f.eks. SOC 2-rapport, sammenfatninger af penetrationstest under NDA)
-- **On-site:** Kun hvis fjernmetoder er utilstrækkelige med 60 dages forhåndsvarsel, i arbejdstiden, begrænset til rimelig varighed (1-2 arbejdsdage)
+**Ved behandling af (under)databehandlere angives også behandlingens genstand, art og varighed**
 
-**Fortrolighed:**
-Den Dataansvarlige accepterer at underskrive NDA og begrænse adgang til fortrolige oplysninger.
+[Bilag IV](#annex-iv) angiver genstanden for og arten af hver underdatabehandlers behandling. Hver underdatabehandler behandler kun personoplysninger, så længe LogicNodes har brug for det for at levere den del af Ydelserne, og højst i den varighed, der er angivet ovenfor.
 
-**Omkostninger:**
-- Første fjernrevision per år: Ingen gebyr
-- On-site revisioner: Rimelige omkostninger (aftales på forhånd)
-- Yderligere revisioner: Rimelige omkostninger (skal aftales)
+## Bilag III – Tekniske og organisatoriske foranstaltninger {#annex-iii}
 
-Revisioner må ikke forstyrre LogicNodes' drift urimeligt og må ikke kræve adgang til andre kunders data eller proprietære systemer, der er uden relation til den Dataansvarliges databehandling.
+Dette er de foranstaltninger, LogicNodes som minimum gennemfører efter bestemmelse 7.4. [Sikkerhedsarkitekturen](/da/sikkerhedsarkitektur/) giver flere detaljer; dette bilag er det bindende sammendrag.
 
-### 8.2 LogicNodes Certificeringer
+**1. Pseudonymisering og kryptering**
 
-LogicNodes vil opretholde industri-standard sikkerhedspraksis og levere dokumentation på rimelig anmodning:
-- SOC 2 Type II-rapport (når tilgængelig)
-- Penetrationstestrapporter (årligt, under NDA)
-- Underdatabehandler-sikkerhedsdokumentation (DPA'er, leverandørsikkerhedssider, tilgængelige certifikater)
-- Dokumentation for sikkerhedspolitikker og -procedurer
-- Svar på standard sikkerhedsspørgeskemaer (CAIQ, SIG, VSA)
+- Kryptering af lagrede data i database, hemmeligheder og filer, varetaget af hostingudbyderne; TLS for al trafik til og fra platformen.
+- Den natlige sikkerhedskopi af databasen krypteres, inden den forlader databaseværtens netværk.
+- Pseudonyme identifikatorer (tilfældige UUID'er); webhook-nøgler gemmes kun som hash.
+- Pakkesager indeholder maskeret indhold i stedet for rigtige værdier ([B.10](#package-issues)).
 
----
+**2. Fortrolighed, integritet, tilgængelighed og robusthed**
 
-## 9. Ansvar & Erstatning
+- Organisationer er logisk adskilt med PostgreSQL row-level security. Data krydser kun organisationer, hvor Kundens personer vælger det: en person kan have pladser i flere workspaces; workspace-admins har adgang til alle organisationer i deres workspace; en Pakkesag sender maskeret indhold til skaberen; en samtale kan læse en anden organisations pakkeindhold og kører så på LogicNodes' egen AI-konto.
+- Administreret database (Supabase, Frankfurt); backend-servere hos Hetzner (Nürnberg); en separat backupserver hos Hetzner (Helsinki).
+- Hastighedsbegrænsning, daglige forbrugsgrænser på offentlige app-indgange, inputvalidering og parameteriserede forespørgsler.
 
-### 9.1 Ansvarsbegrænsning
+**3. Genoprettelse af tilgængelighed efter en hændelse**
 
-Begge parter er ansvarlige for tab, der direkte skyldes overtrædelse af denne DPA. Ingen af parterne er ansvarlig for indirekte tab, følgeskader eller tab af data, medmindre tabet skyldes forsæt eller grov uagtsomhed. Disse begrænsninger gælder ikke, hvor lovgivningen forbyder dem, herunder ved overtrædelse af GDPR.
+- Natlige krypterede sikkerhedskopier af databasen og krypterede kopier af gemte filer på en Hetzner Storage Box i Helsinki samt Supabases daglige sikkerhedskopier, opbevaret som i [bilag II](#annex-ii).
+- Gendannelsestest køres regelmæssigt på backupserveren i en midlertidig database, som fjernes bagefter; den seneste blev bestået den 12. november 2026.
 
-### 9.2 Den Dataansvarliges Erstatningsforpligtelse
+**4. Afprøvning og vurdering af foranstaltningerne**
 
-Uanset §9.1 skal den Dataansvarlige skadesløsholde, forsvare og holde LogicNodes fri for ethvert krav, tab, bøder, sanktioner og rimelige sagsomkostninger opstået som følge af den Dataansvarliges manglende overholdelse af sine forpligtelser i henhold til §2.3, herunder Tilsynsmyndigheders undersøgelser eller håndhævelsesforanstaltninger og krav fra Registrerede i henhold til GDPR artikel 82 rettet mod LogicNodes. Hvor LogicNodes holdes solidarisk ansvarlig i henhold til GDPR artikel 82 i forbindelse med Personoplysninger introduceret af den Dataansvarlige i strid med §2.3, skal den Dataansvarlige godtgøre LogicNodes for ethvert beløb betalt til Registrerede eller myndigheder.
+- Penetrationstest: endnu ingen gennemført; den første er planlagt til 1. kvartal 2027, derefter årligt.
+- Automatiseret sårbarhedsscanning (GitHub Dependabot).
+- Regelmæssige gennemgange af revisionslogge og underdatabehandlere; årlige sikkerhedsvurderinger.
 
-## 10. Periode & Opsigelse
+**5. Brugeridentifikation og -godkendelse**
 
-### 10.1 Periode
+- Login med e-mail og adgangskode, Google eller Microsoft samt Log ind med Apple i telefonappen; valgfrit totrinslogin (TOTP); kortlivede signerede tokens; sessioner udløber efter 30 dage uden brug.
+- Eksterne brugere af apps logger ind med en engangskode pr. e-mail; anonyme besøgende i apps har et besøgsbevis, der gælder i 90 dage.
+- Pladser i workspaces og adgangene Kan bruge eller Kan redigere til en organisation eller en enkelt ting, givet til personer, teams eller alle i organisationen, som kontrolleres igen ved hver skrivning.
 
-Denne DPA træder i kraft fra Ikrafttrædelsesdatoen og gælder, indtil den opsiges af en af parterne i overensstemmelse med afsnit 10.2.
+**6. Beskyttelse af data under overførsel**
 
-### 10.2 Opsigelse
+- TLS som i punkt 1. Bank Connect-beskeder signeres desuden (WS-Security) og krypteres (AES-256, RSA-OAEP) mellem LogicNodes og banken.
 
-Denne DPA ophører automatisk ved opsigelse af Vilkår & Betingelser.
+**7. Beskyttelse af data under lagring**
 
-### 10.3 Overlevelse
+- Kryptering af lagrede data; hemmeligheder i Supabase Vault, hvor værdier fra udveksling af adgangsoplysninger, såsom Bank Connect-nøgler, krypteres yderligere; skrivning af hemmeligheder revisionslogges.
+- Bank Connect: en 2048-bit RSA-signeringsnøgle, genereret af LogicNodes pr. bankaftale ved aktivering, som kun bruges til at signere Kundens forespørgsler og betalinger til Kundens egen bank og slettes 30 dage efter, at forbindelsen er afbrudt. LogicNodes kan ikke tilbagekalde certifikatet hos banken; Kunden beder sin bank om at spærre aftalen.
 
-Følgende afsnit overlever opsigelse:
-- Afsnit 4.2 (Sikkerhedsforanstaltninger) - indtil data slettes
-- Afsnit 4.4 (Underretning om Databrud) - for brud forekommet under perioden
-- Afsnit 7 (Dataopbevaring & Sletning) - indtil data slettes
-- Afsnit 9 (Ansvar & Erstatning) - i 2 år efter opsigelse
+**8. Fysisk sikkerhed**
 
----
+- Ingen egne servere. Fysisk sikkerhed varetages af hostingudbyderne: Supabase på AWS (ISO 27001, SOC 2), Hetzner (ISO/IEC 27001) og Vercel.
 
-## 11. Generelle Bestemmelser
+**9. Logning af hændelser**
 
-### 11.1 Lovvalg
+- Revisionslogge over ændringer i organisationer og workspaces, skrivning af hemmeligheder, sletning af konti, organisationer og workspaces, alle medarbejderhandlinger (hver knyttet til en ansvarlig medarbejder) samt Supportbesøg, og hvad der blev åbnet under dem.
+- Revisionsregistreringer er LogicNodes' egne registreringer som dataansvarlig ([B.4](#roles)), opbevares som på [siden om opbevaring af data](/da/data-retention/#audit-log) og ændres eller slettes ikke før udgangen af deres periode.
+- Kunden kan få revisionslogge for sine egne organisationer efter anmodning til kontakt@logicnodes.ai i et læsbart format inden for 5 arbejdsdage.
+- Driftslogge som på [siden om opbevaring af data](/da/data-retention/#logs); overvågning med automatiske alarmer.
 
-Denne DPA er underlagt dansk ret. For GDPR-overholdelse gælder EU-databeskyttelseslovgivning i det omfang, som kræves af GDPR artikel 28(3)(a). I tilfælde af konflikt mellem denne DPA og SCC'erne vedrørende overførsler af personoplysninger har SCC'erne forrang.
+**10. Ledelse og organisatoriske foranstaltninger**
 
-### 11.2 Ændringer
+- Medarbejdere, der behandler personoplysninger, er underlagt fortrolighed, gennemfører obligatorisk sikkerheds- og GDPR-træning, inden adgang gives, og sikkerhedsbevidsthedstræning årligt, og har kun de rettigheder, deres rolle kræver.
+- Stærk godkendelse for produktionsadgang (MFA, hvor det understøttes); kun personlige servernøgler, intet login med adgangskode; nyligt bekræftet totrinslogin for følsomme handlinger i personaleværktøjerne.
+- Adgang tilbagekaldes hurtigst muligt ved ophør af ansættelses- eller konsulentaftale.
+- Medarbejderes adgang til kundedata kun via Supportbesøg ([B.11](#staff-access)).
+- Hændelsesresponsplan; 24-timers svartid for kritiske problemer; eskalering til den tekniske ledelse; meddelelser til Kunden som i [B.15](#breach-timetable).
 
-LogicNodes kan opdatere denne DPA ved at give mindst 7 dages skriftligt varsel til den Dataansvarlige. Den Dataansvarlige kan inden varselets udløb vælge at opsige denne DPA med virkning fra varselets udløb. Fortsætter den Dataansvarlige brugen af Ydelserne efter varselets udløb, anses den opdaterede DPA for accepteret.
+**11. Certificering og sikring**
 
-### 11.3 Adskillelse
+- SOC 2 Type II og ISO 27001: planlagt; LogicNodes er endnu ikke certificeret.
+- Dokumentation til revisioner som i [B.16](#audits).
 
-Hvis nogen bestemmelse i denne DPA er ugyldig eller ikke kan håndhæves, forbliver de resterende bestemmelser i fuld kraft og virkning. Den ugyldige bestemmelse skal erstattes af en gyldig bestemmelse, der opnår den oprindelige hensigt.
+**12. Dataminimering, begrænset opbevaring, dataportabilitet og sletning**
 
-### 11.4 Hele Aftalen
+- Opbevaring, sletning og tilbagelevering som i [bilag II](#annex-ii) og [B.17](#deletion); ingen træning på kundedata; formålsbegrænsning er indbygget i designet.
 
-Denne DPA udgør hele aftalen om databehandling mellem parterne.
+**13. Bistand til den dataansvarlige (bestemmelse 8 og 9)**
 
-### 11.5 Rangorden
+LogicNodes bistår uden unødig forsinkelse og besvarer anmodninger inden for 5 arbejdsdage ([B.14](#assistance-terms)). En anmodning, som en registreret retter direkte til LogicNodes, sendes videre til Kunden (bestemmelse 8, punkt a)).
 
-I tilfælde af konflikt:
-1. Denne DPA (for databeskyttelsesmæssige spørgsmål)
-2. Privatlivspolitik (for slutbrugeres datarettigheder)
+- **Indsigt og dataportabilitet (artikel 15 og 20):** hver person kan selv eksportere alt om sig selv som en ZIP-fil (JSON, Markdown og selve filerne); en organisations data eksporteres efter Kundens anmodning ([B.17](#deletion)).
+- **Berigtigelse og sletning (artikel 16 og 17):** i platformen, herunder det, Logi husker om en person, eller efter anmodning til kontakt@logicnodes.ai ([B.17](#deletion)).
+- **Begrænsning (artikel 18):** Kunden kan fjerne en persons adgang; LogicNodes bistår med øvrige begrænsninger efter anmodning.
+- **Indsigelse (artikel 21):** Kunden vurderer indsigelsen og instruerer LogicNodes; er den berettiget, slettes data.
+- **Bistand ved brud:** elementerne i [B.15](#breach-timetable), som indgår i dette bilag for så vidt angår bestemmelse 9.2.
 
----
+## Bilag IV – Liste over underdatabehandlere {#annex-iv}
 
-## 12. Underskrifter
+Kunden har givet tilladelse til følgende underdatabehandlere (bestemmelse 7.7, punkt a), alternativ 2). Den løbende [underdatabehandlerliste](/da/underbehandlere/) angiver hver enkelts personoplysninger og kontaktoplysninger, og [hvor hver funktion behandles](/da/underbehandlere/#where-processing-happens); dette bilag, som opdateret efter bestemmelse 7.7 og [B.12](#sub-processor-terms), har forrang. Overførselsgrundlag ([B.13](#transfer-terms)): "SCC" er afgørelse (EU) 2021/914, modul 3; "DPF" er EU-US Data Privacy Framework.
 
-**Dataansvarlig:**
+**Bruges under begge indstillinger**
 
-Underskrift: _______________________________  
-Navn: [DEN DATAANSVARLIGES AUTORISEREDE UNDERSKRIVER]  
-Titel: _______________________________  
-Dato: _______________________________  
+| Underdatabehandler | Formål | Placering | Overførsel |
+|---|---|---|---|
+| Supabase Inc. | Database, login og fillager | Frankfurt, Tyskland; amerikanskejet | SCC |
+| Vercel Inc. | Webhosting og analyse | Frankfurt, Tyskland, og globalt edge-netværk; amerikanskejet | DPF |
+| Hetzner Online GmbH | Servere og sikkerhedskopier | Tyskland og Finland | Ingen (EU) |
+| Mailgun Technologies, Inc. (Sinch AB) | Afsendelse og modtagelse af e-mail | EU (Belgien); support fra USA | DPF |
+| Google Cloud EMEA Limited (Vertex AI) | AI-modeller (Claude, drevet af Google; Anthropic modtager ingen data) | EU | Ingen (aftalepart i EØS); Googles videreoverførsler efter DPF |
+| Mistral AI SAS | AI-modeller (Mistral) | Frankrig | Ingen (EU) |
+| Apple Inc. | Push-beskeder (kun push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem) | USA | Ingen (Apple tilbyder intet) |
+| Google LLC (Firebase Cloud Messaging) | Push-beskeder (som for Apple) | USA | DPF |
 
-**LogicNodes ApS (Databehandler):**
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| Microsoft Ireland Operations Limited (Azure OpenAI Service) | AI-modeller (OpenAI) | EU | Ingen ved normal brug; fjernadgang efter DPF |
+-->
 
-Underskrift: _______________________________  
-Navn: [LOGICNODES AUTORISERET UNDERSKRIVER]  
-Titel: _______________________________  
-Dato: _______________________________  
+**Kun tilgængelige under standardbehandling**
 
----
+| Underdatabehandler | Formål | Placering | Overførsel |
+|---|---|---|---|
+| Anthropic Ireland, Limited (modtager Anthropic, PBC) | AI-modeller (Claude) | USA (global routing) | Ingen (aftalepart i EØS); Anthropics videreoverførsel efter SCC |
+| OpenAI Ireland Ltd (modtager OpenAI OpCo, LLC) | AI-modeller | USA | Ingen (aftalepart i EØS); videreoverførsel efter SCC |
+| Google Cloud EMEA Limited (Gemini API; modtager Google LLC) | AI-modeller (Gemini) | USA og andre lande | DPF |
+| SpaceX Super Intelligence LLC (xAI) | AI-modeller (Grok), nul-datalagring | USA (ingen garanti for behandlingsregion) | SCC |
+| Brave Software, Inc. | Websøgning (forespørgsler, som AI'en skriver ud fra samtaler, opbevares i op til 90 dage) | USA | SCC, som efter Braves oplysninger ikke omfatter søgeforespørgsler |
+| Eleven Labs Inc. | Transskription, diktering og oplæsning | USA | DPF |
 
-## Appendiks A: Standardkontraktbestemmelser (SCC'er)
-
-**EU-Kommissionens afgørelse 2021/914 — Modul 2 (Dataansvarlig til databehandler)**
-
-Fuld tekst tilgængelig på: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
-
-**Part-detaljer:**
-
-**Dataeksportør (Dataansvarlig):**
-- Navn: [DEN DATAANSVARLIGES NAVN]  
-- Adresse: [DEN DATAANSVARLIGES ADRESSE]  
-- Kontakt: [DEN DATAANSVARLIGES SIKKERHEDSKONTAKT]  
-- Rolle: Dataansvarlig (Controller)
-- Aktiviteter: Anvender LogicNodes' AI-agentplatform til behandling af egne slutbrugeres data
-
-**Dataimportør (Databehandler):**
-- Navn: LogicNodes ApS
-- Adresse: Sletvej 2D, 8310 Tranbjerg, Danmark
-- CVR: DK45318362
-- Kontakt: legal@logicnodes.ai  
-- Rolle: Databehandler (Processor)
-- Aktiviteter: Leverer indlejrbar AI-agentautomatiseringsplatform (Logi AI)
-
-**Kompetent Tilsynsmyndighed:**
-[den Dataansvarliges lokale databeskyttelsesmyndighed, f.eks. Datatilsynet for Danmark]
-
-
-**Klausul 9 (Brug af Underdatabehandlere):**
-- Generel autorisation givet (Afsnit 5.1)
-- 7-dages varsel for nye Underdatabehandlere (Afsnit 5.3)
-
-**Klausul 13 (Tilsyn):**
-Tilsynsmyndighed: Den kompetente tilsynsmyndighed i det land, hvor den Dataansvarlige er etableret
-
-**Klausul 17 (Lovvalg):**
-Lovgivningen i det EU-medlemsland, hvor Dataeksportør er etableret
-
-**Klausul 18 (Valg af Forum):**
-Domstole i det EU-medlemsland, hvor Dataeksportør er etableret
-
-**UK-tillæg:**
-Hvor det er påkrævet, udgør UK-tillægget til SCC'erne (version udstedt af ICO) en del af denne DPA.
-
-**Schweizisk tillæg:**
-For schweiziske FADP-overførsler skal henvisninger i SCC'erne til GDPR og EU-lovgivning læses som henvisninger til FADP og schweizisk lovgivning.
-
----
-
-## Appendiks B: Tekniske og Organisatoriske Foranstaltninger
-
-**Sikkerhedsforanstaltninger Implementeret af LogicNodes:**
-
-### 1. Adgangskontrol
-
-**Fysisk Adgang:**
-- Ikke relevant (cloud-baseret infrastruktur, ingen on-premise servere)
-- Supabase/AWS administrerer fysisk datacenter-sikkerhed (ISO 27001, SOC 2)
-
-**Systemadgang:**
-- Stærk godkendelse kræves for produktionsadgang (MFA aktiveret, hvor understøttet)
-- Nøglebaseret autentificering (adgangskode-baseret login deaktiveret)
-- Mindst-privilegium-adgangsprincip (rollebaseret)
-- Adgang begrænset til et lille antal autoriserede medarbejdere, der har underskrevet en NDA og gennemført obligatorisk sikkerheds- og personoplysnings/GDPR-træning
-- Al produktionsadgang logget til revisionsformål
-
-**Dataadgang:**
-- Row-Level Security (RLS)-politikker håndhæver multi-tenant-isolation
-- JWT-baseret autentificering (RS256, 1-times udløb)
-- API-nøgle-autentificering (bcrypt-hashing, vis-én-gang)
-- Service role-adgang logget til revisionslogfiler
-
-### 2. Transmissionskontrol
-
-**Kryptering under Transmission:**
-- TLS 1.2+ for al API-kommunikation
-- HTTPS-håndhævelse (HTTP omdirigerer til HTTPS)
-- HSTS-headers (forhindrer nedrustningsangreb)
-
-**API-sikkerhed:**
-- Hastighedsbegrænsning på autentificeringsendpoints
-- Input-validering og parameteriserede forespørgsler
-- SQL-injektionsforebyggelse (kun parameteriserede forespørgsler)
-
-### 3. Opbevaringskontrol
-
-**Kryptering i Hvile:**
-- Database-kryptering (Supabase standard, AES-256)
-- Hemmeligheder-kryptering (krypteret vault-opbevaring)
-- Storage bucket-kryptering (AWS S3, AES-256)
-- Nøglehåndtering: AWS KMS-administrerede nøgler, automatisk rotation mindst årligt
-- Nøgleadgang: Begrænset til tjenesterolle, alle dekrypteringsoperationer revisionslogges
-
-**Backup-sikkerhed:**
-- Automatiserede daglige backups (Supabase)
-- Backups krypteret i hvile
-- 30-dages backup-opbevaring
-
-### 4. Brugerkontrol
-
-**Bruger-autentificering:**
-- Skygge-brugere (ingen adgangskode-deling med LogicNodes)
-- JWT-validering (den Dataansvarliges signeringsnøgle)
-- Session-administration (1-times udløb, refresh tokens)
-
-**Autorisation:**
-- Rollebaseret adgangskontrol (admin, medlem, viewer)
-- Tilladelsessystem (runs:read, runs:create osv.)
-- Organisations-scoping (brugere får kun adgang til egen org-data)
-
-### 5. Dataadskillelse
-
-**Multi-Tenancy:**
-- Database RLS-politikker (håndhæver organization_id scoping)
-- Applikationslags-validering (cross-tenant adgang forhindres by design)
-- JWT custom claims (org_id indlejret i session)
-
-**Testdækning:**
-- Forebyggelse af adgang på tværs af organisationer tests
-- Automatiserede sikkerhedsregressionstests
-
-### 6. Pseudonymisering
-
-**Skygge-brugere:**
-- Syntetiske e-mail-adresser (syntetiske, ikke-routable e-mailadresser genereret ud fra bruger- og partneridentifikatorer)
-- Ingen PII i bruger-ID'er (UUID'er)
-
-**Revisionslogfiler:**
-- Bruger-ID'er i stedet for navne/e-mails
-- IP-adresser håndteres i overensstemmelse med sikkerhedsovervågning og juridiske krav
-
-### 7. Tilgængelighed & Modstandsdygtighed
-
-**Infrastruktur:**
-- Multi-AZ-deployment (AWS eu-central-1, via Supabase)
-- Automatiseret failover (Supabase-administreret)
-- Høj tilgængelighed via Supabase/AWS
-
-**Katastrofegendannelse:**
-- Daglige automatiserede backups
-- Genopretnings-tid og -punkt mål designet til at opfylde forretningskontinuitetskrav
-
-### 8. Hændelsesstyring
-
-**Detektion:**
-- Realtidsovervågning (fejlet auth, usædvanlige mønstre)
-- Automatiserede alarmer
-
-**Respons:**
-- Hændelsesresponsplan (dokumenterede procedurer)
-- 24-timers svartid (kritiske problemer)
-- Post-hændelsesrapporter (inden for 5 arbejdsdage)
-
-**Eskalering:**
-- Teknisk team-notifikation (kritiske problemer)
-- CTO/teknisk ledelse-tilsyn
-- kommunikation med den Dataansvarlige via sikkerhedskontakt (kontakt@logicnodes.ai)
-
-### 9. Dataportabilitet & Sletning
-
-**Eksport:**
-- Agent-kørselseksport-API (JSON-format)
-- Struktureret, maskinlæsbare data
-- Svartid: Inden for 30 dage
-
-**Sletning:**
-- Kaskaderende sletninger (foreign key constraints)
-- Automatisk storage-oprydning (triggers)
-- Sletningstidslinje: Øjeblikkeligt (produktion), 30 dage (backups)
-
-### 10. Logning & Overvågning
-
-**Revisionslogfiler:**
-- Alle autentificeringshændelser logget
-- Hemmeligheder-operationer logget (automatisk trigger)
-- Admin-operationer logget (org/bruger-sletning)
-- Alle handlinger i det interne administrationssystem logget og knyttet til et ansvarligt personalmedlem
-- Kontosupportadgangshændelser logget
-
-**Sikkerhedsovervågning:**
-- Sporing af fejlet autentificering
-- API-nøgle-brugsovervågning
-- Løbende forbedring af anomalidetektion
-
----
-
-### 11. Teknisk Supportadgang
-
-Databehandleren kan tilgå Dataansvarligens organisationsdata og, hvor det er strengt nødvendigt for at levere support eller fejlundersøgelse, tilgå individuelle agentkørsler og Brugerkontodata. Tilladte formål omfatter:
-
-- **Supportlevering** — løsning af problemer rejst af den Dataansvarlige eller slutbrugere;
-- **Fejlundersøgelse** — hvor LogicNodes konstaterer eller identificerer utilsigtet platformsadfærd, kan LogicNodes inspicere de relevante agentkørsel(er) udelukkende med henblik på at identificere årsagen og løse platformsproblemet. Adgang er begrænset til data, der er nødvendige for at reproducere eller diagnosticere fejlen.
-
-Databehandleren skal:
-
-(a) Begrænse sådan adgang til et lille antal medarbejdere, der har underskrevet en NDA og gennemført obligatorisk sikkerheds- og personoplysnings/GDPR-træning;
-
-(b) Sikre, at alle adgangshandlinger er knyttet til et ansvarligt personalmedlem og er revisionslogget;
-
-(c) Opbevare adgangslogfiler i overensstemmelse med den formålsbestemte opbevaringsplan i §7.1 og App. B §12 (sikkerhedshændelseslogfiler: 5 år; identitetsgravstenspost: 5 år);
-
-(d) Hvor Databehandleren initierer adgang uden en forudgående supportanmodning fra Dataansvarlig (f.eks. som reaktion på en automatisk fejlalarm), underrette Dataansvarligens udpegede kontaktperson inden for 48 timer;
-
-### 12. Personoplysninger i Revisionslogfiler ved Brugersletning
-
-LogicNodes opbevarer revisionslogfiler i **5 år** fra datoen for den loggede hændelse. Revisionslogfiler opbevares uanset om den relevante brugerkonto efterfølgende er slettet.
-
-Den Dataansvarlige kan tilgå revisionslogfiler for sin egen organisation via platformen eller ved at kontakte kontakt@logicnodes.ai. Data leveres i et læsbart format. Anmodninger behandles inden for 5 arbejdsdage.
-
-Revisionslogfiler kan ikke slettes på anmodning fra den Dataansvarlige eller slutbruger. De slettes permanent ved udløbet af 5-årsperioden.
-
-Retsgrundlag: GDPR art. 6, stk. 1, litra f og art. 17, stk. 3, litra e, sammenholdt med bogføringsloven §10 og straffeloven §93.
-
-## Appendiks C: Underdatabehandler-liste
-
-**Autoritativ Liste:** https://legal.logicnodes.ai/da/underbehandlere
-
-**Resumé:**
-
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
-
-**LLM-udbydere:** Som standard leverer LogicNodes API-nøgler til LLM-tjenester. Den Dataansvarlige kan valgfrit levere deres egne API-nøgler, i hvilket tilfælde LLM-udbyderen bliver den Dataansvarliges direkte databehandler (ikke LogicNodes' underdatabehandler).
-
-**Underdatabehandleres underdatabehandlere:** Hver underdatabehandler kan engagere egne underdatabehandlere (f.eks. benytter Supabase AWS; Vercel benytter AWS/Google Cloud). Disse er dækket af de respektive leverandørers DPA'er.
-
-**Senest Opdateret:** 21. april 2026
-
-**Ændringer:**
-Den Dataansvarlige underrettes 7 dage før eventuelle ændringer til denne liste (ny Underdatabehandler, væsentlig ændring af eksisterende).
-
-Den autoritative underdatabehandler-liste vedligeholdes på https://legal.logicnodes.ai/da/underbehandlere.
+Kun de tjenester, der står her, er LogicNodes' underdatabehandlere ([B.12](#sub-processor-terms)).
 
 ---
 
@@ -779,16 +668,10 @@ Den autoritative underdatabehandler-liste vedligeholdes på https://legal.logicn
 
 | Dato | Afsnit |
 |---|---|
-| 2026-12-01 (gældende fra 2026-12-08) | §2.4 |
-| 2026-10-15 | §2.4; §6.1 |
-| 2026-07-07 | §2.3; §3.3; §4.1; §4.2; §7.1; §7.3; §9.3; App. B §1; App. B §10; App. B §11; App. B §12 |
-| 2026-04-21 | Første offentliggørelse |
+| 2026-12-07 | Fuld omskrivning; omstruktureret. |
 
 ---
-
 
 LogicNodes ApS  
 Sletvej 2D, 8310 Tranbjerg, Danmark  
 CVR: DK45318362
-
-Denne Databehandleraftale er fortrolig og beregnet til underskrivelse af den Dataansvarlige. Offentlig distribution er ikke tilladt.

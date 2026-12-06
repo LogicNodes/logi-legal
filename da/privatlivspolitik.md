@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privatlivspolitik
-last_updated: 2026-12-01
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/privacy-policy/
 ---
@@ -12,220 +12,165 @@ lang_equivalent: /en/privacy-policy/
 
 ---
 
-## 1. Introduktion
+## 1. Hvem vi er {#controller}
 
-LogicNodes ("vi," "vores," eller "os") er forpligtet til at beskytte dit privatliv. Denne privatlivspolitik forklarer vores praksis vedrørende indsamling, brug og videregivelse af oplysninger, når du bruger vores tjenester.
+LogicNodes ApS ("LogicNodes", "vi", "os") leverer **Logi AI**, en platform, hvor virksomheder arbejder med Logi, AI-assistenten, og med deres egne agenter, apps og integrationer. Denne politik forklarer, hvordan vi indsamler, bruger og deler personoplysninger, når du bruger Logi AI: webappen på app.logicnodes.ai, telefonappen og de apps, Kunder bygger på platformen. Den indeholder de oplysninger, der kræves efter databeskyttelsesforordningens (GDPR) artikel 13 og 14.
 
-**Vores forpligtelse til privatlivets fred:** Vi tror på minimal dataindsamling. Vi indsamler kun det, der er absolut nødvendigt for at levere vores tjenester, og vi opbevarer data i kortest mulig periode.
+**Dataansvarlig:** LogicNodes ApS, Sletvej 2D, 8310 Tranbjerg, Danmark, CVR DK45318362, legal@logicnodes.ai. **Databeskyttelsesrådgiver (DPO):** dpo@logicnodes.ai.
+
+Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er Datatilsynet ([afsnit 11](#complaint)). For personer i Storbritannien betyder "GDPR" UK GDPR sammen med Data Protection Act 2018; i Schweiz den reviderede forbundslov om databeskyttelse (FADP), som gælder fra 1. september 2023.
+
+**Hvem har ansvaret for hvad.** LogicNodes er **dataansvarlig** for de oplysninger, vi har brug for til at drive din konto og vores virksomhed; denne politik handler primært om dem. For indhold, som en **Kunde** (den virksomhed, der har et workspace og har accepteret vores [vilkår](/da/vilkaar/)) lægger i Logi AI, er Kunden dataansvarlig, og vi er Kundens databehandler ([afsnit 6](#customer-data)).
 
 ## 2. Oplysninger vi indsamler
 
-### 2.1 Autentificeringsoplysninger
+[Afsnit 3](#legal-bases) viser de oplysninger, vi har som dataansvarlig, hvorfor, på hvilket grundlag og hvor længe. Adgangskoder opbevares hashet af Supabase Auth; vi ser dem aldrig i klartekst. Dit profilbillede er et, du uploader, eller et, der kopieres fra dit Google- eller Microsoft-login. Ved Log ind med Apple gemmer vi et token i vores krypterede boks, så vi kan tilbagekalde det hos Apple, når du sletter din konto. Totrinslogin bruger en godkendelsesapp (TOTP). Kort indtastes hos Stripe; vi gemmer ikke kortnumre.
 
-For at give dig adgang til vores tjenester indsamler vi kun følgende oplysninger, der er nødvendige for kontoautentificering:
+### 2.1 Telefonappen
 
-- **E-mailadresse** - Bruges som dit unikke ID og til kontorelateret kommunikation
-- **Adgangskode** - Opbevares sikkert via Supabase Auth (vores underdatabehandler) ved hjælp af industristandard kryptering. Indlejrede brugere autentificeres via partner-signerede JWT'er og har ingen adgangskode hos LogicNodes.
-- **Autentificeringstokens** - Midlertidige sessionstokens for at holde dig logget ind
+- **Login** - som i webappen samt Log ind med Apple.
+- **Biometrisk oplåsning** - en genvej ved siden af e-mail og adgangskode: slår du det til, gemmes din e-mail og adgangskode på telefonen, kan kun læses, når dit fingeraftryk eller ansigt er genkendt, og bruges kun til at logge dig ind. Fejler den biometriske kontrol, eller er du logget ud, logger du ind med e-mail og adgangskode.
+- **Optagelse** - appen kan optage og uploade i baggrunden. Optagelser er Kundens indhold ([afsnit 6](#customer-data)).
+- **Din telefon** - push-token, telefonmodel, styresystem og appversion, registreret, når du tillader beskeder.
+- **Push-notifikationer** - sendes via Apple (APNs) eller Google (Firebase Cloud Messaging) i USA, som kun modtager push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem ([listen over underdatabehandlere](/da/underbehandlere/#eu-processing)).
+- **Skrifttyper** - følger med appen og hentes ikke fra Google.
 
-### 2.2 Oplysninger vi IKKE indsamler
+### 2.2 Cookies, og hvad vi ikke indsamler
 
-I modsætning til mange tjenester indsamler vi ikke:
+Logi AI sætter kun førstepartscookies: Supabase-login-cookies (`sb-*`) og nogle få af sine egne (sprog, tema, tidszone, seneste organisationer og samtykke fra en Microsoft-administrator). Hver enkelt, og hvad appen gemmer i din browsers lager, står i vores [cookiepolitik](/da/cookie-notice/).
 
-- Personhenførbare oplysninger ud over din e-mailadresse
-- Adfærdssporingsdata
-- Analyser eller brugsmønstre til marketingformål
-- Tredjeparts cookies eller sporingspixels
-- Enhedsfingeraftryksdata
-- Placeringsdata
+Vi indsamler ikke data til annoncering eller sporing, analyser til marketing, tredjepartscookies eller pixels, enhedsfingeraftryk eller præcis placering. Din browsers tidszone gemmes kun i en cookie på din enhed; vi gemmer dog IP-adresser i vores logge.
 
-### 2.3 Cookies og lokal lagring
+## 3. Formål og retsgrundlag {#legal-bases}
 
-Platformen (app.logicnodes.ai) anvender udelukkende strengt nødvendige cookies for at opretholde din godkendte session. Der er tale om sessionscookies sat af Supabase Authentication (`sb-*`), som er HTTP-only, Secure og SameSite. De udløber, når du logger ud, eller når dit sessionstoken udløber. Applikationen sætter ingen tredjeparts cookies. For en fuldstændig beskrivelse af alle cookies og vores analysestilgang henvises til vores [Cookiemeddelelse](/da/cookie-notice/).
+Vi bruger oplysningerne til at logge dig ind, drive Logi AI, tilpasse Logis svar, fakturere workspacet, beskytte konti og forebygge misbrug, hjælpe Kunder, sende nødvendige beskeder (tjenesteopdateringer, sikkerhedsadvarsler, svar; aldrig markedsføring) og opfylde retlige forpligtelser.
 
-## 3. Hvordan vi bruger dine oplysninger
+| Hvad vi gør | Oplysninger | Retsgrundlag | Opbevares |
+|---|---|---|---|
+| Konto, præferencer, adgang og telefon | E-mail, navn, billede, hashet adgangskode, login-identitet (Google, Microsoft, Apple), totrinsfaktor, sessionstokens; præferencer (sprog, tema, notifikationer); pladser, adgang, teams, brugsniveau, invitationer; sete guider, belønningsopgaver, credits; push-token, telefonmodel, styresystem, appversion | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor) | Til kontoen slettes. Sessioner: 30 dage uden brug. Adgang: til du forlader workspacet. Invitationer: 7 dage efter accept eller udløb. Telefonoplysninger: 270 dage efter sidst set |
+| Fakturering via Stripe | Faktureringskontakt, workspacets og virksomhedens navn, adresse, momsnummer, abonnement, forbrug, fakturaer; kortoplysninger (indtastet hos Stripe) | Kontrakt, art. 6, stk. 1, litra b, eller legitime interesser, art. 6, stk. 1, litra f (se nedenfor); retlig forpligtelse, art. 6, stk. 1, litra c (bogføringslovens § 12, stk. 1) | Faktureringsperioder og forbrug: 5 år fra regnskabsårets udgang. Creditposteringer og Stripe-hændelser: 13 måneder. Stripe: egne vilkår ([afsnit 5](#recipients)) |
+| Sanktionsscreening ([vilkårene §3.5](/da/vilkaar/#sanctions)) | Navnene på workspacet og dets organisationer; navn, land og skatte-ID i faktureringsoplysningerne | Retlig forpligtelse, art. 6, stk. 1, litra c (forordning (EU) nr. 269/2014 og 833/2014) | Kundeforholdet og derefter 5 år |
+| Supportbesøg og medarbejderes adgang | Medarbejderens identitet, hvem eller hvad der blev besøgt, begrundelse, åbnede samtaler, foretagne ændringer, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (support, platformsintegritet) | Revisionsregistreringer 5 år; listen under Indstillinger → Support 3 år; medarbejderes visninger 1 år |
+| Revisionslogge | Bruger-ID, IP-adresse, browser, hændelse, hvad den vedrører; for en slettet konto eller en fjernet person deres e-mail og navn | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 eller 5 år ([opbevaring af data, afsnit 6.1](/da/data-retention/#audit-log)) |
+| Registrering af en slettet konto | E-mail, navn, hvordan og af hvem den blev slettet | Legitime interesser, art. 6, stk. 1, litra f (svindel, retskrav); sletning begrænset af art. 17, stk. 3, litra e | 1 år |
+| Loginlog | Login- og kontohændelser, IP-adresse | Legitime interesser, art. 6, stk. 1, litra f (sikkerhed) | Med din konto; højst 3 år |
+| Serverlogge | Bruger-ID'er; e-mailadresser i nogle poster (sletning af konti, ændringer af organisationer, invitationer); IP-adresser for afviste eller fejlede forespørgsler | Legitime interesser, art. 6, stk. 1, litra f (drift og sikring af tjenesten) | Højst 3 år; en størrelsesgrænse kan overskrive de ældste poster tidligere |
+| Supportanmodninger og henvendelser | Kontaktoplysninger, anmodningen, beskeder, korrespondance | Legitime interesser, art. 6, stk. 1, litra f (at svare dig, dokumentere hvad der blev aftalt) | Supportanmodninger: 3 år efter lukning ([Dataopbevaring](/da/data-retention/#periods)); anden korrespondance: dens varighed plus en rimelig periode |
+| Samlet brugsstatistik | Platformens metadata (såsom registreringer af kald til AI-modeller, uden indhold) og Vercel Analytics | Legitime interesser, art. 6, stk. 1, litra f (at beslutte, hvad vi skal bygge) | Registreringer af kald til AI-modeller 13 måneder |
 
-Vi bruger de minimale oplysninger, vi indsamler, udelukkende til følgende formål:
+Oplysninger fra sanktionsscreening går til de kompetente myndigheder, hvor loven kræver en indberetning. Brugsstatistik laves kun ud fra registreringer af brugen af funktioner, aldrig ud fra samtale- eller Kundeindhold; kun totaler rapporteres, og de deles aldrig med tredjeparter.
 
-- **Autentificering** - For at verificere din identitet og give sikker adgang til din konto
-- **Tjenesteleverance** - For at aktivere kernefunktionaliteten af vores platform
-- **Sikkerhed** - For at beskytte din konto mod uautoriseret adgang
-- **Essentiel kommunikation** - For at sende kritiske tjenesteopdateringer, sikkerhedsadvarsler eller svar på dine forespørgsler (vi sender ikke marketing-e-mails)
+**Besøgende på Kunders apps.** På en Kundes eget domæne tæller Vercel Web Analytics sidevisninger uden cookies; det gør vi som Kundens databehandler efter [databehandleraftalen](/da/databehandleraftale/).
 
-**Anonymiserede brugsanalyser.** Vi indsamler og anvender fuldt anonymiserede, aggregerede platformsbrugsstatistikker — såsom funktionsadoptionsrater, modelvalgshyppigheder og skabelonbrug — til intern produktudvikling og roadmap-beslutninger. Disse data kan ikke anvendes til at identificere en enkelt bruger eller organisation og er ikke omfattet af GDPR. De deles aldrig med tredjeparter.
+Vi bruger ingen oplysninger til annoncering eller til formål, der ikke står her, og vi bruger ikke dine personoplysninger til at træne, finjustere eller evaluere AI-modeller.
 
-Vi bruger ikke dine oplysninger til annoncering, profilering eller sekundære formål. Vi bruger ikke dine personoplysninger til at træne, finjustere eller evaluere AI- eller maskinlæringsmodeller.
+**Legitime interesser.** Hvor vi bygger på art. 6, stk. 1, litra f, har vi afvejet vores interesser mod dine (oplysningernes karakter, hvor lidt behandlingen griber ind, og hvad brugere af en erhvervsplatform med rimelighed kan forvente, herunder at medarbejdere yder support), og dine rettigheder og frihedsrettigheder går ikke forud for dem. Du kan til enhver tid gøre indsigelse ([afsnit 10](#your-rights)).
 
-## 4. Dataopbevaring
+**Kontrakt eller legitime interesser.** Vi bygger på kontrakt (art. 6, stk. 1, litra b), hvor du selv er vores aftalepart, f.eks. som enkeltmandsvirksomhed med workspacet. Bruger du Logi AI som ansat eller anden person hos en Kunde, er aftalen indgået med Kunden, og vi bygger på vores og Kundens legitime interesse i at levere den tjeneste, Kunden har bestilt til sine personer (art. 6, stk. 1, litra f).
 
-Vi praktiserer aggressiv dataminimering med følgende opbevaringspolitikker:
+**Samtykke.** Behandlingerne i tabellen bygger ikke på samtykke. Beder vi om dit samtykke til andet, kan du til enhver tid trække det tilbage, lige så let som du gav det, uden at det berører den tidligere behandling.
 
-- **Sessionsdata** - Slettes ved logud eller sessionsudløb
-- **Midlertidige data** - Ryddes automatisk dagligt i henhold til vores dataopbevaringspolitikker
-- **Autentificeringsdata** - Opbevares kun mens din konto er aktiv
-- **Kontosletning** - Ved kontosletning fjernes alle tilknyttede data fra produktionssystemer omgående; sletning fra krypterede sikkerhedskopier sker inden for 30 dage
+**Skal du give os oplysningerne?** Din e-mailadresse er nødvendig for at oprette en konto og logge ind; uden den kan du ikke bruge Logi AI. Faktureringsoplysningerne er nødvendige for Kundens aftale, og bogføringsloven kræver, at vi opbevarer dem. Ingen lov eller aftale kræver resten: du vælger selv at give det, eller det opstår, når du bruger Logi AI.
 
-Du kan anmode om sletning af din konto og alle tilknyttede data til enhver tid ved at kontakte os på kontakt@logicnodes.ai.
+**Hvor oplysningerne kommer fra.** Mest fra dig selv. Desuden: din identitet fra Google, Microsoft eller Apple, når du logger ind med dem; dit navn, din e-mail, plads og adgang fra Kundens workspace-admins og personer, der inviterer dig eller deler med dig; faktureringsoplysninger fra Kundens faktureringskontakt og Stripe; og logposter fra vores systemer, når du, andre i dit workspace eller LogicNodes' medarbejdere handler i din konto.
 
-## 5. Informationsdeling og videregivelse
+## 4. Hvor længe vi opbevarer oplysninger
 
-Vi sælger, udlejer eller deler IKKE på anden måde dine personoplysninger med tredjeparter, undtagen i følgende begrænsede tilfælde:
+Perioderne for de oplysninger, vi er dataansvarlige for, står i tabellen ovenfor; indhold, slettede elementer og sikkerhedskopier står på vores side om [dataopbevaring](/da/data-retention/#periods).
 
-### 5.1 Med dit samtykke
+## 5. Hvem vi deler oplysninger med {#recipients}
 
-Vi deler kun dine oplysninger, når du har givet et udtrykkeligt og informeret samtykke og der er et legitimt formål — såsom et funktionelt behov, en juridisk forpligtelse eller et sikkerhedsmæssigt krav.
+Vi sælger, udlejer eller bytter ikke personoplysninger og deler ingen med annonceringsnetværk eller datamæglere. Vi deler dem kun:
 
-### 5.2 Juridiske krav
+- **Med tjenesteudbydere (underdatabehandlere)**, der kontraktligt er forpligtet til kun at bruge oplysningerne til deres tjeneste for os, beskytte dem og slette eller returnere dem, når tjenesten ophører: hosting, database, e-mail og fakturering. Fakturering sker via Stripe Payments Europe, Limited (Irland) og Stripe, LLC (USA); Stripe er desuden selvstændig dataansvarlig for forebyggelse af svindel, hvidvaskkontrol og sine regulerede betalingstjenester. [Listen over underdatabehandlere](/da/underbehandlere/) nævner de øvrige med formål og placering.
+- **Hvor loven kræver det**, eller hvor vi i god tro mener, det er nødvendigt for at overholde loven, beskytte vores rettigheder, ejendom eller sikkerhed, undersøge svindel eller sikkerhedsproblemer eller beskytte os mod juridisk ansvar.
+- **På din anmodning eller efter din instruks.**
+- **Inden for Logi AI.** Personer i din organisation ser det, der er delt med dem ("Hvem kan bruge den": Kun mig / Alle i ‹organisation› / Udvalgte personer); workspace-admins har adgang til alle organisationer i deres workspace. Skaberprofiler i Marketplace er offentlige. Et problem, der meldes med en installeret pakke, når frem til **skaberens** organisation som en maskeret sag, der aldrig nævner, hvem der skrev beskederne ([databehandleraftalen](/da/databehandleraftale/#package-issues)).
 
-Vi kan videregive dine oplysninger, hvis det kræves ved lov, retskendelse eller myndigheder, eller når vi i god tro mener, at en sådan videregivelse er nødvendig for at:
+### 5.1 Integrationer og forbindelser
 
-- Overholde juridiske forpligtelser
-- Beskytte vores rettigheder, ejendom eller sikkerhed
-- Undersøge svindel eller sikkerhedsproblemer
-- Beskytte mod juridisk ansvar
+Når Kundens personer forbinder en integration, flyder data mellem Logi AI og tjenesten efter Kundens anvisning. Tjenestens egne vilkår og privatlivspolitik regulerer dens behandling, og LogicNodes er ikke ansvarlig for den. En AI-konto, som et workspace forbinder, arbejder for Kunden, ikke for os.
 
-### 5.3 Tjenesteudbydere
+**Forbinder du din egen konto** (f.eks. din postkasse), kommer dens data ind i organisationens samtaler, hvor de personer, der har adgang til dem, kan se dem, og de følger organisationens opbevaringsperiode ([vilkårene](/da/vilkaar/#integrations)).
 
-Vi kan bruge betroede tredjeparts tjenesteudbydere til at hjælpe med at drive vores tjenester (såsom hosting-infrastruktur og AI-modelinferens). Disse udbydere er kontraktligt forpligtet til at:
+**Brugerdata fra Google.** Logi AI's brug og overførsel af oplysninger modtaget fra Google API'er til andre apps vil overholde [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), herunder kravene om begrænset brug (Limited Use). Data fra Google Workspace API'er bruges kun til at levere de funktioner, du bruger dem til, og videregives kun til vores underdatabehandlere (såsom AI-modeludbyderen) for at levere disse funktioner. De sælges ikke, bruges ikke til annoncering og overføres eller bruges ikke til at skabe, træne eller forbedre nogen maskinlærings- eller AI-model, hverken generelle eller ikke-personaliserede modeller. Medarbejdere hos LogicNodes læser dem kun under support, som du accepterede ved at acceptere Vilkårene, og som din organisation kan slå fra; ved nødadgang af hensyn til sikkerhed, misbrug eller juridiske forhold; eller hvor loven kræver det ([afsnit 7](#staff-access)).
 
-- Kun bruge dine data til de specifikke tjenester, de leverer til os
-- Opretholde samme niveau af databeskyttelse som beskrevet i denne politik
-- Slette eller returnere data, når deres tjenester ikke længere er nødvendige
+### 5.2 Bank Connect
 
-En komplet liste over vores under-databehandlere, herunder hosting-, infrastruktur- og AI-modeludbydere, er tilgængelig på [/da/underbehandlere](/da/underbehandlere/).
+Med **Bank Connect** henter Logi AI organisationens kontoudtog fra dens egen bank og sender, når betalinger bruges, betalingsfiler (betalingsmodtagers navn, kontonummer, beløb, reference og dato) til banken inden for organisationens godkendelsesindstillinger og grænser ([vilkårene](/da/vilkaar/#bank-connect)). Kontoudtog indeholder modparters navne, kontonumre, beløb og tekster; posteringer, som Logi slår op, indgår i samtalen og når derfor frem til den AI-udbyder, der bruges. Opbevaring: [dataopbevaring](/da/data-retention/#periods). Banken er selvstændig dataansvarlig, ikke vores underdatabehandler; Kunden er dataansvarlig for de personer, der optræder i dens bankdata.
 
-Vi deler ikke data med annonceringsnetværk, analysefirmaer eller datamæglere.
+## 6. Indhold i en Kundes workspace {#customer-data}
 
-### 5.4 Tredjeparts Connectorer
+Samtaler, filer, optagelser og transskriptioner, organisationens viden og hukommelse (herunder det, Logi husker om dig), data, som integrationer henter ind, og e-mails og webhook-kald sendt til agenter (med afsenderens oplysninger) tilhører Kunden. For dette indhold er **Kunden dataansvarlig**, og LogicNodes er Kundens **databehandler** efter vores [databehandleraftale](/da/databehandleraftale/) og handler på Kundens dokumenterede instrukser, ikke til egne formål. **Spørgsmål og anmodninger om dette indhold skal rettes til Kunden**, f.eks. din arbejdsgiver. Sender du en til os, giver vi den videre til Kunden og fortæller dig det.
 
-Når du aktiverer en connector, overføres data til den pågældende tredjepartstjeneste på dine vegne. Den pågældende udbyders privatlivspolitik regulerer, hvordan de behandler dine data — denne Privatlivspolitik finder ikke anvendelse på deres behandling. LogicNodes er ikke ansvarlig for privatlivspraksisser hos tredjepartstjenester, du tilslutter dig.
+Indholdet kan rumme alle slags personoplysninger, herunder særlige kategorier (GDPR art. 9) og CPR-numre. Vi kontrollerer ikke indholdet; Kunden skal selv have et retsgrundlag og oplyse de berørte personer ([databehandleraftalen om særlige kategorier](/da/databehandleraftale/#sensitive-data)). Hvor indholdet behandles, og reglerne for særlige kategorier: [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens).
 
-## 6. Datasikkerhed
+**Personer, der bruger en Kundes apps**, får Kundens egen privatlivsmeddelelse. Hvor længe vi opbevarer eksterne brugeres login-konti: [dataopbevaring](/da/data-retention/#periods); hvad en besøgendes browser gemmer: [cookiepolitik](/da/cookie-notice/).
 
-Vi implementerer industristandard sikkerhedsforanstaltninger for at beskytte dine oplysninger:
+## 7. Sikkerhed og medarbejderes adgang {#staff-access}
 
-- **Kryptering** - Alle data er krypteret under transmission (TLS/SSL) og i hvile
-- **Adgangskontrol** - Strenge interne adgangspolitikker begrænser, hvem der kan få adgang til brugerdata
-- **Sikker autentificering** - Adgangskoder hashes og saltes ved hjælp af bcrypt via Supabase Auth (vores underdatabehandler). Indlejrede brugere autentificeres via partner-signerede JWT'er.
-- **Regelmæssige sikkerhedsrevisioner** - Vi overvåger og forbedrer løbende vores sikkerhedspraksis
-- **Minimal dataeksponering** - Ved at indsamle minimale data minimerer vi potentiel eksponering i tilfælde af et brud
-- **Adgangskontrol for personale** - Se [afsnit 6a](#6a-internt-personaladgang) nedenfor.
+Data krypteres under overførsel (TLS) og ved lagring, også de natlige sikkerhedskopier af databasen, og sikkerhed på rækkeniveau adskiller organisationer. Ingen overførsel over internettet er helt sikker. Detaljer: [sikkerhedsarkitektur](/da/sikkerhedsarkitektur/).
 
-Selvom vi træffer rimelige forholdsregler, er ingen transmissionsmetode over internettet 100% sikker. Vi kan ikke garantere absolut sikkerhed.
+Et begrænset antal autoriserede medarbejdere under NDA, uddannet i at håndtere kundedata, læser kun kundeindhold:
 
-## 6a. Internt personaladgang
+- under support, som brugeren accepterede ved at acceptere Vilkårene, og som organisationen kan slå fra ("Logi AI-support må komme ind, når det hjælper dig" under Indstillinger → Support), og da kun hvor det er strengt nødvendigt;
+- ved nødadgang (break-glass) af hensyn til sikkerhed, misbrug eller juridiske forhold: 1 til 24 timer, med skriftlig begrundelse, varslet pr. e-mail, også når supportadgang er slået fra;
+- hvor loven kræver det.
 
-### Hvad personalet kan tilgå
+Hver handling er knyttet til en navngiven medarbejder, revisionslogges og vises under Indstillinger → Support. Medarbejderne bruger kun Claude Code via Anthropic til arbejde på platformen, aldrig med kundedata eller produktionslogge; hvor support kræver kundedata, bruger de Claude Code via Google Cloud Vertex AI i EU. De fulde vilkår, som Kunden accepterer ved at acceptere Vilkårene: [databehandleraftalen om medarbejderes adgang](/da/databehandleraftale/#staff-access).
 
-Et begrænset antal autoriserede LogicNodes-medarbejdere har driftsadgang til kundedata. Adgangen er begrænset til medarbejdere, der har underskrevet en NDA og gennemført obligatorisk sikkerhedsuddannelse og uddannelse i personoplysninger/GDPR. Alle medarbejderhandlinger er knyttet til et ansvarligt personalmedlem og er revisionslogget. Adgang anvendes udelukkende til følgende formål:
+## 8. Internationale overførsler {#transfers}
 
-- **Teknisk support** — diagnosticering af problemer på anmodning fra Partner eller bruger
-- **Fejlundersøgelse** — hvor LogicNodes konstaterer eller identificerer utilsigtet platformsadfærd, kan autoriserede medarbejdere inspicere de relevante agentkørsel(er) udelukkende med henblik på at identificere årsagen og løse platformsproblemet
-- **Fakturering og kontoadministration** — løsning af tvister og verificering af forbrug
-- **Platformsintegritet** — undersøgelse af mistænkt misbrug eller overtrædelse af brugsbetingelserne
-- **Juridisk overholdelse** — besvarelse af lovmæssige myndighedsanmodninger
+Vi opbevarer personoplysninger i EU og overfører dem ikke ud af EØS med henblik på opbevaring; hver udbyders placering står på [listen over underdatabehandlere](/da/underbehandlere/). Nogle udbydere er amerikanske eller amerikanskejede, så fjernadgang uden for EØS (f.eks. ved support) og amerikansk lovgivning kan indebære en overførsel, som dækkes af grundlagene nedenfor.
 
-### Kontosupportadgang
+Hvor en udbyder behandler oplysninger, vi er dataansvarlige for, uden for EØS, bygger overførslen på **EU-US Data Privacy Framework** (tilstrækkelighedsafgørelsen af 10. juli 2023), hvor udbyderen er certificeret, og ellers på **standardkontraktbestemmelserne** (afgørelse (EU) 2021/914), modul 2. Faktureringsoplysninger, som Stripe, LLC behandler i USA, bygger på Data Privacy Framework, som Stripe, LLC er certificeret under. Kundeindhold, som et valg fra Kunden under standardbehandling sender ud af EØS, overføres efter det grundlag, der står for valget i [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) og i [databehandleraftalen om overførsler](/da/databehandleraftale/#transfers). Kopi af bestemmelserne udleveres på anmodning.
 
-I begrænsede tilfælde kan autoriserede medarbejdere tilgå og handle inden for en brugers konto (herunder sende beskeder, udløse kørsler og ændre indstillinger på dennes vegne) for at yde effektiv teknisk support. Enhver sådan adgangshændelse revisionslogges med personalets identitet, mål-bruger-ID, kilde-IP-adresse og tidsstempel.
+**To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig indhold. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
 
-Hvor kørselsinhold inspiceres som led i support, kan det indeholde særlige kategorier af personoplysninger (art. 9 GDPR). Sådan adgang er strengt begrænset til det support- eller platformsintegritetsmæssige formål, der berettigede den, og anvendes ikke til andre formål.
+Efter britisk ret bruger vi den britiske internationale dataoverførselsaftale (IDTA) eller UK-tillægget til EU's standardkontraktbestemmelser; efter schweizisk FADP gælder bestemmelserne, idet henvisninger til GDPR læses som FADP og schweizisk ret.
 
-Når en brugerkonto slettes, skrives én identitetsregistrering (bruger-ID, e-mail, visningsnavn) til revisionsloggen umiddelbart inden sletningen og opbevares i 5 år med henblik på svindelundersøgelse (art. 17, stk. 3, litra e, GDPR; forældelseslovens § 3, stk. 1). Sikkerhedshændelseslogfiler (autentificeringshændelser, IP-adresser, brugeragentstrenge) opbevares ligeledes i 5 år til samme svindelundersøgelsesformål. Begge slettes permanent ved udløbet af 5-årsperioden. Der finder ingen pseudonymisering sted.
+## 9. Automatiske afgørelser {#automated-decisions}
 
-Retsgrundlaget for denne behandling er vores **legitime interesser** (art. 6, stk. 1, litra f, GDPR) i at levere aftalte supporttjenester og opretholde platformsintegriteten. En afvejningstest er gennemført; vi har konkluderet, at personalets supportadgang må forventes i kommercielle B2B SaaS-forhold og er proportionel i forhold til supportbehovet.
+LogicNodes træffer ingen afgørelser om dig ved automatisk behandling, der har retsvirkning eller på tilsvarende måde betydeligt påvirker dig (GDPR art. 22).
 
-Du kan gøre indsigelse mod denne behandling i henhold til art. 21 GDPR ved at kontakte legal@logicnodes.ai.
+Automatiseringer i Logi AI sættes op af Kunden og handler kun inden for Kundens opsætning og godkendelsesindstillinger ([vilkårene](/da/vilkaar/#ai-outputs)); betalinger via Bank Connect følger Kundens godkendelsesindstillinger og grænser ([vilkårene §9.3](/da/vilkaar/#bank-connect)). Hvor en Kundes automatiseringer kan påvirke personer betydeligt, er Kunden som dataansvarlig ansvarlig for art. 22, herunder menneskelig gennemgang, forklaring og mulighed for at anfægte; LogicNodes stiller ikke disse garantier til rådighed på Kundens vegne ([databehandleraftalen](/da/databehandleraftale/#sensitive-data)).
 
-## 7. Dine rettigheder og valgmuligheder
+## 10. Dine rettigheder {#your-rights}
 
-Du har følgende rettigheder vedrørende dine personoplysninger:
+Efter GDPR har du, med de betingelser og undtagelser, forordningen fastsætter, ret til:
 
-### 7.1 Adgang og portabilitet
+- **Indsigt (art. 15)** - en kopi af dine oplysninger og oplysning om, hvordan vi behandler dem.
+- **Berigtigelse (art. 16)** - at få dine oplysninger rettet eller gjort fuldstændige.
+- **Sletning (art. 17)** - undtagen hvor loven kræver, at vi opbevarer oplysninger (f.eks. regnskabsmateriale efter bogføringsloven), eller af hensyn til retskrav.
+- **Begrænsning (art. 18)** - at vi opbevarer, men ikke bruger, dine oplysninger, mens deres rigtighed eller din indsigelse undersøges, eller hvor du har brug for dem til et retskrav.
+- **Dataportabilitet (art. 20)** - at modtage de oplysninger, du har givet os under kontrakten, i et struktureret, maskinlæsbart format og give dem videre til en anden dataansvarlig.
+- **Indsigelse (art. 21)** - mod behandling på grundlag af legitime interesser; vi stopper så, medmindre vi har vægtige grunde eller skal bruge oplysningerne til retskrav. Du kan altid gøre indsigelse mod direkte markedsføring; vi sender ingen.
+- **Ikke at være genstand for automatiske afgørelser (art. 22)** - se [afsnit 9](#automated-decisions).
+- **Klage** til en tilsynsmyndighed ([afsnit 11](#complaint)).
 
-Du kan til enhver tid anmode om en kopi af de personoplysninger, vi har om dig.
+**I dine indstillinger** kan du:
 
-### 7.2 Rettelse
+- **"Download alt om mig"**: én ZIP-fil med din profil, dine samtaler og de øvrige oplysninger om dig ([dataopbevaring](/da/data-retention/), afsnit 4). En Kunde kan bede os eksportere en organisations data (f.eks. JSON eller CSV).
+- Ændre dit navn, billede og sprog; tidspunkter vises i din browsers tidszone. Kontakt os for alt andet.
+- **"Det, Logi husker om mig"**: se og slet Logis noter om dig, eller vælg "Glem alt…" i alle organisationer.
+- **"Slet din konto"** (eller skriv til kontakt@logicnodes.ai); hvordan og hvornår: [dataopbevaring](/da/data-retention/#deletion), afsnit 5. Vi beholder kun de revisions- og faktureringsregistreringer, supportanmodninger og serverlogge, der står i [afsnit 3](#legal-bases). Indhold i en organisation tilhører Kunden: bed Kunden om at slette det.
 
-Du kan opdatere eller rette din e-mailadresse gennem dine kontoindstillinger eller ved at kontakte os.
+Du kan framelde dig ikke-nødvendige beskeder; vi kan stadig sende dem, din kontos sikkerhed kræver.
 
-### 7.3 Sletning
+**Anmodning til os.** Skriv til legal@logicnodes.ai med emnet "GDPR-rettighedsanmodning", og oplys, hvilken rettighed du vil bruge, og nok til, at vi kan identificere dig. Vi kan bede dig bekræfte din identitet og bruger ikke de oplysninger til andet. Vi svarer uden unødig forsinkelse og senest inden for **30 kalenderdage** (art. 12, stk. 3); ved komplekse eller mange anmodninger kan vi forlænge med to måneder og oplyser dig om årsagen inden for de første 30 dage. Det er gratis, men vi kan opkræve et rimeligt gebyr for eller afvise åbenbart grundløse eller overdrevne anmodninger.
 
-Du kan til enhver tid anmode om sletning af din konto og alle tilknyttede data. Vi sletter data fra produktionssystemer omgående og fra krypterede sikkerhedskopier inden for 30 dage.
+## 11. Klage {#complaint}
 
-### 7.4 Dataminimering
+Du kan klage til en tilsynsmyndighed, navnlig der, hvor du bor eller arbejder, eller hvor den påståede overtrædelse fandt sted. Vores ledende tilsynsmyndighed er Datatilsynet, Carl Jacobsens Vej 35, 2500 Valby; [datatilsynet.dk](https://www.datatilsynet.dk), dt@datatilsynet.dk. Storbritannien: Information Commissioner's Office (ICO), Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF; ico.org.uk. Schweiz: Federal Data Protection and Information Commissioner (FDPIC); edoeb.admin.ch.
 
-Vi minimerer automatisk dataopbevaring. Midlertidige data ryddes dagligt uden at kræve handling fra din side.
+## 12. Ændringer af denne politik
 
-### 7.5 Frameld
+Vi giver besked om væsentlige ændringer mindst **14 dage**, før de træder i kraft, pr. e-mail til hvert workspaces admins og faktureringskontakt og med en meddelelse på vores websted, og vi opdaterer datoen øverst. Ændringer, der ikke berører dine rettigheder, f.eks. rettelse af slåfejl, kan ske uden varsel. Bruger du Logi AI, efter en ændring er trådt i kraft, accepterer du den.
 
-Du kan til enhver tid afmelde dig ikke-essentiel kommunikation. Bemærk, at vi stadig kan sende kritiske tjenesterelaterede meddelelser, der er nødvendige for kontosikkerhed.
+## 13. Kontakt
 
-## 8. Internationale dataoverførsler
+**legal@logicnodes.ai**; DPO: dpo@logicnodes.ai. Vi sigter mod at svare på privatlivsspørgsmål inden for 5 arbejdsdage (rettighedsanmodninger: [afsnit 10](#your-rights)).
 
-Personoplysninger opbevares primært i Den Europæiske Union (AWS eu-central-1, Frankfurt, via Supabase). Almindelig brug af platformen indebærer, at agent-prompts og -svar sendes til udbydere af AI-modelinferens. Nogle af disse udbydere — herunder OpenAI, Anthropic og xAI — har servere i USA, og behandling hos dem udgør en international overførsel. ElevenLabs (anvendt til stemmetransskription og, valgfrit, tekst-til-tale-oplæsning af agentbeskeder) behandler ligeledes data i USA. Disse overførsler er beskyttet af standardkontraktbestemmelser (EU-Kommissionens afgørelse 2021/914). En komplet liste over underbehandlere og deres lokationer er tilgængelig på [/da/underbehandlere](/da/underbehandlere/).
-
-**Databehandling udelukkende inden for EU:** Brugere, der ønsker, at alle oplysninger forbliver inden for EU, kan få det slået til i platformens indstillinger (af en workspace-administrator) eller anmode om det ved at kontakte kontakt@logicnodes.ai. Når funktionen er aktiv, er AI-inferens begrænset til modeller, der behandles i EU, og ingen data overføres uden for EU.
-
-## 9. Børns privatliv
-
-Vores tjenester er udelukkende rettet mod erhvervsbrugere. LogicNodes er en B2B-platform; organisationer er ansvarlige for at sikre, at deres slutbrugere opfylder gældende alderskrav. Vi indsamler ikke bevidst persondata om personer under 16 år. Hvis vi bliver opmærksomme på, at data fra en person under 16 år er blevet behandlet via vores platform, vil vi træffe passende foranstaltninger til at slette det.
-
-## 10. Ændringer af denne privatlivspolitik
-
-Vi kan opdatere denne privatlivspolitik fra tid til anden for at afspejle ændringer i vores praksis eller juridiske krav. Vi vil underrette dig om væsentlige ændringer mindst **7 dage** inden de træder i kraft ved at:
-
-- Opdatere "Sidst opdateret" datoen øverst i denne politik
-- Sende en e-mailmeddelelse til din registrerede e-mailadresse (for væsentlige ændringer)
-- Vise en fremtrædende meddelelse på vores websted
-
-Din fortsatte brug af vores tjenester efter ændringerne træder i kraft udgør accept af den opdaterede politik.
-
-## 11. Europæiske privatlivsrettigheder (GDPR)
-
-LogicNodes ApS er etableret i Danmark og behandler personoplysninger som dataansvarlig i henhold til Europa-Parlamentets og Rådets forordning (EU) 2016/679 (databeskyttelsesforordningen, GDPR). Vores ledende tilsynsmyndighed er **Datatilsynet**, Carl Jacobsens Vej 35, 2500 Valby, Danmark, dt@datatilsynet.dk.
-
-**Databeskyttelsesrådgiver (DPO):** For alle henvendelser vedrørende privatlivets fred og databeskyttelse kan du kontakte vores DPO på dpo@logicnodes.ai.
-
-### Retsgrundlag for behandling
-
-Vi behandler personoplysninger på følgende retsgrundlag i henhold til GDPR artikel 6 (og artikel 9, hvor det er relevant):
-
-- **Kontraktmæssig nødvendighed (art. 6, stk. 1, litra b)** — Behandling, der er nødvendig for at levere og vedligeholde LogicNodes-platformen i overensstemmelse med vores brugsbetingelser (f.eks. kontoautentificering og tjenesteleverance).
-- **Legitime interesser (art. 6, stk. 1, litra f)** — Behandling, der er nødvendig for at varetage vores legitime interesser i platformssikkerhed, svindelforebyggelse, vedligeholdelse af revisionslogge og begrænset intern personaladgang til support- og platformsintegritetsmæssige formål, i det omfang disse interesser ikke tilsidesættes af dine rettigheder.
-- **Retlig forpligtelse (art. 6, stk. 1, litra c)** — Opbevaring af fakturerings- og regnskabsbilag i overensstemmelse med bogføringsloven.
-- **Kontohaverens ansvar (art. 9(2) og gældende national ret)** — Kontohavere kan introducere alle former for personoplysninger i platformen, herunder særlige kategorier af personoplysninger i henhold til GDPR art. 9(1) og personoplysninger underlagt særlig national ret. Kontohaveren er dataansvarlig for alle sådanne data og bærer eneansvar for at etablere et gyldigt retsgrundlag i henhold til art. 6(1), art. 9(2) og gældende national ret, inden sådanne data introduceres. LogicNodes behandler disse data udelukkende som databehandler på kontohaverens dokumenterede instrukser og verificerer ikke lovligheden af disse instrukser. For stemmeprofiler specifikt: du accepterer, at LogicNodes behandler biometriske data som led i leveringen af højttaleridentifikationstjenesten; stemmeprofildata kan til enhver tid slettes via agent-triggeren på chatsiden.
-
-### Automatiske afgørelser
-
-LogicNodes anvender ikke automatisk beslutningstagning, der medfører retsvirkninger eller på tilsvarende måde betydeligt påvirker de registrerede (GDPR art. 22). Kontohavere, der konfigurerer automatiserede workflows via platformen, er som dataansvarlige ansvarlige for at sikre, at disse workflows overholder art. 22's krav i forbindelse med deres egne anvendelsestilfælde. LogicNodes stiller ikke art. 22-beskyttelsesforanstaltninger til rådighed på kontohaverens vegne.
-
-### Dine GDPR-rettigheder
-
-Hvis du befinder dig i Det Europæiske Økonomiske Samarbejdsområde (EØS), har du følgende rettigheder:
-
-- **Ret til indsigt (art. 15)** — Anmod om en kopi af de personoplysninger, vi behandler om dig.
-- **Ret til berigtigelse (art. 16)** — Anmod om rettelse af urigtige eller ufuldstændige personoplysninger.
-- **Ret til sletning (art. 17)** — Anmod om sletning af dine personoplysninger, med forbehold for eventuelle overordnede retlige forpligtelser.
-- **Ret til begrænsning af behandling (art. 18)** — Anmod om, at vi begrænser vores behandling af dine oplysninger i visse tilfælde.
-- **Ret til dataportabilitet (art. 20)** — Modtag dine personoplysninger i et struktureret, almindeligt anvendt og maskinlæsbart format.
-- **Ret til indsigelse (art. 21)** — Gør indsigelse mod behandling, der sker på grundlag af legitime interesser.
-- **Rettigheder vedrørende stemmeprofiler** — Stemmeprofildata kan til enhver tid slettes via agent-triggeren på chatsiden. Personer, hvis stemmer er blevet optaget, skal rette eventuelle GDPR-anmodninger til den bruger, der oprettede stemmeprofilen — denne bruger er ansvarlig for retsgrundlaget og for at håndtere sådanne anmodninger.
-- **Ret til at indgive klage** — Du kan indgive en klage til Datatilsynet (dt@datatilsynet.dk) eller en anden kompetent tilsynsmyndighed i EØS.
-
-For en mere detaljeret beskrivelse af, hvordan vi håndterer disse rettigheder, herunder svartider og procedurer for identitetsbekræftelse, henvises til vores [GDPR-meddelelse](/da/gdpr-notice/).
-
-## 12. Kontakt os
-
-Hvis du har spørgsmål, bekymringer eller anmodninger vedrørende denne privatlivspolitik eller vores datapraksis, bedes du kontakte os på:
-
-**E-mail:** legal@logicnodes.ai
-
-**Svartid:** Vi sigter mod at svare på alle privatlivsforespørgsler inden for 5 arbejdsdage.
-
-For GDPR-relaterede anmodninger kan du også kontakte os via: legal@logicnodes.ai (emnefeltet: 'GDPR-anmodning om rettigheder'). Svar inden for 30 kalenderdage.
-
-**Virksomhedsoplysninger:**  
 LogicNodes ApS  
 Sletvej 2D  
 8310 Tranbjerg  
@@ -238,12 +183,4 @@ CVR: DK45318362
 
 | Dato | Afsnit |
 |---|---|
-| 2026-12-01 | §8 |
-| 2026-10-15 | §8 |
-| 2026-07-07 | §2.3; §3; §5; §5.1; §6; §6a; §9; §11 |
-| 2026-04-21 | Første offentliggørelse |
-
----
-
-
-*Denne privatlivspolitik er gældende fra den dato, der er angivet ovenfor, og gælder for alle brugere af LogicNodes-tjenester.*
+| 2026-12-07 | Fuld omskrivning; omstruktureret. |

@@ -3,91 +3,80 @@ layout: legal
 title: Cookie Notice
 lang: en
 lang_equivalent: /da/cookie-notice
-last_updated: 2026-05-18
+last_updated: 2026-12-07
 ---
 
 # Cookie Notice
 
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-This notice covers **app.logicnodes.ai** only. The marketing website at logicnodes.ai may use different cookies; please refer to any notice presented there.
+This notice covers **Logi AI** at **app.logicnodes.ai**, and what Logi AI itself stores in the browser on apps Customers build on it (Section 2.3). The website logiai.dk has its own notice.
+
+**Accepting the Terms.** Accepting our [Terms](/en/terms/) also accepts the cookies, browser storage and measurement in this notice.
 
 ## 1. What Is a Cookie?
 
-A cookie is a small text file that a website stores on your device when you visit. Cookies serve different purposes: some are strictly necessary to make a service work, others are used for analytics, and others for advertising or tracking across websites.
+A cookie is a small text file a website stores on your device. The same rules apply to your browser's local and session storage, so this notice covers both.
 
 ## 2. Cookies We Use
 
-App.logicnodes.ai sets only the following cookies. Both are placed by Supabase Authentication, which we use to manage user sessions.
+### 2.1 Cookies on app.logicnodes.ai
 
-| Cookie name | Type | Purpose | Duration | Legal basis |
-|---|---|---|---|---|
-| `sb-[ref]-auth-token` | Strictly necessary | Maintains your authenticated session. Without this cookie, you cannot stay logged in. The cookie is HTTP-only, Secure, and SameSite; it contains only your session identifier — no other personal data. | Session (expires on logout or when the session token TTL elapses) | Contractual necessity — required to deliver the service you have contracted for |
-| `sb-[ref]-auth-token-code-verifier` | Strictly necessary | Stores the PKCE code verifier used during the OAuth 2.0 authorisation flow. This is a one-time security token that protects against authorisation code interception attacks. | Session (deleted once the authorisation flow completes) | Contractual necessity |
+App.logicnodes.ai sets only these first-party cookies. Supabase Authentication, which manages our sessions, sets the sign-in cookies; Logi AI sets the others.
 
-No other cookies are set by the application.
+| Cookie name | Type | Purpose | Duration |
+|---|---|---|---|
+| `sb-[ref]-auth-token` (may be split into `.0`, `.1`, …) | Strictly necessary | Keeps you signed in (holds your session tokens, which identify your account) | Until you sign out; the session ends after 30 days unused, the cookie after 400 days |
+| `sb-[ref]-auth-token-code-verifier` | Strictly necessary | Protects sign-in with Google, Microsoft or Apple against interception of the sign-in code (one-time PKCE value) | Deleted when sign-in finishes (400-day expiry) |
+| `NEXT_LOCALE` | Strictly necessary (your choice) | Remembers your language | 1 year |
+| `theme` | Strictly necessary (your choice) | Remembers your theme (light, dark or system) | 1 year |
+| `TZ` | Functional (set automatically) | Shows times in your browser's time zone | 1 year |
+| `recent_organizations` | Functional | Lists your recent organizations first in the organization switcher; holds your user ID (personal data) | 1 year; deleted when you sign out |
+| `logi_admin_consent` | Strictly necessary | Set by our API only while a Microsoft administrator grants consent for an integration; ties Microsoft's answer to your request and protects it against forgery | 1 hour |
+
+No other cookies are set, by the app or by any third party.
+
+The sign-in cookies, `logi_admin_consent` and the cookies that remember your choices (`NEXT_LOCALE`, `theme`) are strictly necessary for a service you have explicitly asked for, so under cookiebekendtgørelsen § 4, stk. 1, nr. 2 and Article 5(3) of the ePrivacy Directive they are exempt from both the consent and the information requirement. `TZ` and `recent_organizations` are functional, and accepting the Terms accepts them. Where a cookie holds personal data (the account identity in the sign-in cookies, the user ID in `recent_organizations`), our [Privacy Policy](/en/privacy-policy/) also applies.
+
+### 2.2 Browser Storage on app.logicnodes.ai
+
+The app also keeps values in your browser's storage. Only the app reads them, and they are never sent to anyone else:
+
+- **Local storage:** your choices in the app (such as the sidebar, sort orders and panel widths) and theme; unsent message drafts; dismissed announcements; an invitation you are accepting; and, if you ticked "Remember me", your e-mail address for the sign-in page.
+- **Session storage:** what the current tab needs, such as its sign-in to each organization, the organization and page it was on, a sign-in, setup or signup link or code in progress and, during a support visit, the person being visited (in the staff member's tab only); cleared when the tab closes.
+
+Signing out deletes everything except your choices in the app and a remembered e-mail address.
+
+### 2.3 Apps Built on Logi AI
+
+Customer apps open at `<app>.logiusercontent.ai`; public apps can also open on the Customer's own domain.
+
+- **The Customer is responsible** for the cookie and privacy notice for its apps, including anything the app's own code stores.
+- **What Logi AI itself stores there:** **no cookies**. In local storage: the app's state (`ln.state.<key>`) and a viewer key (when it changes, the app's stored data is wiped); a public app's proof of access (`apps.door.proof.<slug>`): a visitor credential valid for 90 days, or the session of a person who signed in with an e-mail code; and the door's sign-in session (`logi.door.<key>`). In session storage: a few values passed between pages during sign-in, and a one-time security value of the app's frame (`ln.shell.nonce`). A public app's door reads an existing `NEXT_LOCALE` cookie.
+- Vercel Web Analytics and Speed Insights run on the Customer's own domains, not on apps' domains.
 
 ## 3. Analytics — Cookieless
 
-We collect basic page-view and performance data to understand how the platform is used and to identify issues. Critically, neither tool uses cookies or sets any tracking identifiers.
-
-**Vercel Analytics** — first-party, cookieless page-view analytics. No cookies are set. No personal data is collected. Vercel Analytics is designed and documented as GDPR-compliant without requiring consent.
-
-**Vercel Speed Insights** — cookieless collection of Core Web Vitals (page load performance metrics). No cookies are set. No personal data is collected.
-
-Because no cookies or persistent identifiers are used, this data collection does not fall within the scope of the EU ePrivacy Directive's cookie consent requirements.
+To understand use of the platform and find issues, we measure page views and page-load performance on app.logicnodes.ai with **Vercel Web Analytics** (first-party) and **Vercel Speed Insights** (Core Web Vitals), from Vercel, our web host and [sub-processor](/en/subprocessors/). According to Vercel, neither sets cookies. The data is used only in aggregate. Accepting the Terms accepts this measurement.
 
 ## 4. What We Do Not Use
 
-We want to be explicit about what is absent from this platform:
-
-- No advertising or behavioural tracking cookies
-- No cross-site tracking or user profiling
-- No Google Analytics or Google Tag Manager
-- No Meta (Facebook) Pixel
-- No LinkedIn Insight Tag
-- No Hotjar, Mixpanel, Segment, or similar analytics platforms
-- No third-party cookies of any kind
-
-This is a deliberate product decision. As a B2B platform handling business-critical automations, we consider a minimal-cookie architecture to be both a privacy commitment and a security measure.
+No advertising, behavioural or cross-site tracking, no third-party cookies, and no tracking or analytics tools such as Google Analytics or the Meta Pixel.
 
 ## 5. Your Choices
 
-**Strictly necessary cookies** cannot be disabled without breaking core functionality. If you delete or block the `sb-[ref]-auth-token` cookie, you will be logged out and will not be able to use the platform. These cookies require no consent under the EU ePrivacy Directive because they are essential to a service you have explicitly requested.
+**Strictly necessary cookies** cannot be disabled without breaking the platform: without `sb-[ref]-auth-token` you are signed out and cannot use it. Deleted preference cookies are set again from your settings. The browser storage in Section 2.2 is strictly necessary in the same way, so it needs no consent either.
 
-**Vercel Analytics and Speed Insights** do not use cookies. There is nothing to opt out of at the cookie level. The data collected is anonymous by design and cannot be attributed to you individually.
-
-You can manage cookies through your browser settings at any time. Common instructions:
-
-- Chrome: Settings > Privacy and security > Cookies and other site data
-- Firefox: Settings > Privacy & Security > Cookies and Site Data
-- Safari: Preferences > Privacy > Manage Website Data
-- Edge: Settings > Cookies and site permissions
+You can manage cookies in your browser settings at any time.
 
 ## 6. Changes to This Notice
 
-We will update this notice if our cookie use changes. The "Last Updated" date at the top of this page reflects when the notice was last revised. Material changes will also be communicated via the in-app notification system or by email to your registered address.
+We update this notice when our cookie use changes; the date at the top shows the last revision. Material changes are also announced in the app or by e-mail to each workspace's admins and billing contact.
 
-## 7. Contact and Supervisory Authority
+## 7. Contact and Your Rights
 
-If you have questions about this notice or our use of cookies, please contact us:
+Questions: **kontakt@logicnodes.ai** (other contacts: [Support](/en/support/#contact)).
 
-**Email:** kontakt@logicnodes.ai
-
-**Company:**
-LogicNodes ApS
-Sletvej 2D
-8310 Tranbjerg
-Denmark
-CVR: DK45318362
-
-You have the right to lodge a complaint with the Danish data protection supervisory authority:
-
-**Datatilsynet**
-Carl Jacobsens Vej 35
-2500 Valby
-Denmark
-[www.datatilsynet.dk](https://www.datatilsynet.dk)
+Your rights over personal data in cookies, and how to complain to Datatilsynet: Privacy Policy, [Your rights](/en/privacy-policy/#your-rights) and [Complaints](/en/privacy-policy/#complaint).
 
 ---
-

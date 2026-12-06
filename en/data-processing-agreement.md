@@ -1,763 +1,677 @@
 ---
 layout: legal
 title: Data Processing Agreement
-last_updated: 2026-12-01
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/databehandleraftale/
-description: "Data Processing Agreement between LogicNodes ApS (Processor) and Partner (Controller). GDPR Art. 28 compliant."
+description: "Data Processing Agreement between LogicNodes ApS (processor) and the Customer (controller), built on the European Commission's standard contractual clauses under GDPR Art. 28(7) (Decision (EU) 2021/915). Accepted with the Terms & Conditions."
 ---
 
 # Data Processing Agreement (DPA)
 
-
-Between the Data Controller and **LogicNodes ApS** (Data Processor)
-
----
-
-**Data Processor:** LogicNodes ApS  
-**Effective Date:** [DATE]  
-**CVR (Processor):** DK45318362  
+Between the Customer (controller) and **LogicNodes ApS** (processor)
 
 ---
 
-## 1. Definitions
+**Processor:** LogicNodes ApS, CVR DK45318362  
+**Version:** 7 December 2026  
+**Concluded:** when the Customer accepts the [Terms & Conditions](/en/terms/), without a signature ([B.2](#acceptance))
 
-### 1.1 Defined Terms
+---
 
-For purposes of this Data Processing Agreement ("DPA"):
+This DPA is the contract under Article 28(3) GDPR between the Customer and LogicNodes for the personal data LogicNodes processes for the Customer in Logi AI. Every obligation is in this document, or in the parts of other pages it expressly incorporates ([B.5](#processing-modes), [Annex II](#annex-ii)). It has three parts:
 
-**"GDPR"**
+- **Part A: the standard contractual clauses** adopted by the European Commission for contracts between controllers and processors (Commission Implementing Decision (EU) 2021/915 of 4 June 2021), reproduced word for word.
+- **Part B: supplementary terms**, which add Logi AI's practical details. They are added under Clause 2(b) and read in line with Part A; if anything in Part B conflicts with Part A, Part A prevails (Clause 4).
+- **Annexes I–IV**, which complete the clauses: the parties, the description of the processing, the technical and organisational measures, and the sub-processors.
 
-Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data.
+---
 
-**"Data Protection Laws"**
+## Part A: Standard contractual clauses
 
-All applicable laws and regulations relating to privacy and data protection, including the GDPR, the UK GDPR and Data Protection Act 2018, the Swiss FADP, the CCPA/CPRA, and other applicable laws.
+The text below is the Annex to Commission Implementing Decision (EU) 2021/915 of 4 June 2021 on standard contractual clauses between controllers and processors under Article 28(7) of Regulation (EU) 2016/679 and Article 29(7) of Regulation (EU) 2018/1725 (OJ L 199, 7.6.2021, p. 18), as published on [EUR-Lex](https://eur-lex.europa.eu/eli/dec_impl/2021/915/oj). The options chosen are:
 
-**"Personal Data"**
+- Clause 1(a): Option 1 (Article 28(3) and (4) GDPR);
+- Clause 5 (docking clause): not used;
+- Clause 7.7(a): Option 2 (general written authorisation), with notice at least 14 days in advance;
+- Clauses 8(c)(4), 9.1(b), 9.1(c) and 9.2: Option 1 (Regulation (EU) 2016/679).
 
-Any information relating to an identified or identifiable natural person that is processed by LogicNodes on behalf of Partner in connection with the Services.
+In these clauses, the Customer is the controller and LogicNodes ApS is the processor, as listed in [Annex I](#annex-i). Where the Customer holds an organization for a Client, see [B.4](#roles).
 
-**"Processing"**
+### SECTION I {#section-i}
 
-Any operation or set of operations performed on Personal Data, such as collection, recording, organization, structuring, storage, adaptation, retrieval, consultation, use, disclosure, erasure, or destruction.
+#### Clause 1 – Purpose and scope {#clause-1}
 
-**"Data Subject"**
+(a) The purpose of these Standard Contractual Clauses (the Clauses) is to ensure compliance with Article 28(3) and (4) of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).
 
-The individual to whom Personal Data relates (Partner's end-users).
+(b) The controllers and processors listed in Annex I have agreed to these Clauses in order to ensure compliance with Article 28(3) and (4) of Regulation (EU) 2016/679 and/or Article 29(3) and (4) of Regulation (EU) 2018/1725.
 
-**"Services"**
+(c) These Clauses apply to the processing of personal data as specified in Annex II.
 
-The LogicNodes embeddable AI agent platform with associated features and integrations.
+(d) Annexes I to IV are an integral part of the Clauses.
 
-**"Sub-Processor"**
+(e) These Clauses are without prejudice to obligations to which the controller is subject by virtue of Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725.
 
-Any third party engaged by LogicNodes to process Personal Data on behalf of Partner.
+(f) These Clauses do not by themselves ensure compliance with obligations related to international transfers in accordance with Chapter V of Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725.
 
-**"Supervisory Authority"**
+#### Clause 2 – Invariability of the Clauses {#clause-2}
 
-An independent public authority established by an EU Member State pursuant to GDPR Article 51.
+(a) The Parties undertake not to modify the Clauses, except for adding information to the Annexes or updating information in them.
 
-**"Data Breach"**
+(b) This does not prevent the Parties from including the standard contractual clauses laid down in these Clauses in a broader contract, or from adding other clauses or additional safeguards provided that they do not directly or indirectly contradict the Clauses or detract from the fundamental rights or freedoms of data subjects.
 
-A personal data breach as defined in the GDPR: a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, Personal Data transmitted, stored or otherwise processed.
+#### Clause 3 – Interpretation {#clause-3}
 
-## 2. Scope & Roles
+(a) Where these Clauses use the terms defined in Regulation (EU) 2016/679 or Regulation (EU) 2018/1725 respectively, those terms shall have the same meaning as in that Regulation.
 
-### 2.1 Relationship
+(b) These Clauses shall be read and interpreted in the light of the provisions of Regulation (EU) 2016/679 or Regulation (EU) 2018/1725 respectively.
 
-This DPA governs the processing of Personal Data by LogicNodes (Data Processor) on behalf of Partner (Data Controller) in connection with the Services.
+(c) These Clauses shall not be interpreted in a way that runs counter to the rights and obligations provided for in Regulation (EU) 2016/679 / Regulation (EU) 2018/1725 or in a way that prejudices the fundamental rights or freedoms of the data subjects.
 
-### 2.2 Applicability
+#### Clause 4 – Hierarchy {#clause-4}
 
-This DPA applies to all Personal Data processed by LogicNodes on Partner's behalf, including but not limited to:
-- End-user identity data (email, name, organization)
-- Agent execution logs (agent prompts, responses, and API requests/responses)
-- Voice recordings (audio from voice-based agents) and voiceprints (biometric data, Art. 9 — see §2.3)
-- Uploaded and retrieved files
-- Audit logs
+In the event of a contradiction between these Clauses and the provisions of related agreements between the Parties existing at the time when these Clauses are agreed or entered into thereafter, these Clauses shall prevail.
 
-### 2.3 Personal Data — Controller Responsibility
+#### Clause 5 – Optional – Docking clause {#clause-5}
 
-**Voiceprints and Biometric Data:** The platform offers optional speaker identification that uses biometric voice profiles ("voiceprints") to identify speakers in audio recordings. Voiceprints constitute biometric data under GDPR Article 9(1) and are processed solely for the purpose of speaker identification. Each voiceprint is linked to a self-chosen name.
+Not used.
 
-**Any Personal Data:** Partner may instruct LogicNodes to process any Personal Data through the platform, including Personal Data subject to heightened requirements under GDPR Articles 8, 9, and 10 or applicable national law. LogicNodes imposes no technical restriction on the categories of Personal Data Partner may introduce; it remains Partner's sole responsibility to ensure that all applicable legal requirements are satisfied before instructing LogicNodes to process such data.
+### SECTION II – OBLIGATIONS OF THE PARTIES {#section-ii}
 
-**Partner Responsibility:** Partner, as data controller, is solely responsible for ensuring a valid legal basis under the GDPR and all applicable national law for any Personal Data introduced into the Services, including compliance with any heightened requirements that apply to specific categories of data and compliance with GDPR Article 22 where Partner's use of the Services involves automated decision-making. LogicNodes processes Personal Data solely as data processor on Partner's documented instructions and does not verify the lawfulness of those instructions. LogicNodes does not implement GDPR Article 22 safeguards on Partner's behalf. LogicNodes is not liable for Partner's failure to comply with applicable law.
+#### Clause 6 – Description of processing(s) {#clause-6}
 
-**DPIA Obligation:** Where Partner's intended processing through the Services is likely to result in high risk to Data Subjects — including where it involves large-scale processing of special category data or national identification numbers — Partner is solely responsible for conducting a Data Protection Impact Assessment (DPIA) under GDPR Article 35 before commencing such processing. Where a DPIA reveals that prior consultation with a Supervisory Authority is required under GDPR Article 36, Partner must notify LogicNodes before commencing processing. The indemnity in §9.3 applies to claims arising from Partner's failure to conduct a required DPIA.
+The details of the processing operations, in particular the categories of personal data and the purposes of processing for which the personal data is processed on behalf of the controller, are specified in Annex II.
 
-### 2.4 EU-Only Data Processing
+#### Clause 7 – Obligations of the Parties {#clause-7}
 
-Partner's workspace administrators can turn on EU-only data processing in the platform's settings, for the whole workspace or for one organisation, or Partner may request it by contacting kontakt@logicnodes.ai. When EU-only data processing is active, the following restrictions and guarantees apply:
+##### 7.1. Instructions {#clause-7-1}
 
-- **Voice transcription and message readout disabled** — when EU-only data processing is active, voice transcription and the optional text-to-speech message readout feature are not available. Voice recordings and message text are not transmitted to ElevenLabs (LogicNodes' transcription and readout provider), as ElevenLabs cannot guarantee that processing takes place exclusively within the EU. Partners who require voice transcription or message readout must not activate EU-only data processing.
-- **AI model selection restricted** — only AI models where processing takes place exclusively within the EU may be used. As of 8 December 2026, these are: Anthropic's Claude models provided by Google Cloud through Vertex AI (Google Cloud's EU multi-region, where Google stores and processes the data; Anthropic does not receive it), Mistral AI (France), Google Cloud Platform Gemini (EU region), and Microsoft Azure OpenAI Service (EU region).
-- **EU processing guarantee** — when EU-only data processing is active, LogicNodes confirms that all Personal Data is processed and stored exclusively within the European Union.
+(a) The processor shall process personal data only on documented instructions from the controller, unless required to do so by Union or Member State law to which the processor is subject. In this case, the processor shall inform the controller of that legal requirement before processing, unless the law prohibits this on important grounds of public interest. Subsequent instructions may also be given by the controller throughout the duration of the processing of personal data. These instructions shall always be documented.
 
-The list of AI models available under EU-only data processing is kept up to date and reviewed on an ongoing basis.
+(b) The processor shall immediately inform the controller if, in the processor’s opinion, instructions given by the controller infringe Regulation (EU) 2016/679 / Regulation (EU) 2018/1725 or the applicable Union or Member State data protection provisions.
 
-## 3. Processing of Personal Data
+##### 7.2. Purpose limitation {#clause-7-2}
 
-### 3.1 Partner Instructions
+The processor shall process the personal data only for the specific purpose(s) of the processing, as set out in Annex II, unless it receives further instructions from the controller.
 
-LogicNodes shall process Personal Data only:
-1. On documented instructions from Partner (through the platform or written request to kontakt@logicnodes.ai)
-2. To the extent necessary to provide the Services
-3. As required by applicable law (with notice to the Data Controller if permitted by law)
+##### 7.3. Duration of the processing of personal data {#clause-7-3}
 
-**Partner Instructions Include:**
-- User authentication via SDK (Partner provides JWTs containing user identity claims)
-- Organization/user deletion (via platform UI or written request to kontakt@logicnodes.ai)
-- Secret management (via platform UI or written request to kontakt@logicnodes.ai)
-- Data retention configuration (default_retention_period setting)
+Processing by the processor shall only take place for the duration specified in Annex II.
 
-### 3.2 Unauthorized Processing
+##### 7.4. Security of processing {#clause-7-4}
 
-If LogicNodes has reason to believe a specific instruction conflicts with Data Protection Laws, LogicNodes will notify Partner promptly so it can be reviewed and clarified.
+(a) The processor shall at least implement the technical and organisational measures specified in Annex III to ensure the security of the personal data. This includes protecting the data against a breach of security leading to accidental or unlawful destruction, loss, alteration, unauthorised disclosure or access to the data (personal data breach). In assessing the appropriate level of security, the Parties shall take due account of the state of the art, the costs of implementation, the nature, scope, context and purposes of processing and the risks involved for the data subjects.
 
-### 3.3 Processing Details
+(b) The processor shall grant access to the personal data undergoing processing to members of its personnel only to the extent strictly necessary for implementing, managing and monitoring of the contract. The processor shall ensure that persons authorised to process the personal data received have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality.
 
-**Subject Matter:** Provision of AI agent automation platform
+##### 7.5. Sensitive data {#clause-7-5}
 
-**Duration:** Term of the Terms & Conditions + retention period (as configured by Partner)
-
-**Nature & Purpose:**
-- Authenticate end-users via JWT validation
-- Execute AI agents on behalf of end-users
-- Store execution context for conversation continuity
-- Provide debugging and transparency tools
-
-**Type of Personal Data:**
-- Identity data: Email, name, user ID, organization ID
-- Usage data: Agent runs, agent prompts and responses, transcriptions
-- Technical data: IP address, user agent (for security purposes)
-- Voice recordings: Audio from voice-based agents; incl. voiceprints linked to self-chosen names (biometric data, Art. 9 — see §2.3; optional feature)
-- Uploaded files: Submitted and retrieved documents
-- Any Personal Data, including special category data (GDPR Art. 9(1)) and Personal Data subject to national law requirements, where introduced by Partner — Partner is the data controller for all such data and bears sole responsibility for the applicable legal basis (see §2.3)
-
-**Categories of Data Subjects:**
-- Partner's end-users (employees, customers, contractors)
-
-## 4. LogicNodes Obligations
+If the processing involves personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, genetic data or biometric data for the purpose of uniquely identifying a natural person, data concerning health or a person’s sex life or sexual orientation, or data relating to criminal convictions and offences (“sensitive data”), the processor shall apply specific restrictions and/or additional safeguards.
 
-### 4.1 Confidentiality
+##### 7.6. Documentation and compliance {#clause-7-6}
 
-LogicNodes shall ensure that all personnel authorized to process Personal Data:
-1. Are subject to confidentiality obligations (employment contracts, NDAs)
-2. Have completed mandatory security awareness training and mandatory personal data and GDPR training before being granted access
-3. Access Personal Data only as necessary for their role
+(a) The Parties shall be able to demonstrate compliance with these Clauses.
 
-### 4.2 Security Measures
+(b) The processor shall deal promptly and adequately with inquiries from the controller about the processing of data in accordance with these Clauses.
 
-LogicNodes implements appropriate technical and organizational measures to protect Personal Data, including:
+(c) The processor shall make available to the controller all information necessary to demonstrate compliance with the obligations that are set out in these Clauses and stem directly from Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725. At the controller’s request, the processor shall also permit and contribute to audits of the processing activities covered by these Clauses, at reasonable intervals or if there are indications of non-compliance. In deciding on a review or an audit, the controller may take into account relevant certifications held by the processor.
 
-**Technical Measures:**
-- Encryption at rest (database, secrets, storage)
-- Encryption in transit (TLS 1.2 or higher; HTTPS enforcement)
-- Multi-tenant isolation (RLS policies, application-layer access controls)
-- Access controls (JWT-based authentication, role-based permissions)
-- Audit logging (5 years — see App. B §12)
-- Rate limiting (abuse prevention)
-- Automated backups (daily, encrypted)
+(d) The controller may choose to conduct the audit by itself or mandate an independent auditor. Audits may also include inspections at the premises or physical facilities of the processor and shall, where appropriate, be carried out with reasonable notice.
 
-**Organizational Measures:**
-- Background checks for employees with production access
-- Least-privilege access principle
-- Incident response plan (24-hour response time)
-- Security awareness training (annual)
-- Vendor risk management (sub-processor reviews)
-- NDA and mandatory personal data/GDPR training required before any management access is granted
-- All staff actions tied to an accountable staff member and audit-logged
-- Management access revoked immediately upon termination of employment or contractor agreement
+(e) The Parties shall make the information referred to in this Clause, including the results of any audits, available to the competent supervisory authority/ies on request.
 
-**Compliance (forward-looking):**
-- SOC 2 Type II preparations underway (report targeted 2026/2027; not yet certified)
-- Annual penetration testing (first engagement scheduled Q1 2027, annual cadence thereafter)
-- Automated vulnerability scanning (via GitHub Dependabot)
+##### 7.7. Use of sub-processors {#sub-processors}
 
-### 4.3 Data Subject Requests
+(a) OPTION 2: GENERAL WRITTEN AUTHORISATION: The processor has the controller’s general authorisation for the engagement of sub-processors from an agreed list. The processor shall specifically inform in writing the controller of any intended changes of that list through the addition or replacement of sub-processors at least 14 days in advance, thereby giving the controller sufficient time to be able to object to such changes prior to the engagement of the concerned sub-processor(s). The processor shall provide the controller with the information necessary to enable the controller to exercise the right to object.
 
-LogicNodes shall assist Partner in fulfilling Data Subject rights under Data Protection Laws. LogicNodes will assist **without undue delay**.
+(b) Where the processor engages a sub-processor for carrying out specific processing activities (on behalf of the controller), it shall do so by way of a contract which imposes on the sub-processor, in substance, the same data protection obligations as the ones imposed on the data processor in accordance with these Clauses. The processor shall ensure that the sub-processor complies with the obligations to which the processor is subject pursuant to these Clauses and to Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725.
 
-**Right to Access (GDPR Art. 15):**
-- Export of agent run history via platform UI or upon request to kontakt@logicnodes.ai
-- JSON format for machine-readable export
-- Response time: Within 30 days
+(c) At the controller’s request, the processor shall provide a copy of such a sub-processor agreement and any subsequent amendments to the controller. To the extent necessary to protect business secret or other confidential information, including personal data, the processor may redact the text of the agreement prior to sharing the copy.
 
-**Right to Rectification (GDPR Art. 16):**
-- Partner may update end-user identity data (name, email) via the platform
-- Changes reflected immediately
+(d) The processor shall remain fully responsible to the controller for the performance of the sub-processor’s obligations in accordance with its contract with the processor. The processor shall notify the controller of any failure by the sub-processor to fulfil its contractual obligations.
 
-**Right to Erasure (GDPR Art. 17):**
-- User/organization deletion via platform UI or upon request to kontakt@logicnodes.ai
-- Cascading deletes ensure complete removal
-- Deletion timeline: Immediate (production), 30 days (backups)
+(e) The processor shall agree a third party beneficiary clause with the sub-processor whereby - in the event the processor has factually disappeared, ceased to exist in law or has become insolvent - the controller shall have the right to terminate the sub-processor contract and to instruct the sub-processor to erase or return the personal data.
 
-**Right to Data Portability (GDPR Art. 20):**
-- Data can be exported in JSON format via platform UI or upon request to kontakt@logicnodes.ai
-- Structured, machine-readable data
+##### 7.8. International transfers {#transfers}
 
-**Right to Restrict Processing (GDPR Art. 18):**
-- Partner can disable user accounts
-- Processing stopped (data retained but not used)
+(a) Any transfer of data to a third country or an international organisation by the processor shall be done only on the basis of documented instructions from the controller or in order to fulfil a specific requirement under Union or Member State law to which the processor is subject and shall take place in compliance with Chapter V of Regulation (EU) 2016/679 or Regulation (EU) 2018/1725.
 
-**Right to Object (GDPR Art. 21):**
-- Partner evaluates objection and instructs LogicNodes
-- If valid, data deleted via platform UI or upon request to kontakt@logicnodes.ai
+(b) The controller agrees that where the processor engages a sub-processor in accordance with Clause 7.7. for carrying out specific processing activities (on behalf of the controller) and those processing activities involve a transfer of personal data within the meaning of Chapter V of Regulation (EU) 2016/679, the processor and the sub-processor can ensure compliance with Chapter V of Regulation (EU) 2016/679 by using standard contractual clauses adopted by the Commission in accordance with of Article 46(2) of Regulation (EU) 2016/679, provided the conditions for the use of those standard contractual clauses are met.
 
-**Assistance:**
-LogicNodes will respond to Partner requests within 5 business days and provide reasonable assistance (documentation, API guidance, technical support).
+#### Clause 8 – Assistance to the controller {#assistance}
 
-### 4.4 Data Breach Notification
+(a) The processor shall promptly notify the controller of any request it has received from the data subject. It shall not respond to the request itself, unless authorised to do so by the controller.
 
-In the event of a Data Breach, LogicNodes shall:
+(b) The processor shall assist the controller in fulfilling its obligations to respond to data subjects’ requests to exercise their rights, taking into account the nature of the processing. In fulfilling its obligations in accordance with (a) and (b), the processor shall comply with the controller’s instructions
 
-**Legal Commitment (GDPR Art. 33):**
-LogicNodes shall notify Partner **without undue delay** and, where feasible, within 72 hours of becoming aware of the Data Breach.
+(c) In addition to the processor’s obligation to assist the controller pursuant to Clause 8(b), the processor shall furthermore assist the controller in ensuring compliance with the following obligations, taking into account the nature of the data processing and the information available to the processor:
 
-**Internal SLA Target (within 24 hours):**
-1. Contain the breach (stop unauthorized access)
-2. Notify Partner via email (security contact)
-3. Provide preliminary incident report (scope, affected data, root cause)
+(1) the obligation to carry out an assessment of the impact of the envisaged processing operations on the protection of personal data (a ‘data protection impact assessment’) where a type of processing is likely to result in a high risk to the rights and freedoms of natural persons;
 
-**Follow-Up Actions (within 72 hours):**
-1. Detailed incident report (timeline, impact assessment, affected Data Subjects)
-2. Remediation plan (steps taken, preventive measures)
-3. Assistance with Supervisory Authority notification (if required by GDPR Art. 33)
+(2) the obligation to consult the competent supervisory authority/ies prior to processing where a data protection impact assessment indicates that the processing would result in a high risk in the absence of measures taken by the controller to mitigate the risk;
 
-**Partner Obligations:**
-- Partner is responsible for notifying Data Subjects (if required by GDPR Art. 34)
-- LogicNodes will provide reasonable assistance (affected user lists, impact analysis)
+(3) the obligation to ensure that personal data is accurate and up to date, by informing the controller without delay if the processor becomes aware that the personal data it is processing is inaccurate or has become outdated;
 
-### 4.5 Data Protection Impact Assessment (DPIA)
+(4) the obligations in Article 32 of Regulation (EU) 2016/679.
 
-LogicNodes shall provide reasonable assistance if Partner is required to conduct a DPIA under GDPR Article 35, including:
-- Description of processing operations
-- Security measures implemented
-- Risk assessment (data breach likelihood, impact)
-- Sub-processor information
+(d) The Parties shall set out in Annex III the appropriate technical and organisational measures by which the processor is required to assist the controller in the application of this Clause as well as the scope and the extent of the assistance required.
 
-### 4.6 Prior Consultation
+#### Clause 9 – Notification of personal data breach {#breach}
 
-If a DPIA indicates high risk and Partner must consult a Supervisory Authority (GDPR Art. 36), LogicNodes will provide necessary information and assistance. Any disclosures will be limited to information strictly necessary for the consultation.
+In the event of a personal data breach, the processor shall cooperate with and assist the controller for the controller to comply with its obligations under Articles 33 and 34 of Regulation (EU) 2016/679 or under Articles 34 and 35 of Regulation (EU) 2018/1725, where applicable, taking into account the nature of processing and the information available to the processor.
 
-## 5. Sub-Processing
+##### 9.1 Data breach concerning data processed by the controller {#clause-9-1}
 
-### 5.1 Authorized Sub-Processors
+In the event of a personal data breach concerning data processed by the controller, the processor shall assist the controller:
 
-Partner grants general authorization for LogicNodes to engage Sub-Processors, subject to the conditions in this section.
+(a) in notifying the personal data breach to the competent supervisory authority/ies, without undue delay after the controller has become aware of it, where relevant/(unless the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons);
 
-**Current Sub-Processors:**
+(b) in obtaining the following information which, pursuant to Article 33(3) of Regulation (EU) 2016/679, shall be stated in the controller’s notification, and must at least include:
 
-**Complete Sub-Processor List:** https://legal.logicnodes.ai/en/subprocessors
+(1) the nature of the personal data including where possible, the categories and approximate number of data subjects concerned and the categories and approximate number of personal data records concerned;
 
-**Summary:**
+(2) the likely consequences of the personal data breach;
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
+(3) the measures taken or proposed to be taken by the controller to address the personal data breach, including, where appropriate, measures to mitigate its possible adverse effects.
 
-The authoritative and up-to-date list of Sub-Processors is maintained at https://legal.logicnodes.ai/en/subprocessors and is updated with 7 days' advance notice of changes.
+Where, and insofar as, it is not possible to provide all this information at the same time, the initial notification shall contain the information then available and further information shall, as it becomes available, subsequently be provided without undue delay.
 
-**Bring Your Own Key (BYOK) — AI Inference Services:**
-Partner may at any time choose to use their own API keys for AI services. When own keys are used, the AI provider processes data directly on Partner's behalf and is Partner's direct processor — not LogicNodes' sub-processor.
+(c) in complying, pursuant to Article 34 of Regulation (EU) 2016/679, with the obligation to communicate without undue delay the personal data breach to the data subject, when the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons.
 
-**Sub-Processors of Sub-Processors:** Sub-processors may engage their own sub-processors (e.g., Supabase uses AWS; Vercel uses AWS/Google Cloud; Hetzner processes data exclusively in its own EU data centres). These are covered under respective vendor DPAs.
+##### 9.2 Data breach concerning data processed by the processor {#clause-9-2}
 
-### 5.2 Sub-Processor Requirements
+In the event of a personal data breach concerning data processed by the processor, the processor shall notify the controller without undue delay after the processor having become aware of the breach. Such notification shall contain, at least:
 
-LogicNodes shall ensure that all Sub-Processors (excluding BYOK-selected AI providers, which are Partner's direct processors):
-1. Are bound by data protection obligations equivalent to this DPA
-2. Implement appropriate technical and organizational security measures
-3. Are bound by Data Processing Agreements or equivalent contractual mechanisms, including Standard Contractual Clauses (SCC EU 2021/914) for processors outside the EEA
-4. Undergo regular security assessments
+(a) a description of the nature of the breach (including, where possible, the categories and approximate number of data subjects and data records concerned);
 
-**Scope of LogicNodes' obligations:** LogicNodes ensures each Sub-Processor has signed a GDPR-compliant data processing agreement and, where required, Standard Contractual Clauses. LogicNodes does not guarantee that Sub-Processors hold any security certifications (such as SOC 2 or ISO 27001) unless expressly stated in this DPA.
+(b) the details of a contact point where more information concerning the personal data breach can be obtained;
 
-### 5.3 New Sub-Processors
+(c) its likely consequences and the measures taken or proposed to be taken to address the breach, including to mitigate its possible adverse effects.
 
-**Notification:**
-LogicNodes will notify Partner at least **7 days** before engaging new Sub-Processors or materially changing existing Sub-Processors.
+Where, and insofar as, it is not possible to provide all this information at the same time, the initial notification shall contain the information then available and further information shall, as it becomes available, subsequently be provided without undue delay.
 
-**Notification Method:**
-- Email to Partner's security contact
-- Update to the public sub-processor page at https://legal.logicnodes.ai/en/subprocessors
+The Parties shall set out in Annex III all other elements to be provided by the processor when assisting the controller in the compliance with the controller’s obligations under Articles 33 and 34 of Regulation (EU) 2016/679.
 
-**Objection:**
-Partner may object to new Sub-Processor on reasonable data protection grounds by notifying LogicNodes within 7 days.
+### SECTION III – FINAL PROVISIONS {#section-iii}
 
-**If Partner Objects:**
-- LogicNodes will not engage the Sub-Processor
-- OR: LogicNodes will work with Partner to address concerns
-- OR: If no alternative, Partner may terminate the Terms & Conditions (no penalty)
+#### Clause 10 – Non-compliance with the Clauses and termination {#clause-10}
 
-### 5.4 Sub-Processor Liability
+(a) Without prejudice to any provisions of Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725, in the event that the processor is in breach of its obligations under these Clauses, the controller may instruct the processor to suspend the processing of personal data until the latter complies with these Clauses or the contract is terminated. The processor shall promptly inform the controller in case it is unable to comply with these Clauses, for whatever reason.
 
-LogicNodes remains fully liable to Partner for Sub-Processor performance. If Sub-Processor fails to fulfill data protection obligations, LogicNodes is liable to Partner as if LogicNodes had performed the processing. This liability does not apply to AI services that Partner uses via their own API keys (BYOK), as those providers are in that case Partner's direct processors.
+(b) The controller shall be entitled to terminate the contract insofar as it concerns processing of personal data in accordance with these Clauses if:
 
-## 6. International Data Transfers
+(1) the processing of personal data by the processor has been suspended by the controller pursuant to point (a) and if compliance with these Clauses is not restored within a reasonable time and in any event within one month following suspension;
 
-### 6.1 Data Location
+(2) the processor is in substantial or persistent breach of these Clauses or its obligations under Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725;
 
-**Primary Storage:** European Union (AWS eu-central-1, Frankfurt via Supabase)
+(3) the processor fails to comply with a binding decision of a competent court or the competent supervisory authority/ies regarding its obligations pursuant to these Clauses or to Regulation (EU) 2016/679 and/or Regulation (EU) 2018/1725.
 
-**US Data Residency (Optional):** Partner may request US data residency. Additional fees may apply.
+(c) The processor shall be entitled to terminate the contract insofar as it concerns processing of personal data under these Clauses where, after having informed the controller that its instructions infringe applicable legal requirements in accordance with Clause 7.1 (b), the controller insists on compliance with the instructions.
 
-**Clarification — AI inference:** Regardless of chosen data storage region, standard platform use involves agent prompts and responses being transmitted to LLM providers (OpenAI, Anthropic, Google Cloud, xAI) with servers in the USA at each agent run. These inference calls constitute international data transfers covered by SCCs and the respective Sub-Processors' DPAs as described in §5 and Appendix C. Partner can reduce the scope of such transfers by using their own API keys (BYOK), whereby the LLM provider becomes Partner's direct processor.
+(d) Following termination of the contract, the processor shall, at the choice of the controller, delete all personal data processed on behalf of the controller and certify to the controller that it has done so, or, return all the personal data to the controller and delete existing copies unless Union or Member State law requires storage of the personal data. Until the data is deleted or returned, the processor shall continue to ensure compliance with these Clauses.
 
-**EU-only data processing:** If Partner has activated EU-only data processing (§2.4), all Personal Data — including AI inference calls — is processed and stored exclusively within the EU. No international transfers to LLM providers outside the EU take place, and the AI inference clarification above does not apply.
+---
 
-### 6.2 Transfer Mechanisms
+## Part B: Supplementary terms
 
-**Default:** Data stored in EU (no international transfer for EU customers)
+### B.1 Scope
 
-For transfers of Personal Data to countries without an adequacy decision (if Partner requests US residency), LogicNodes relies on:
+Part B applies to all personal data LogicNodes processes for the Customer in Logi AI, as described in [Annex II](#annex-ii).
 
-**Standard Contractual Clauses (SCCs):**
-- EU Commission Decision 2021/914 (Module 2: Controller to Processor)
-- Incorporated by reference into this DPA
-- Full text available at: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
+### B.2 How this DPA is concluded {#acceptance}
 
-**UK Addendum / IDTA:** For transfers subject to UK law, the ICO International Data Transfer Addendum (or IDTA) applies by incorporation.
+1. The Customer accepts this DPA by accepting the [Terms & Conditions](/en/terms/), without a separate signature. Acceptance counts as the Customer's signature of the clauses and of Annex I, and its date is the signature and accession date.
+2. LogicNodes accepts this DPA by offering it with the Terms.
+3. On request to kontakt@logicnodes.ai, LogicNodes provides a copy signed by LogicNodes.
+4. This DPA covers every organization in the Customer's workspace.
 
-**Swiss Addendum:** For transfers subject to Swiss FADP, references to the GDPR and "EU" in the SCCs shall be read, mutatis mutandis, as references to the FADP and "Switzerland".
+### B.3 Definitions
 
-**Supabase SCCs:**
-- Supabase has signed SCCs with LogicNodes
-- LogicNodes has signed SCCs with Partner (via this DPA)
+Terms defined in the GDPR (Regulation (EU) 2016/679) have the meaning given there (Clause 3). In addition:
 
-### 6.3 Additional Safeguards
+- **"Data Protection Laws"**: all applicable privacy and data protection laws, including the GDPR.
+- **"Customer"**: the business that has accepted the Terms & Conditions and holds a workspace in Logi AI: LogicNodes' contracting party and the controller under this DPA (for Clients, see [B.4](#roles)).
+- **"Client"**: a business for which the Customer holds an organization in its own workspace. A Client has no agreement with LogicNodes.
+- **"Workspace"**: the Customer's account in Logi AI, holding the plan, billing, seats and settings, and one or more organizations.
+- **"Organization"**: a business unit in a workspace, to which the data in Logi AI belongs.
+- **"Workspace Admin"**: a person holding the workspace admin seat, who manages the workspace's settings and reaches every organization in the workspace.
+- **"Billing Contact"**: the workspace's billing contact e-mail address.
+- **"Services"**: Logi AI and its features.
+- **"Sub-processor"**: a third party engaged by LogicNodes to process personal data on behalf of the Customer.
+- **"Standard processing"** (the default) and **"EU processing"**: the two settings for where processing happens ([B.5](#processing-modes)).
 
-In addition to SCCs, LogicNodes implements supplementary measures required by Schrems II:
+### B.4 Roles {#roles}
 
-**Encryption:**
-- Data encrypted at rest with AES-256 (database, secrets, storage)
-- Transport encryption with TLS 1.2 or higher
-- HTTPS enforcement with HSTS headers
+| Situation | Controller | Processor | Sub-processor |
+|---|---|---|---|
+| The Customer's own organizations | The Customer | LogicNodes | LogicNodes' sub-processors ([Annex IV](#annex-iv)) |
+| Organizations the Customer holds for a Client | The Client | The Customer | LogicNodes, and LogicNodes' sub-processors under it |
 
-**Key Management:**
-- AWS KMS-managed encryption keys
-- Automatic key rotation at least annually
-- Access to keys limited to service role
-- All decrypt operations audit-logged
+LogicNodes' contract is with the Customer only, and notices under this DPA go to the Customer. One workspace can hold both kinds of organization.
 
-**Access Controls:**
-- Multi-tenant isolation via PostgreSQL Row-Level Security (RLS)
-- JWT-based authentication (RS256, 1-hour expiration)
-- Role-based access control (admin, member, viewer)
-- Application-layer access controls (cross-tenant access prevented by design)
-- Least-privilege principle for employee access
+**Organizations held for Clients.** LogicNodes is the Customer's sub-processor under Article 28(4) GDPR. The Customer accepts Part A as the processor that engages LogicNodes: it exercises the controller's rights, receives the controller's notices and passes on its Client's instructions through the platform and in writing. The obligations in this DPA apply to LogicNodes as the obligations the Customer imposes on its sub-processor. The Customer is responsible for a data processing agreement with each Client that authorises LogicNodes and its sub-processors, for informing the Client of sub-processor changes (Clause 7.7), and for passing on the Client's requests, objections and audit requests.
 
-**Data Minimization:**
-- Configurable retention periods (1-90 days for operational data)
-- Automatic daily cleanup (2:00 AM UTC)
-- No use of customer data for AI model training or analytics
-- Purpose limitation enforced by design
+**LogicNodes as independent controller.** LogicNodes is an independent controller, outside this DPA and under the [Privacy Policy](/en/privacy-policy/), for:
 
-**Transparency & Oversight:**
-- Audit logging (5 years — see App. B §12)
-- Data export APIs (JSON format, machine-readable)
-- Partner access to audit logs via platform UI or by request
-- Annual security assessments
+- the accounts and sign-in of the Customer's people, and the Customer's billing, contact and contract data;
+- its own audit, security and Support Visit records and server logs;
+- support requests and other correspondence with LogicNodes.
 
-**Government Access Requests:**
-- We will promptly notify Partner unless legally prohibited
-- We will use reasonable legal means to challenge or narrow over-broad requests
-- We will disclose only the minimum Personal Data required by law
-- All government requests will be documented and reported to Partner
+Where the same data is also processed for the Customer, LogicNodes processes it as processor for the Customer's purposes, and is controller only for the purposes above. Audit-log extracts for the Customer's organizations ([Annex III](#annex-iii), section 9) are provided as processor.
 
-### 6.4 Government Access Requests
+### B.5 Processing modes {#processing-modes}
 
-If LogicNodes receives a lawful request from government authorities to access Personal Data:
-1. Promptly notify Partner unless legally prohibited;
-2. Use reasonable legal means to challenge or narrow the request;
-3. Disclose only the minimum Personal Data required by law, and document the request and disclosure.
+Which feature is processed where is set out on the sub-processor list under [Where processing happens](/en/subprocessors/#where-processing-happens), which is part of this DPA. Where they differ, this DPA prevails. LogicNodes changes that section only under [B.12](#sub-processor-terms) and [B.22](#amendments).
 
-## 7. Data Retention & Deletion
+1. **Standard processing is the default.** The default AI model is Claude through Anthropic's API (USA). Web search (Brave, USA) and the voice features transcription, live dictation and read-aloud (ElevenLabs, USA, whose terms do not allow special category data) are on under standard processing; a Workspace Admin turns them off only by switching on EU processing. The Customer can choose AI providers outside the EU ([Annex IV](#annex-iv)). Under either setting, push notifications through Apple and Google (USA) carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never names, the organization's name, approval titles or content.
+2. **EU processing.** AI models run only on the EU routes in [Annex IV](#annex-iv), by default Claude through Google Cloud Vertex AI (EU), and Mistral AI (France)<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->. A model call with no EU route is refused, never moved outside the EU. Web search and the voice features are off. The workspace's own AI accounts ([B.12](#sub-processor-terms)) are used only where set to an EU region (for a custom deployment, as the Customer declares).
+3. **The setting.** EU processing applies to an organization when it or its workspace is set to it. Only Workspace Admins change the setting, in the settings or by asking Logi. Switching EU processing off always waits for a person on a card, also when someone chose not to be asked ([Terms §8.3](/en/terms/#ai-outputs)), and the card and the settings warn that special category and criminal-offence data belong only under EU processing. Changes are audit-logged.
+4. **The choice is an instruction.** Under standard processing, each use of a sub-processor available only under standard processing is the Customer's documented instruction (Clauses 7.1 and 7.8(a)) to use it and to transfer personal data to it, for processing in the USA under the EU-US Data Privacy Framework or the SCCs ([B.13](#transfer-terms)). The Customer is responsible for not sending through them special category or criminal-offence data ([B.6](#sensitive-data)) or data the provider's terms do not allow, and for whether standard processing suits its data.
 
-### 7.1 Retention Periods
+### B.6 Sensitive data and the Customer's responsibility (Clause 7.5) {#sensitive-data}
 
-| Data Type | Retention | Deletion Method |
-|-----------|-----------|-----------------|
-| Agent runs, events | 1-90 days (Partner-configurable) | Automatic daily cleanup |
-| Transcriptions | 1-90 days (Partner-configurable) | Automatic daily cleanup |
-| Agent execution context (checkpoints) | 1-90 days (Partner-configurable) | Automatic daily cleanup |
-| User account data | Until deletion request | Manual or Partner-initiated |
-| Identity tombstone (deleted user) | 5 years from account deletion | Automatic after 5 years |
-| Billing-linked identity records | 5 years from end of financial year (Bogføringsloven §10) | Automatic after 5 years |
-| Audit logs | 5 years from date of event | Automatic after 5 years |
+**Sensitive data only under EU processing.** The Customer may process special category data (Article 9 GDPR) and criminal-offence data (Article 10 GDPR) in organizations under EU processing, with the restrictions and safeguards in [Annex II](#annex-ii).
 
-Backups are encrypted at rest (AES-256).
+**Not through standard-only features, and not by e-mail.** The Customer must not send such data through providers or features available only under standard processing ([B.5](#processing-modes)), including web search and the voice features, or by e-mail through Logi AI. People using web search keep sensitive data out of search queries. This is the Customer's responsibility: LogicNodes does not inspect content, so the platform does not check it.
 
-### 7.2 End of Service
+**The Customer's legal basis.** The Customer, as controller, is solely responsible for a valid legal basis under the GDPR and national law (in Denmark the Danish Data Protection Act) for all personal data put into the Services, including a condition in Article 9(2) and compliance with Article 10, and for compliance with Article 22 GDPR where its use involves automated decision-making; LogicNodes does not implement Article 22 safeguards on the Customer's behalf.
 
-Upon termination or expiration of the Terms & Conditions, LogicNodes shall (at Partner's choice):
+**Lawfulness of instructions.** LogicNodes does not systematically check instructions or content, and is not liable for the Customer's own failure to comply with the law. Clause 7.1(b) and LogicNodes' duties as processor, including security (Article 32 GDPR and Clause 7.4), are not affected.
 
-**Option A: Delete**
-- Delete all Personal Data within 30 days
-- Provide written certification of deletion, signed by an authorized representative
+**Data protection impact assessment.** The Customer is solely responsible for any DPIA its processing requires under Article 35 GDPR, and must notify LogicNodes before starting processing that requires prior consultation under Article 36. LogicNodes assists under Clause 8(c) and [B.14](#assistance-terms).
 
-**Option B: Return**
-- Export all Personal Data in JSON format
-- Provide to Partner within 30 days
-- Delete after Partner confirms receipt
+### B.7 Instructions (Clause 7.1) {#instructions}
 
-**Exception:** LogicNodes may retain Personal Data to the extent required by applicable law (e.g., audit logs for compliance).
+LogicNodes processes personal data on the Customer's documented instructions, given through the platform or in writing to kontakt@logicnodes.ai, including on transfers to third countries ([B.13](#transfer-terms)). The following are documented instructions:
 
-### 7.3 Partner-Initiated Deletion
+- **Configuration:** the Customer's workspace and organization settings, agents, apps, packages and knowledge.
+- **Conversations and approvals:** what the Customer's people ask Logi and agents to do, and their answers on approval cards, including a choice not to be asked again.
+- **Triggers** set up by the Customer's people (schedules, webhooks, e-mail addresses, file watches). A trigger's set-up (prompt, agent, and the agent's instructions, tools and approval settings) is the Customer's standing instruction, also when it runs unattended. Arriving content is handled within that set-up and cannot change it, though it can steer what is done within it, including code run from an approved card ([Terms §8.3, §8.5](/en/terms/#ai-outputs)); the Customer decides who may send to its triggers ([Terms §8](/en/terms/#ai-outputs)).
+- **Connections** made by the Customer's people, used as in [Terms §9.1](/en/terms/#integrations). A person who connects their own account brings that account's data into the organization's conversations.
+- **Bank Connect:** connecting it instructs LogicNodes to fetch the Customer's account data until it is disconnected, store it in the organization and send the payments asked for under the organization's settings. Every payment sent under those settings is an instruction to disclose the payment data (payer account, payee name and account, amount, date and reference) to the Customer's bank ([Terms §9.3](/en/terms/#bank-connect)).
+- **Deletion** of data, people, organizations and the workspace, through the platform or in writing to kontakt@logicnodes.ai.
+- **Reporting a Package Issue:** an instruction to send it to the package's creator ([B.10](#package-issues)).
 
-Partner may delete data at any time via:
-- Platform UI
-- Written request to kontakt@logicnodes.ai
+### B.8 Integrations and connections {#integrations}
 
-LogicNodes will delete immediately from production database (synchronous CASCADE) and purge from backups within 30 days.
+When LogicNodes fetches data from, or sends data to, a service the Customer's people connect, it does so on the Customer's instruction ([B.7](#instructions)). The connected service processes the data under the Customer's own agreement with it and is not LogicNodes' sub-processor. Integrations LogicNodes runs on its own accounts, such as web search and e-mail, use the sub-processors in [Annex IV](#annex-iv).
 
-Audit logs are exempt from this section. They cannot be deleted on Partner or end-user request.
+**Bank Connect.** LogicNodes fetches the Customer's account statements, reports and notifications from its bank, and sends payment files to the bank on the Customer's instruction ([Terms §9.3](/en/terms/#bank-connect)). The bank is an independent controller, and the IT providers that run Bank Connect process data for the banks; neither is LogicNodes' sub-processor. Sending a payment file to the Customer's bank is a disclosure to an independent controller.
 
-## 8. Audit & Compliance
+### B.9 Apps used by people outside the Customer {#apps}
 
-### 8.1 Partner Audit Rights
+**App Users** open the Customer's apps without a seat in its workspace: outsiders who sign in with an e-mail code, and anonymous visitors on a public link. For their personal data, the Customer is controller and LogicNodes its processor. The Customer gives App Users its own privacy notice and is responsible for any consent its app needs, including for what the app stores in their browser ([cookie notice](/en/cookie-notice/)).
 
-Partner has the right to audit LogicNodes' compliance with this DPA, subject to:
+### B.10 Packages, apps and Package Issues {#package-issues}
 
-**Frequency:** Once per calendar year (or more if Data Breach occurs)
+**Installed packages and apps.** A package or app installed from another organization runs in the installer's organization as part of the Customer's configuration ([B.7](#instructions)), and the installer is responsible for it, including its lawful processing of personal data. Its creator is not a processor under this DPA, unless its Marketplace page states what the creator is responsible for; that ends if the installer changes it.
 
-**Scope:**
-- Security measures (documentation review)
-- Sub-Processor agreements
-- Data retention policies
-- Incident response procedures
+**Package Issues.** When a person reports a problem with a package installed from another organization, Logi writes a **Package Issue** and sends it to the creator's organization on that person's instruction. It holds demo values in place of real ones, a masked excerpt (people, personal numbers, accounts, e-mail addresses and phone numbers masked) and a shape-only trace (types and lengths, never values), and the state of the installation, not who wrote the messages. Closed Package Issues are deleted 24 months after closing. Sending one is the installer's instruction and responsibility, including any personal data left in it. The creator receives it as the installer's chosen recipient, not as LogicNodes' sub-processor, may use it only to fix the package for that installer, keeps it confidential and must not contact anyone named in it ([Terms §7.3](/en/terms/#packages)).
 
-**Method:**
-- **Primary:** Remote audit via documentation review, security questionnaire, and Q&A
-- **Alternative:** Where available, LogicNodes may satisfy audit requests by providing recent third-party assessments (e.g., SOC 2 report when available, penetration test summaries under NDA)
-- **On-Site:** On-site audit only if remote methods are insufficient to address reasonable audit concerns, with 60 days' advance notice, during business hours, and limited to reasonable duration (1-2 business days)
+### B.11 Staff access and support visits (Clause 7.4(b)) {#staff-access}
 
-**Confidentiality:**
-Partner agrees to sign NDA and limit access to confidential information.
+LogicNodes staff reach the Customer's data only through a **Support Visit** (access to an organization's data through the platform's support tools), as set out here, and only a limited number of staff bound by an NDA and trained in security and GDPR.
 
-**Costs:**
-- First remote audit per year: No charge
-- On-site audits: Reasonable costs (to be agreed in advance)
-- Additional audits: Reasonable costs (to be agreed)
+**Support access setting.** Each organization has a support access setting in Settings → Support, **on by default**. The Customer agrees to Support Visits by accepting the Terms & Conditions. The organization's editors or Workspace Admins can switch it off.
 
-Audits must not unreasonably disrupt LogicNodes' operations and shall not require access to other customers' data or proprietary systems unrelated to Partner's data processing.
+**Kinds of Support Visit:**
 
-### 8.2 LogicNodes Certifications
+- **Standing visit:** while support access is on, staff may open a visit to one organization for up to 24 hours without a request, with a one-line reason the organization sees. Staff can read conversations but do not act as anyone.
+- **Visit as a person:** staff may visit as a person for up to 24 hours, with a reason and freshly confirmed two-step sign-in, in that person's organizations with support access on or within a Customer-approved window (below). Staff can do what that person can, except take over the account, see secrets or voice data, touch money, change support access, use outside AI or mark things read.
+- **Customer-approved window:** when support access is off, staff ask first, and an editor or Workspace Admin may approve a window of 1 hour to 7 days, at Can use or Can edit, with or without conversations.
+- **Emergency access:** only for security, abuse or a legal request (handled under B.18), staff with freshly confirmed two-step sign-in and a written reason may open access without approval for 1 to 24 hours, also when support access is off. It never opens other people's conversations and never acts as a person.
 
-LogicNodes will maintain industry-standard security practices and provide documentation upon reasonable request:
-- SOC 2 Type II report (when available)
-- Penetration test summary reports (annual, under NDA when available)
-- Sub-processor security documentation (DPAs, vendor security pages, available certifications)
-- Security policies and procedures documentation
-- Responses to standard security questionnaires (CAIQ, SIG, VSA)
+Staff never answer in a conversation. A visit can be ended at any time; a visit as a person by that person or a Workspace Admin.
 
-## 9. Liability & Indemnification
+**Notices.** When a visit opens, the organization's editors and Workspace Admins (and, for a visit as a person, that person and their Workspace Admins) are notified at once in their Inbox and, where push is on, by push; emergency access also by e-mail.
 
-### 9.1 Limitation of Liability
+**Records.** Every visit, the conversations opened and the changes made are listed in Settings → Support for 3 years, and audit-logged with the staff member's identity, their IP address and the time. The audit record is LogicNodes' own controller record, kept for 5 years ([B.4](#roles)).
 
-Each party is liable for losses directly caused by a breach of this DPA. Neither party is liable for indirect losses, consequential damages, or loss of data, unless the loss is caused by willful misconduct or gross negligence. These limitations do not apply where prohibited by law, including in the event of a breach of the GDPR.
+**AI use during a visit** is paid by LogicNodes, unless a visit as a person is set to count toward the Customer's credits (off by default; marked in Settings → Support).
 
-### 9.2 Controller Indemnity
+**Support requests.** A resolved support request closes after 14 days without new messages, and staff then lose access to the conversations attached to it.
 
-Notwithstanding §9.1, Partner shall indemnify, defend, and hold harmless LogicNodes from any claims, losses, fines, penalties, and reasonable legal costs arising from Partner's failure to comply with its obligations under §2.3, including Supervisory Authority investigations or enforcement actions and Data Subject claims under GDPR Article 82 directed at LogicNodes. Where LogicNodes is held jointly liable under GDPR Article 82 in connection with Personal Data introduced by Partner in breach of §2.3, Partner shall reimburse LogicNodes for any amounts paid to Data Subjects or authorities.
+**Permitted purposes.** Staff open a Support Visit only to resolve issues raised by the Customer or its people, or to find and fix unintended platform behaviour. They see only the data needed and use, store or handle Customer data only where strictly necessary; sensitive data seen during a visit is used for nothing else. Billing and account management use account data, not Customer content.
 
-## 10. Term & Termination
+**AI tools.** Staff use Claude Code through Anthropic only for platform work (code, error messages and configuration), set not to train on what it receives and never with Customer data or production logs, so Anthropic is not a sub-processor ([sub-processor list](/en/subprocessors/#eu-processing)). Where support needs Customer data, staff use Claude Code through Google Cloud Vertex AI in the EU ([Annex IV](#annex-iv)).
 
-### 10.1 Term
+### B.12 Sub-processors: details (Clause 7.7) {#sub-processor-terms}
 
-This DPA is effective as of the Effective Date and continues until terminated by either party in accordance with Section 10.2.
+**The agreed list** under Clause 7.7(a) is [Annex IV](#annex-iv). It prevails over the more detailed live [sub-processor list](/en/subprocessors/).
 
-### 10.2 Termination
+**Notice of changes.** LogicNodes gives at least **14 days'** written notice before adding or replacing a sub-processor, or materially changing an existing one, by e-mail to the Workspace Admins and the Billing Contact and by updating the [sub-processor list](/en/subprocessors/).
 
-This DPA terminates automatically upon termination of the Terms & Conditions.
+**Not accepting a change.** Sub-processors apply to the whole platform. Continued use after the notice period is acceptance. A Customer that does not accept a change may close its workspace at any time, without penalty ([Terms & Conditions](/en/terms/) §11.2).
 
-### 10.3 Survival
+**Requirements.** In addition to Clause 7.7(b), LogicNodes ensures that each sub-processor has appropriate security measures, a GDPR-compliant data processing agreement and, where outside the EEA, a transfer mechanism under [B.13](#transfer-terms), and undergoes regular security assessments. LogicNodes guarantees no sub-processor certification (such as SOC 2 or ISO 27001) that this DPA does not state.
 
-The following sections survive termination:
-- Section 4.2 (Security Measures) - until data deleted
-- Section 4.4 (Data Breach Notification) - for breaches occurring during term
-- Section 7 (Data Retention & Deletion) - until data deleted
-- Section 9 (Liability & Indemnification) - for 2 years following termination
+**Sub-processors' own sub-processors** are covered by each sub-processor's agreement with LogicNodes.
 
-## 11. General Provisions
+**The workspace's own AI accounts.** When a workspace's own AI provider account, connected by a Workspace Admin, is used, the provider is the Customer's own processor, not LogicNodes' sub-processor, and Clause 7.7(d) does not extend to it. Content from another organization always runs on LogicNodes' own account.
 
-### 11.1 Governing Law
+Only the services in [Annex IV](#annex-iv) are LogicNodes' sub-processors. Services the Customer connects (integrations, banks, its own AI accounts, outside AI assistants) are not ([B.8](#integrations)).
 
-This DPA is governed by Danish law. For GDPR compliance, EU data protection law applies to the extent required by GDPR Article 28(3)(a). In case of conflict between this DPA and the SCCs with respect to personal data transfers, the SCCs shall prevail.
+### B.13 International transfers: details (Clause 7.8) {#transfer-terms}
 
-### 11.2 Amendments
+**Between the parties.** Both parties are established in the EEA, so no transfer mechanism is needed between them.
 
-LogicNodes may update this DPA by providing at least 7 days' written notice to Partner. Partner may, before the notice period expires, choose to terminate this DPA with effect from the end of the notice period. Continued use of the Services after the notice period expires constitutes acceptance of the updated DPA.
+**Which data leaves the EEA.** Under standard processing, personal data leaves the EEA when it is sent, on the Customer's instruction, to providers available only under standard processing ([B.5](#processing-modes)). For sub-processors that are US-owned or give support from the USA, remote access from outside the EEA and US law can mean a transfer; the mechanism in [Annex IV](#annex-iv) covers it.
 
-### 11.3 Severability
+**Transfer mechanisms.** LogicNodes transfers personal data outside the EEA only to sub-processors in [Annex IV](#annex-iv) and, except as below, only under Chapter V GDPR:
 
-If any provision of this DPA is invalid or unenforceable, the remaining provisions remain in full force and effect. The invalid provision shall be replaced with a valid provision that achieves the original intent.
+- the EU-US Data Privacy Framework (Decision (EU) 2023/1795) where the recipient is certified; otherwise
+- the standard contractual clauses of Decision (EU) 2021/914, Module 3 (processor to processor), as Clause 7.8(b) allows ([full text](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj)), with LogicNodes ApS ([Annex I](#annex-i)), acting on the Customer's instructions, as data exporter and the sub-processors outside the EEA as data importers, covered by the authorisation and 14-day notice in Clause 7.7 and [B.12](#sub-processor-terms).
 
-### 11.4 Entire Agreement
+Where LogicNodes contracts with a sub-processor's entity in the EEA, LogicNodes makes no transfer; any onward transfer is the sub-processor's, under its own mechanism ([Annex IV](#annex-iv)), and the sub-processor remains bound by Clause 7.7. Processing only in the EEA is no transfer.
 
-This DPA constitutes the entire agreement on data processing between the parties.
+**Exceptions.** Apple Inc. (push notifications) has no transfer mechanism, as Apple offers none; it receives only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never content. Brave Software, Inc. (web search) receives search queries under the SCCs in its addendum, which Brave says do not cover the queries; the Customer keeps sensitive data out of searches ([B.6](#sensitive-data)).
 
-### 11.5 Order of Precedence
+**UK and Switzerland.** Transfers subject to UK law use the ICO's International Data Transfer Addendum to the SCCs (or the IDTA). For transfers subject to the Swiss FADP, references to the GDPR and EU law are read as references to the FADP and Swiss law.
 
-In the event of conflict:
-1. This DPA (for data protection matters)
-2. Privacy Policy (for end-user data rights)
+**Supplementary measures.** LogicNodes also applies the measures in [Annex III](#annex-iii): encryption in transit and at rest, secrets handling, access control and data minimisation. They do not stop a recipient from reading content it must process in clear text, as AI models and transcription do.
 
-## 12. Signatures
+### B.14 Assistance to the Customer: details (Clause 8) {#assistance-terms}
 
-**Partner (Data Controller):**
+LogicNodes assists with data subjects' rights through the tools in [Annex III](#annex-iii), section 13, answers requests for assistance within 5 business days and provides reasonable assistance (documentation, technical guidance, support).
 
-Signature: _______________________________  
-Name: [PARTNER AUTHORIZED SIGNATORY]  
-Title: _______________________________  
-Date: _______________________________  
+**Data protection impact assessments and prior consultation (Clause 8(c)(1)–(2)).** LogicNodes provides reasonable assistance with a DPIA, including a description of the processing, the security measures, a risk assessment and information on sub-processors. For a consultation under Article 36 GDPR, it provides the necessary information and assistance, limited to what the consultation strictly needs.
 
-**LogicNodes ApS (Data Processor):**
+### B.15 Personal data breach: timetable (Clause 9) {#breach-timetable}
 
-Signature: _______________________________  
-Name: [LOGICNODES AUTHORIZED SIGNATORY]  
-Title: _______________________________  
-Date: _______________________________  
+This section adds a timetable to Clause 9.2 and, with Clause 9, sets out what LogicNodes provides when assisting with Articles 33 and 34 GDPR.
 
-## Appendix A: Standard Contractual Clauses (SCCs)
+**Notice.** LogicNodes notifies the Customer of a personal data breach concerning its data **without undue delay**, and at the latest within **48 hours** of becoming aware of it, with the information then available.
 
-**EU Commission Decision 2021/914 - Module 2 (Controller to Processor)**
+**Within 24 hours (internal target):**
 
-Full text available at: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
+1. contain the breach;
+2. notify the Customer by e-mail to its Workspace Admins and Billing Contact, naming a contact point;
+3. provide a preliminary report (scope, affected data, root cause).
 
-**Party Details:**
+**Within 72 hours:**
 
-**Data Exporter (Controller):**
-- Name: [PARTNER NAME]  
-- Address: [PARTNER ADDRESS]  
-- Contact: [PARTNER SECURITY CONTACT]  
-- Role: Data Controller
-- Activities: Uses LogicNodes' AI agent platform to process own end-users' data
+1. a detailed report (timeline, impact, affected data subjects);
+2. a remediation plan (steps taken, preventive measures);
+3. assistance with the notification to the supervisory authority, where Article 33 GDPR requires one.
 
-**Data Importer (Processor):**
-- Name: LogicNodes ApS
-- Address: Sletvej 2D, 8310 Tranbjerg, Denmark
-- CVR: DK45318362
-- Contact: legal@logicnodes.ai  
-- Role: Data Processor
-- Activities: Provides embeddable AI agent automation platform (Logi AI)
+Information not yet available follows without undue delay (Clause 9.2). Post-incident reports follow within 5 business days.
 
-**Competent Supervisory Authority:**  
-[Partner's local data protection authority, e.g., Datatilsynet for Denmark]
+**Data subjects.** The Customer communicates a breach to data subjects where Article 34 GDPR requires it. LogicNodes assists (Clause 9.1(c)), for example with lists of affected users and an impact analysis.
 
-**Clause 9 (Use of Sub-Processors):**  
-- General authorization granted (Section 5.1)
-- 7-day notice for new Sub-Processors (Section 5.3)
+**Bank Connect keys.** Where a breach may affect a Bank Connect key or certificate, the Customer asks its bank to block the agreement at once, as only the bank can revoke the certificate. LogicNodes says so in its first notice and then deletes the key.
 
-**Clause 13 (Supervision):**  
-Supervisory Authority: The competent supervisory authority in the country where the Data Exporter is established
+### B.16 How audits are carried out (Clause 7.6) {#audits}
 
-**Clause 17 (Governing Law):**  
-Law of EU Member State where Data Exporter is established
+This section describes how audits are normally carried out; it does not limit the Customer's rights under Clause 7.6.
 
-**Clause 18 (Choice of Forum):**  
-Courts of EU Member State where Data Exporter is established
+**Information.** LogicNodes maintains industry-standard security practices and provides on reasonable request:
 
-**UK Addendum:**  
-Where required, the UK Addendum to the SCCs (version issued by the ICO) forms part of this DPA.
+- penetration test summaries and a SOC 2 Type II report, under NDA, when available ([Annex III](#annex-iii), sections 4 and 11);
+- sub-processor security documentation and, under Clause 7.7(c), copies of sub-processor agreements;
+- security policies and procedures;
+- answers to standard security questionnaires;
+- audit logs for the Customer's organizations.
 
-**Swiss Addendum:**  
-For Swiss FADP transfers, references in the SCCs to the GDPR and EU law shall be read as references to the FADP and Swiss law.
+**Frequency.** Normally once per calendar year, and in addition where there are indications of non-compliance or after a personal data breach.
 
-## Appendix B: Technical and Organizational Measures
+**Scope.** Security measures (documentation review), sub-processor agreements, data retention, incident response procedures, and the audit logs for the Customer's organizations.
 
-**Security Measures Implemented by LogicNodes:**
+**Method.** Audits normally start remotely, with documentation review, a security questionnaire, and questions and answers. The Customer may take the third-party assessments above into account (Clause 7.6(c)). An inspection of premises (Clause 7.6(d)) by the Customer or an independent auditor it mandates takes place with reasonable notice, normally 60 days (shorter where indications of non-compliance or a breach require it), during business hours, and normally within 1–2 business days. The data centres belong to the hosting providers in [Annex IV](#annex-iv).
 
-### 1. Access Control
+**Costs.** Audits within this section are free. For an audit beyond it, or unreasonable in scope, frequency or effort, the parties agree costs beforehand.
 
-**Physical Access:**
-- N/A (cloud-based infrastructure, no on-premise servers)
-- Supabase/AWS manage physical datacenter security (ISO 27001, SOC 2)
+**Confidentiality.** The Customer and its auditor keep LogicNodes' confidential information confidential and sign an NDA where asked.
 
-**System Access:**
-- Strong authentication required for production access (MFA enabled where supported)
-- Key-based authentication (password-based login disabled)
-- Role-based access control (least-privilege principle)
-- Access limited to a small number of authorized personnel who have signed an NDA and completed mandatory security and personal data/GDPR training
-- All production access logged for audit purposes
+**Other customers.** Audits must not unreasonably disrupt LogicNodes' operations and do not include other customers' data or systems unrelated to the Customer's data.
 
-**Data Access:**
-- Row-Level Security (RLS) policies enforce multi-tenant isolation
-- JWT-based authentication (RS256, 1-hour expiration)
-- API key authentication (bcrypt hashing, show-once)
-- Service role access logged to audit logs
+### B.17 End of service, deletion and return (Clause 10(d)) {#deletion}
 
-### 2. Transmission Control
+**End of service.** When the Customer closes its workspace, or the Terms & Conditions otherwise end, the workspace closes over 30 days, frozen and reversible ([Terms & Conditions](/en/terms/) §11.2). The organizations, their data and the workspace are then deleted, and backups roll off within 30 days after that. At the Customer's choice:
 
-**Encryption in Transit:**
-- TLS 1.2+ for all API communication
-- HTTPS enforcement (HTTP redirects to HTTPS)
-- HSTS headers (prevent downgrade attacks)
+- **Delete:** as above. Written certification under Clause 10(d), signed by an authorised representative, is given on request.
+- **Return:** on request to kontakt@logicnodes.ai before the close completes, LogicNodes exports the organizations' data in a structured, commonly used and machine-readable format (such as JSON or CSV) within 10 business days; deletion pauses until the export is delivered. The data is then deleted as above.
 
-**API Security:**
-- Rate limiting on authentication endpoints
-- Input validation and parameterized queries
-- SQL injection prevention (parameterized queries only)
+**Deletion during the service.** The Customer may delete data at any time through the platform or in writing to kontakt@logicnodes.ai. Deletion takes effect after the periods in [Annex II](#annex-ii); backups roll off within 30 days after that.
 
-### 3. Storage Control
+**What is kept.** Audit logs and billing records are LogicNodes' own records ([B.4](#roles)), kept for their periods on the [Data Retention](/en/data-retention/#logs) page after the account concerned is deleted, and not deleted on request.
 
-**Encryption at Rest:**
-- Database encryption (Supabase default, AES-256)
-- Secrets encryption (encrypted vault storage)
-- Storage bucket encryption (AWS S3, AES-256)
-- Key Management: AWS KMS-managed keys, automatic rotation at least annually
-- Key Access: Limited to service role, all decrypt operations audit-logged
+### B.18 Requests from public authorities
 
-**Backup Security:**
-- Automated daily backups (Supabase)
-- Backups encrypted at rest
-- 30-day backup retention
+If LogicNodes receives a lawful request from a public authority for personal data it processes for the Customer, LogicNodes will:
 
-### 4. User Control
+1. promptly notify the Customer, unless the law prohibits it;
+2. use reasonable legal means to challenge or narrow the request;
+3. disclose only the minimum personal data the law requires, document the request and the disclosure, and report it to the Customer, unless the law prohibits it.
 
-**User Authentication:**
-- Shadow users (no password sharing with LogicNodes)
-- JWT validation (partner's signing secret)
-- Session management (1-hour expiration, refresh tokens)
+### B.19 Liability and indemnity {#liability}
 
-**Authorization:**
-- Role-based access control (admin, member, viewer)
-- Permission system (runs:read, runs:create, etc.)
-- Organization scoping (users only access own org data)
+**Limitation.** Each party is liable for losses directly caused by its breach of this DPA. Neither party is liable for indirect losses, consequential damages or loss of data. Each party's total liability under this DPA is capped as in [Terms & Conditions](/en/terms/#liability) §10 (the fees paid in the 12 months before the claim). On a free Subscription, LogicNodes has no liability under this DPA, to the extent the law permits. These limitations and the cap do not apply where the law prohibits them, or to losses caused by wilful misconduct or gross negligence. Nothing in this DPA limits data subjects' rights under Article 82 GDPR.
 
-### 5. Data Separation
+**Customer indemnity.** The Customer indemnifies LogicNodes against third-party claims, losses and reasonable legal costs, including the costs of supervisory authority investigations and data subjects' claims under Article 82 GDPR directed at LogicNodes, to the extent they arise from:
 
-**Multi-Tenancy:**
-- Database RLS policies (enforce organization_id scoping)
-- Application-layer validation (cross-tenant access prevented by design)
-- JWT custom claims (org_id embedded in session)
+- (a) the Customer's instructions that infringe Data Protection Laws;
+- (b) special category or criminal-offence data (Articles 9 and 10 GDPR) sent by the Customer or its people in breach of [B.6](#sensitive-data); or
+- (c) the Customer's breach of [B.4](#roles) (agreements with its Clients), [B.6](#sensitive-data) (legal basis and any DPIA), [B.9](#apps) (notices and consent for App Users) or [Terms & Conditions](/en/terms/) §6.4 (recordings).
 
-**Test Coverage:**
-- Cross-organization access prevention tests
-- Automated security regression tests
+Where LogicNodes is held jointly liable under Article 82 GDPR for such a matter, the Customer reimburses the amounts LogicNodes paid to data subjects. The indemnity does not cover fines.
 
-### 6. Pseudonymization
+### B.20 Term, termination and survival
 
-**Shadow Users:**
-- Synthetic email addresses (synthetic, non-routable email addresses generated from user and partner identifiers)
-- No PII in user IDs (UUIDs)
+This DPA takes effect when the Customer accepts the Terms & Conditions and ends automatically when they end. Clause 10 of Part A applies to suspension and termination. After the end, the following continue:
 
-**Audit Logs:**
-- User IDs instead of names/emails
-- IP address handling aligned with security monitoring and legal requirements
+- security (Clause 7.4 and [Annex III](#annex-iii)) and deletion and return (Clause 10(d) and [B.17](#deletion)), until the data is deleted;
+- breach notification (Clause 9 and [B.15](#breach-timetable)), for breaches during the term;
+- liability and indemnity ([B.19](#liability)), for the statutory limitation period.
 
-### 7. Availability & Resilience
+### B.21 Governing law
 
-**Infrastructure:**
-- Multi-AZ deployment (AWS eu-central-1, via Supabase)
-- Automated failover (Supabase managed)
-- High availability architecture (multi-AZ) provided by Supabase/AWS
+This DPA is governed by Danish law. The GDPR and applicable national data protection law apply regardless.
 
-**Disaster Recovery:**
-- Daily automated backups
-- Recovery time and point objectives designed to meet business continuity requirements
+### B.22 Amendments {#amendments}
 
-### 8. Incident Management
+LogicNodes may update Part B and the Annexes, including the Data Retention sections incorporated in [Annex II](#annex-ii), with at least 14 days' written notice by e-mail to the Workspace Admins and the Billing Contact. Sub-processor changes follow Clause 7.7 and [B.12](#sub-processor-terms). Continued use after the notice period is acceptance; a Customer that does not accept an update may close its workspace at any time ([Terms & Conditions](/en/terms/) §11.2). No amendment may change the text of Part A, which the parties may only complete or update in the Annexes (Clause 2(a)), or make Part B contradict it.
 
-**Detection:**
-- Real-time monitoring (failed auth, unusual patterns)
-- Automated alerts (monitoring system)
-- Audit log analysis (quarterly reviews)
+### B.23 Order of precedence, severability and entire agreement
 
-**Response:**
-- Incident response plan (documented procedures)
-- 24-hour response time (critical issues)
-- Post-incident reports (within 5 business days)
+**Order of precedence.** This DPA, including Annexes I–IV, which are an integral part of the clauses (Clause 1(d)), and the parts of other pages it incorporates (the sub-processor list's [Where processing happens](/en/subprocessors/#where-processing-happens) section in [B.5](#processing-modes) and the retention periods in [Annex II](#annex-ii)), prevails over the Terms & Conditions for data protection matters. The text of this DPA prevails over an incorporated page. The [Privacy Policy](/en/privacy-policy/) covers LogicNodes' processing as controller, not the processing under this DPA.
 
-**Escalation:**
-- Technical team notification (critical issues)
-- CTO/technical lead oversight
-- Partner communication via security contact (kontakt@logicnodes.ai)
+**Severability.** If a provision of Part B is invalid or unenforceable, the rest remains in force, and the provision is replaced with a valid one that achieves its intent.
 
-### 9. Data Portability & Deletion
+**Entire agreement.** This DPA is the entire agreement on data processing between the parties.
 
-**Export:**
-- Agent run export API (JSON format)
-- Structured, machine-readable data
-- Response time: Within 30 days
+---
 
-**Deletion:**
-- Cascading deletes (foreign key constraints)
-- Automatic storage cleanup (triggers)
-- Deletion timeline: Immediate (production), 30 days (backups)
+## Annex I – List of parties {#annex-i}
 
-### 10. Logging & Monitoring
+**Controller(s):**
 
-**Audit Logs:**
-- All authentication events logged
-- Secret operations logged (automatic trigger)
-- Admin operations logged (org/user deletion)
-- All staff actions logged and tied to an accountable staff member
-- Account support access events logged
+1. Name: the Customer, as identified in its workspace in Logi AI (the business name and details given for the workspace and its billing).  
+   Address: the Customer's address as given for the workspace.  
+   Contact person's name, position and contact details: the Customer's Workspace Admins and Billing Contact.  
+   Signature and accession date: acceptance of the [Terms & Conditions](/en/terms/), which counts as signature, on the date of acceptance ([B.2](#acceptance)).
+2. Where the Customer holds an organization for a Client, the Client is controller of the personal data in it, and the Customer acts as its processor towards LogicNodes ([B.4](#roles)).
 
-**Security Monitoring:**
-- Failed authentication tracking
-- API key usage monitoring
-- Anomaly detection enhancements under continuous improvement
+**Processor(s):**
 
-### 11. Technical Support Access
+1. Name: LogicNodes ApS, CVR DK45318362.  
+   Address: Sletvej 2D, 8310 Tranbjerg, Denmark.  
+   Contact person's name, position and contact details: legal@logicnodes.ai; data protection officer: dpo@logicnodes.ai; practical requests under this DPA (instructions, deletion, exports, audit-log extracts, a signed copy) to kontakt@logicnodes.ai.  
+   Signature and accession date: LogicNodes' offer of this DPA with the Terms & Conditions, on the date the Customer accepts them. A copy signed by LogicNodes is available on request ([B.2](#acceptance)).
 
-The Processor may access the Controller's organisational data and, where strictly necessary for support delivery or bug investigation, access individual agent runs and User account data. Permitted purposes include:
+## Annex II – Description of the processing {#annex-ii}
 
-- **Support delivery** — resolving issues raised by Partner or end-users;
-- **Bug investigation** — where LogicNodes encounters or identifies unintended platform behaviour, LogicNodes may inspect the relevant agent run(s) solely to identify the root cause and resolve the platform issue. Access is limited to data necessary to reproduce or diagnose the defect.
+**Categories of data subjects whose personal data is processed**
 
-The Processor shall:
+- The Customer's people (workspace members and admins), and the Clients' people where the Customer holds organizations for Clients.
+- People whose data is in the Customer's content and connected services (for example the Customer's own customers, suppliers, contacts and employees).
+- People in recordings.
+- App Users.
+- Senders of e-mail to agents, recipients of agents' e-mail, and webhook callers.
+- Counterparties in bank data.
 
-(a) Restrict such access to a limited number of staff who have signed an NDA and completed mandatory security and personal data/GDPR training;
+**Categories of personal data processed**
 
-(b) Ensure all access actions are tied to an accountable staff member and audit-logged;
+- Identity, account and access data (e-mail, name, picture, language, preferences, sign-in identities, two-step factors, seats, teams and access grants).
+- Conversation content (messages, prompts, responses, tool calls and their results, attachments, uploaded and retrieved files).
+- Recordings and transcriptions (speakers told apart as "Speaker 1", "Speaker 2").
+- Memory and knowledge (what Logi remembers about a person, agents' memory, organization knowledge). These are Customer content, not used for LogicNodes' own purposes, including platform development.
+- Data from connected services (e-mail, documents, calendars, contacts, web-shop orders and customers, and the like).
+- Bank Connect account and payment data (account numbers, bookings, payments with amount, date and reference, counterparties' names and accounts, who approved a payment, the bank's answers).
+- Agents' e-mails with attachments, and webhook calls.
+- Apps' data, and App Users' e-mail addresses and visitor credentials.
+- Phone app device data (phone model, OS version) and push token.
+- Any other personal data the Customer's people put into the Services.
 
-(c) Retain access logs in accordance with the purpose-limited retention schedule in §7.1 and App. B §12 (security event logs: 5 years; identity tombstones: 5 years);
+**Sensitive data processed (if applicable) and applied restrictions or safeguards**
 
-(d) Where access is initiated without a prior Partner support request (e.g. in response to an automated error alert), notify Partner's designated contact within 48 hours;
+The Customer may put special category and criminal-offence data (Articles 9 and 10 GDPR) into organizations under EU processing ([B.6](#sensitive-data)). Restrictions and safeguards:
 
-### 12. Audit Log Personal Data on User Deletion
+- **EU processing:** AI models run only on EU routes ([B.5](#processing-modes)). Such data must not be sent through providers or features available only under standard processing, or by e-mail through Logi AI.
+- **Staff access:** only through Support Visits for the permitted purposes, each recorded; the Customer can switch support access off ([B.11](#staff-access)).
+- **Security:** the measures in [Annex III](#annex-iii), including encryption and isolation of organizations.
+- **No training:** LogicNodes does not use customer data to train AI models.
 
-LogicNodes retains audit logs for **5 years** from the date of the logged event. Audit logs are retained regardless of whether the relevant user account has been deleted.
+**Nature of the processing**
 
-Partners can access audit logs for their own organisation via the platform or by contacting kontakt@logicnodes.ai. Data is available in a readable format. Requests are fulfilled within 5 business days.
+Hosting and storage; sign-in; running Logi, agents, apps and triggers, including sending content to the AI model provider used; transcription, read-aloud and web search (standard processing only); agents' e-mail and webhooks; fetching data from and acting in services and websites the Customer connects, including Bank Connect; access by outside AI assistants the Customer connects; connecting to the Customer's own databases and networks; memory and knowledge; sending Package Issues to creators; support, backups, security and deletion.
 
-Audit logs cannot be deleted on Partner or end-user request. They are permanently deleted at the end of the 5-year period.
+**Purpose(s) for which the personal data is processed on behalf of the controller**
 
-Legal basis: GDPR Art. 6(1)(f) and Art. 17(3)(e), in conjunction with Bogføringsloven §10 and Straffeloven §93.
+Provision of Logi AI on the Customer's documented instructions ([B.7](#instructions)); abuse prevention and platform security ([B.11](#staff-access)).
 
-## Appendix C: Sub-Processor List
+**Duration of the processing**
 
-**Authoritative List:** https://legal.logicnodes.ai/en/subprocessors
+The term of the Terms & Conditions, plus the retention and deletion periods in [B.17](#deletion) and on the [Data Retention](/en/data-retention/#periods) page (sections 2, 3 and 7), which form part of this Annex and change only under [B.22](#amendments).
 
-**Summary:**
+**For processing by (sub-)processors, also specify subject matter, nature and duration of the processing**
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRHy76XGvurEqCuaIjMYAKlogtBJg4Maz1EOIptwtBQth89Vyaq3CM929kRdwEEf8mSbESwZrfnd9o7/pubhtml?gid=0&single=true" width="100%" height="550" frameborder="0" scrolling="no"></iframe>
+[Annex IV](#annex-iv) states each sub-processor's subject matter and nature. Each processes personal data only as long as LogicNodes needs it to provide that part of the Services, and at most for the duration above.
 
-**LLM Providers:** By default, LogicNodes provides API keys for LLM services. Partners may optionally provide their own API keys, in which case the LLM provider becomes Partner's direct processor (not LogicNodes' sub-processor).
+## Annex III – Technical and organisational measures {#annex-iii}
 
-**Sub-Processors of Sub-Processors:** Each sub-processor may engage their own sub-processors (e.g., Supabase uses AWS; Vercel uses AWS/Google Cloud). These are covered under respective vendor DPAs.
+These are the minimum measures LogicNodes implements under Clause 7.4. The [security architecture](/en/security-architecture/) gives more detail; this Annex is the binding summary.
 
-**Changes:**
-Partners will be notified 7 days before any changes to this list (new Sub-Processor, material change to existing).
+**1. Pseudonymisation and encryption**
 
-The authoritative sub-processor list is maintained at https://legal.logicnodes.ai/en/subprocessors.
+- Encryption at rest of the database, secrets and files, by the hosting providers; TLS for all traffic to and from the platform.
+- The nightly database backup is encrypted before it leaves the database host's network.
+- Pseudonymous identifiers (random UUIDs); webhook keys stored only as a hash.
+- Package Issues carry masked content in place of real values ([B.10](#package-issues)).
 
-## Change Log
+**2. Confidentiality, integrity, availability and resilience**
+
+- Organizations are logically isolated by PostgreSQL row-level security. Data crosses organizations only where the Customer's people choose it: a person may hold seats in several workspaces; Workspace Admins reach every organization of their workspace; a Package Issue sends masked content to the creator; a conversation may read another organization's package content, and then runs on LogicNodes' own AI account.
+- Managed database (Supabase, Frankfurt); backend servers on Hetzner (Nuremberg); a separate backup host on Hetzner (Helsinki).
+- Rate limiting, daily usage limits on public app doors, input validation and parameterised queries.
+
+**3. Restoring availability after an incident**
+
+- Nightly encrypted database backups and encrypted copies of stored files on a Hetzner Storage Box in Helsinki, and Supabase's daily backups, kept as in [Annex II](#annex-ii).
+- Restore tests run regularly on the backup host into a temporary database removed afterwards; the latest passed on 12 November 2026.
+
+**4. Testing and evaluating the measures**
+
+- Penetration testing: none carried out yet; the first is scheduled for Q1 2027, then annually.
+- Automated vulnerability scanning (GitHub Dependabot).
+- Regular audit-log and sub-processor reviews; annual security assessments.
+
+**5. User identification and authorisation**
+
+- Sign-in with e-mail and password, Google or Microsoft, and Sign in with Apple in the phone app; optional two-step sign-in (TOTP); short-lived signed tokens; sessions end after 30 days unused.
+- App outsiders sign in with a one-time e-mail code; anonymous app visitors hold a 90-day visitor credential.
+- Workspace seats and Can use or Can edit grants on an organization or a single item, to people, teams or everyone at the organization, checked again on every write.
+
+**6. Protection of data during transmission**
+
+- TLS as in section 1. Bank Connect messages are also signed (WS-Security) and encrypted (AES-256, RSA-OAEP) between LogicNodes and the bank.
+
+**7. Protection of data during storage**
+
+- Encryption at rest; secrets in Supabase Vault, with credential-exchange values such as Bank Connect keys encrypted again; writes of secrets audit-logged.
+- Bank Connect: a 2048-bit RSA signing key, generated by LogicNodes per bank agreement at activation, used only to sign the Customer's requests and payments to its own bank, and deleted 30 days after disconnection. LogicNodes cannot revoke the certificate at the bank; the Customer asks its bank to block the agreement.
+
+**8. Physical security**
+
+- No on-premise servers. Physical security is provided by the hosting providers: Supabase on AWS (ISO 27001, SOC 2), Hetzner (ISO/IEC 27001) and Vercel.
+
+**9. Events logging**
+
+- Audit logs of changes in organizations and workspaces, writes of secrets, deletions of accounts, organizations and workspaces, all staff actions (each tied to an accountable staff member), and Support Visits and what was opened in them.
+- Audit records are LogicNodes' own controller records ([B.4](#roles)), kept as on the [data retention page](/en/data-retention/#audit-log) and not changed or deleted before the end of their period.
+- The Customer can obtain audit logs for its own organizations on request to kontakt@logicnodes.ai, in a readable format, within 5 business days.
+- Operational logs as on the [data retention page](/en/data-retention/#logs); monitoring with automated alerts.
+
+**10. Governance and organisational measures**
+
+- Staff who process personal data are bound by confidentiality, complete mandatory security and GDPR training before access and security awareness training annually, and have least-privilege access.
+- Strong authentication for production access (MFA where supported); personal server keys only, no password login; freshly confirmed two-step sign-in for sensitive staff acts.
+- Access revoked promptly when employment or a contractor agreement ends.
+- Staff access to customer data only through Support Visits ([B.11](#staff-access)).
+- Incident response plan; 24-hour response for critical issues; escalation to the technical lead; customer notices as in [B.15](#breach-timetable).
+
+**11. Certification and assurance**
+
+- SOC 2 Type II and ISO 27001: planned; LogicNodes is not yet certified.
+- Documentation for audits as in [B.16](#audits).
+
+**12. Data minimisation, limited retention, portability and erasure**
+
+- Retention, deletion and return as in [Annex II](#annex-ii) and [B.17](#deletion); no training on customer data; purpose limitation by design.
+
+**13. Assistance to the controller (Clauses 8 and 9)**
+
+LogicNodes assists without undue delay and answers requests within 5 business days ([B.14](#assistance-terms)). A request made directly to LogicNodes by a data subject is passed to the Customer (Clause 8(a)).
+
+- **Access and portability (Articles 15 and 20):** each person can export everything about them, by themselves, as a ZIP file (JSON, Markdown and the files themselves); an organization's data is exported on the Customer's request ([B.17](#deletion)).
+- **Rectification and erasure (Articles 16 and 17):** in the platform, including what Logi remembers about a person, or on request to kontakt@logicnodes.ai ([B.17](#deletion)).
+- **Restriction (Article 18):** the Customer can remove a person's access; LogicNodes assists with other restrictions on request.
+- **Objection (Article 21):** the Customer evaluates it and instructs LogicNodes; if valid, the data is deleted.
+- **Breach assistance:** the elements in [B.15](#breach-timetable), which form part of this Annex for Clause 9.2.
+
+## Annex IV – List of sub-processors {#annex-iv}
+
+The Customer authorises the following sub-processors (Clause 7.7(a), Option 2). The live [sub-processor list](/en/subprocessors/) gives each one's personal data and contact details, and [where each feature is processed](/en/subprocessors/#where-processing-happens); this Annex, as updated under Clause 7.7 and [B.12](#sub-processor-terms), prevails. Transfer mechanisms ([B.13](#transfer-terms)): "SCC" is Decision (EU) 2021/914, Module 3; "DPF" is the EU-US Data Privacy Framework.
+
+**Used under either setting**
+
+| Sub-processor | Purpose | Location | Transfer |
+|---|---|---|---|
+| Supabase Inc. | Database, sign-in and file storage | Frankfurt, Germany; US-owned | SCC |
+| Vercel Inc. | Web hosting and analytics | Frankfurt, Germany, and global edge; US-owned | DPF |
+| Hetzner Online GmbH | Servers and backups | Germany and Finland | None (EU) |
+| Mailgun Technologies, Inc. (Sinch AB) | Sending and receiving e-mail | EU (Belgium); support from the USA | DPF |
+| Google Cloud EMEA Limited (Vertex AI) | AI models (Claude, run by Google; Anthropic receives no data) | EU | None (EEA party); Google's onward transfers under DPF |
+| Mistral AI SAS | AI models (Mistral) | France | None (EU) |
+| Apple Inc. | Push notifications (only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link) | USA | None (Apple offers none) |
+| Google LLC (Firebase Cloud Messaging) | Push notifications (as for Apple) | USA | DPF |
+
+<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
+| Microsoft Ireland Operations Limited (Azure OpenAI Service) | AI models (OpenAI) | EU | None in normal use; remote access under DPF |
+-->
+
+**Available only under standard processing**
+
+| Sub-processor | Purpose | Location | Transfer |
+|---|---|---|---|
+| Anthropic Ireland, Limited (recipient Anthropic, PBC) | AI models (Claude) | USA (global routing) | None (EEA party); Anthropic's onward transfer under SCC |
+| OpenAI Ireland Ltd (recipient OpenAI OpCo, LLC) | AI models | USA | None (EEA party); onward transfer under SCC |
+| Google Cloud EMEA Limited (Gemini API; recipient Google LLC) | AI models (Gemini) | USA and other countries | DPF |
+| SpaceX Super Intelligence LLC (xAI) | AI models (Grok), zero data retention | USA (no processing-region guarantee) | SCC |
+| Brave Software, Inc. | Web search (queries the AI writes from conversations, kept up to 90 days) | USA | SCC, which Brave says does not cover search queries |
+| Eleven Labs Inc. | Transcription, dictation and read-aloud | USA | DPF |
+
+Only the services listed here are LogicNodes' sub-processors ([B.12](#sub-processor-terms)).
+
+---
+
+## Change log
 
 | Date | Section |
 |---|---|
-| 2026-12-01 (effective 2026-12-08) | §2.4 |
-| 2026-10-15 | §2.4; §6.1 |
-| 2026-07-07 | §2.3; §3.3; §4.1; §4.2; §7.1; §7.3; §9.3; App. B §1; App. B §10; App. B §11; App. B §12 |
-| 2026-04-21 | Initial publication |
+| 2026-12-07 | Full rewrite; restructured. |
 
 ---
 
-
-LogicNodes ApS
-Sletvej 2D, 8310 Tranbjerg, Denmark
+LogicNodes ApS  
+Sletvej 2D, 8310 Tranbjerg, Denmark  
 CVR: DK45318362
-
-This DPA is confidential and intended for Partner execution. Public distribution is not permitted.

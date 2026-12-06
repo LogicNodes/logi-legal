@@ -1,30 +1,21 @@
 ---
 layout: legal
 title: PGP-krypteringsnøgle
-last_updated: 2026-04-24
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/pgp/
-description: "LogicNodes sikkerhedsteams PGP/GPG-offentlige nøgle til krypteret kommunikation"
+description: "LogicNodes sikkerhedsteams offentlige PGP/GPG-nøgle til krypteret kommunikation"
 ---
 
 # LogicNodes Sikkerhedsteam - PGP-nøgle
 
-**Formål:** Denne side indeholder PGP/GPG-offentlige nøgle til krypteret kommunikation med LogicNodes' sikkerhedsteam.
-
-<p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
+<p class="last-updated">Senest opdateret: {{ page.last_updated | date: "%-d. %B %Y" }}</p>
 
 ---
 
 ## Hvornår skal du bruge denne nøgle
 
-Brug denne PGP-nøgle til at kryptere følsomme sikkerhedsrapporter eller kommunikation til LogicNodes' sikkerhedsteam, herunder:
-
-- **Rapporter om sikkerhedssårbarheder** (se [Politik for ansvarlig offentliggørelse](/da/ansvarlig-offentliggorelse/))
-- **Underretninger om databrud**
-- **Fortrolige sikkerhedsforespørgsler**
-- **Følsomme sikkerhedsoplysninger fra partnere**
-
-**Bemærk:** PGP-kryptering er valgfri. Du kan også sende ukrypteret e-mail til kontakt@logicnodes.ai til ikke-følsom kommunikation.
+Brug nøglen til at kryptere følsomme beskeder til LogicNodes' sikkerhedsteam: rapporter om sårbarheder (se [Politik for ansvarlig offentliggørelse](/da/ansvarlig-offentliggorelse/)), underretninger om databrud og fortrolige sikkerhedsoplysninger. Kryptering er valgfri; almindelig e-mail til kontakt@logicnodes.ai er fint til alt, der ikke er følsomt. Vores øvrige kontakter står på siden [Support](/da/support/#contact).
 
 ---
 
@@ -111,150 +102,36 @@ tpWORT3islxZXXZVHwpt837e
 
 ## Sådan bruger du denne nøgle
 
-### 1. Importer den offentlige nøgle
+**1. Importér nøglen** fra denne side eller fra tekstfilen [/en/pgp.txt](/en/pgp.txt):
 
-**Med GPG (kommandolinje):**
 ```bash
-# Download og importer nøglen direkte
 curl https://legal.logicnodes.ai/en/pgp.txt | gpg --import
+```
 
-# Eller download først, derefter importer
-curl https://legal.logicnodes.ai/en/pgp.txt -o logicnodes-security.asc
-gpg --import logicnodes-security.asc
+**2. Verificér fingeraftrykket**, før du krypterer noget følsomt:
 
-# Verificer fingeraftrykket
+```bash
 gpg --fingerprint kontakt@logicnodes.ai
 ```
 
-**Med Keybase:**
+Det skal være `FD15 E817 5925 8403 5F53  0A4A 389B 966F 7079 41C4`, som på denne side og i vores [security.txt](/.well-known/security.txt). Er du i tvivl, så spørg os på kontakt@logicnodes.ai, så bekræfter vi det i en signeret e-mail.
+
+**3. Kryptér og send** din besked til kontakt@logicnodes.ai med emnet `[SECURITY] Kort beskrivelse`:
+
 ```bash
-keybase pgp pull kontakt@logicnodes.ai
-```
-
-**Med e-mailklienter:**
-- **Thunderbird med Enigmail:** Funktioner → OpenPGP-nøglehåndtering → Importer
-- **Apple Mail med GPGTools:** Åbn GPG Keychain → Importer
-- **Outlook med Gpg4win:** Kleopatra → Importer certifikater
-
-### 2. Verificer fingeraftrykket
-
-**Verificer altid fingeraftrykket** inden du krypterer følsomme data:
-
-**Publiceret fingeraftryk:**
-`FD15 E817 5925 8403 5F53  0A4A 389B 966F 7079 41C4`
-
-**Tjek via flere kanaler:**
-- Denne side: /da/pgp
-- Security.txt: /.well-known/security.txt
-- Kontakt os direkte: kontakt@logicnodes.ai (vi bekræfter via signeret e-mail)
-
-### 3. Krypter din besked
-
-**Med GPG (kommandolinje):**
-```bash
-# Krypter en besked
 gpg --encrypt --armor --recipient kontakt@logicnodes.ai besked.txt
-
-# Dette opretter besked.txt.asc - send denne fil via e-mail
 ```
 
-**Med e-mailklienter:**
-De fleste e-mailklienter med PGP-plugin tilbyder automatisk kryptering, når du skriver en e-mail til kontakt@logicnodes.ai.
-
-### 4. Send din krypterede besked
-
-**E-mail til:** kontakt@logicnodes.ai
-**Emne:** [SECURITY] Kort beskrivelse
-**Brødtekst:** Indsæt den krypterede besked (inkl. `-----BEGIN PGP MESSAGE-----`-header)
-
-**Eksempel:**
-```
-To: kontakt@logicnodes.ai
-Subject: [SECURITY] SQL Injection-sårbarhedsrapport
-
------BEGIN PGP MESSAGE-----
-
-[Din krypterede besked her]
-
------END PGP MESSAGE-----
-```
+Det laver `besked.txt.asc`; vedhæft filen eller indsæt indholdet (inklusive linjen `-----BEGIN PGP MESSAGE-----`). De fleste e-mailklienter med PGP-understøttelse kan også kryptere for dig. Send din egen offentlige nøgle eller dit nøgle-ID med i din første e-mail, så krypterer vi vores svar til dig.
 
 ---
 
 ## Verifikation af vores svar
 
-Alle svar fra kontakt@logicnodes.ai vil være **PGP-signeret** for at verificere ægthed.
-
-**Sådan verificerer du vores signatur:**
-```bash
-# Tjek signaturen på en signeret besked
-gpg --verify besked.asc
-```
-
-**Forventet output:**
-```
-gpg: Good signature from "LogicNodes Security Team <kontakt@logicnodes.ai>"
-```
-
-**Advarsel:** Hvis du ser "BAD signature" eller et andet fingeraftryk, **må du ikke stole på beskeden**. Kontakt os via en anden kanal øjeblikkeligt.
+Svar om sikkerhedsrapporter fra kontakt@logicnodes.ai er **PGP-signerede**. Tjek en signatur med `gpg --verify besked.asc`; den skal vise `Good signature from "LogicNodes Security Team <kontakt@logicnodes.ai>"`. Ser du "BAD signature" eller et andet fingeraftryk, **må du ikke stole på beskeden**, og du bør kontakte os via en anden kanal.
 
 ---
 
-## Nøglehåndtering
+## Nøglerotation
 
-### Nøglerotation
-
-Nøgler roteres ca. hvert 2. år og kan til enhver tid roteres af andre årsager. Denne side afspejler altid den aktuelle nøgle.
-
----
-
-## Alternative sikre kommunikationsmetoder
-
-Hvis du ikke kan bruge PGP-kryptering, kan du sende ukrypteret e-mail til kontakt@logicnodes.ai til ikke-følsom kommunikation.
-
----
-
-## Nøglefil
-
-Nøglen er også tilgængelig som en ren tekstfil på [/da/pgp.txt](/da/pgp.txt), egnet til direkte import via `curl` eller lignende værktøjer.
-
----
-
-Du er velkommen til at inkludere din egen PGP-offentlige nøgle eller nøgle-ID i din første e-mail — vi krypterer alle svar til dig.
-
----
-
-## Downloadmuligheder
-
-**Kopiér fra denne side:** Se ASCII-armeret nøgle ovenfor
-**Kun tekst-version:** Skift `.html` til `.txt` i URL'en: /da/pgp.txt
-
----
-
-## Kontaktoplysninger
-
-**Sikkerhedsteam:**
-E-mail: kontakt@logicnodes.ai
-PGP: Denne side
-Svartid: Inden for 24 timer for kritiske problemer
-
-**Virksomhed:**
-LogicNodes ApS
-Sletvej 2D, 8310 Tranbjerg, Danmark
-CVR: DK45318362
-
----
-
-## Relaterede sider
-
-- [Politik for ansvarlig offentliggørelse](/da/ansvarlig-offentliggorelse/) - Sådan rapporterer du sårbarheder
-- [Sikkerhedsarkitektur](mailto:kontakt@logicnodes.ai?subject=Request%20Security%20Architecture) - Tilgængelig på anmodning
-- [Databehandleraftale](/da/databehandleraftale/) - GDPR-overholdelse
-- [Security.txt](/.well-known/security.txt) - RFC 9116 sikkerhedskontakt
-
----
-
-**Version:** 2.0
-**Senest opdateret:** 24. april 2026
-**Næste gennemgang:** Oktober 2026
-
+Nøgler roteres cirka hvert andet år og efter behov når som helst. Denne side viser altid den aktuelle nøgle.

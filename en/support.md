@@ -3,52 +3,35 @@ layout: legal
 title: Support
 lang: en
 lang_equivalent: /da/support/
-last_updated: 2025-11-04
+last_updated: 2026-12-07
 ---
 
 # Support
 
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-## Get Support
+## Contact {#contact}
 
-Need help with LogicNodes? We're here to assist you.
+| For | Write to | We aim to answer |
+|---|---|---|
+| Help with Logi AI, accounts, integrations, troubleshooting | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Within 4 business hours for critical issues; otherwise 24–48 hours on business days |
+| Security questions, incidents and vulnerability reports ([Responsible Disclosure](/en/responsible-disclosure/), [PGP key](/en/pgp/)) | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Within 24 hours for critical issues and security reports |
+| Privacy, GDPR requests and the DPA | [legal@logicnodes.ai](mailto:legal@logicnodes.ai) | Within 5 business days |
+| Practical requests under the DPA: instructions and deletion | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Within 5 business days |
+| Audit-log extracts and organization exports under the [DPA](/en/data-processing-agreement/#annex-iii) | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Audit logs within 5 business days; exports within 10 |
+| Sales and partnerships: contracts, DPA copies, custom agreements | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Within 2 business days |
+| Security questionnaires and the full Security Architecture (under NDA) | [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai) | Within 5–10 business days |
 
-### Contact Support
+These are targets, not guarantees; commitments in the [DPA](/en/data-processing-agreement/) apply as written there.
 
-For technical support, account issues, or general inquiries, please contact our support team:
+Your rights under the GDPR, and how to exercise them, are set out in our [Privacy Policy]({{ '/en/privacy-policy/' | relative_url }}#your-rights).
 
-**Email:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
+**LogicNodes ApS**, Sletvej 2D, 8310 Tranbjerg, Denmark. CVR: DK45318362
 
-**Response Time:** We aim to respond to all support requests within 24-48 hours during business days.
+### What to include in a support request
 
-### What to Include in Your Support Request
+A description of the issue, any error messages, steps to reproduce it and, if it concerns your account, your account e-mail.
 
-To help us assist you more efficiently, please include:
+### Bank Connect
 
-- A clear description of your issue or question
-- Any relevant error messages
-- Steps to reproduce the problem (if applicable)
-- Your account email address (if account-related)
-
-### Privacy and Legal Inquiries
-
-For privacy-related questions, please contact:
-
-**Privacy Team:** [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
-
-For security issues, please contact:
-
-**Security Team:** [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai)
-
----
-
-### Company Information
-
-**LogicNodes ApS**
-Sletvej 2D
-8310 Tranbjerg
-Denmark
-CVR: DK45318362
-
-*We value your feedback and are committed to providing excellent support.*
+Your Bank Connect agreement is with your bank ([Terms](/en/terms/#bank-connect)). To stop all access at once, for example if you suspect that the key or an activation code has been misused, ask your bank to block the agreement, then tell us at [kontakt@logicnodes.ai](mailto:kontakt@logicnodes.ai). Disconnecting Bank Connect in Logi AI does not by itself end the agreement at the bank.

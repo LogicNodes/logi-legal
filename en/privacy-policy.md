@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privacy Policy
-last_updated: 2026-12-01
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/privatlivspolitik/
 ---
@@ -10,223 +10,169 @@ lang_equivalent: /da/privatlivspolitik/
 
 <p class="last-updated">Last Updated: {{ page.last_updated | date: "%B %-d, %Y" }}</p>
 
-## 1. Introduction
+## 1. Who we are {#controller}
 
-LogicNodes ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains our practices regarding the collection, use, and disclosure of information when you use our services.
+LogicNodes ApS ("LogicNodes," "we," "us") provides **Logi AI**, a platform where businesses work with Logi, the AI assistant, and with their own agents, apps and integrations. This policy explains how we collect, use and share personal data when you use Logi AI: the web app at app.logicnodes.ai, the phone app and the apps Customers build on it. It gives the information required by Articles 13 and 14 GDPR.
 
-**Our Privacy Commitment:** We believe in minimal data collection. We only collect what is absolutely necessary to provide our services, and we retain data for the shortest period possible.
+**Controller:** LogicNodes ApS, Sletvej 2D, 8310 Tranbjerg, Denmark, CVR DK45318362, legal@logicnodes.ai. **Data Protection Officer:** dpo@logicnodes.ai.
 
-## 2. Information We Collect
+We are established in Denmark and subject to the GDPR; our lead supervisory authority is Datatilsynet ([Section 11](#complaint)). For people in the UK, "GDPR" means the UK GDPR with the Data Protection Act 2018; in Switzerland, the revised Federal Act on Data Protection (FADP) in force from 1 September 2023.
 
-### 2.1 Authentication Information
+**Who is responsible for what.** LogicNodes is the **controller** for the data we need to run your account and our business; this policy is mainly about that data. For content that a **Customer** (the business that holds a workspace and accepts our [Terms](/en/terms/)) puts into Logi AI, the Customer is the controller and we are its processor ([Section 6](#customer-data)).
 
-To provide you with access to our services, we collect only the following information necessary for account authentication:
+## 2. What we collect
 
-- **Email address** - Used as your unique identifier and for account-related communications
-- **Password** - Stored securely via Supabase Auth (our sub-processor) using industry-standard encryption. Embedded users authenticate via partner-signed JWTs and have no password with LogicNodes.
-- **Authentication tokens** - Temporary session tokens to keep you logged in
+[Section 3](#legal-bases) lists the data we hold as controller, why, on what basis and for how long. Passwords are stored hashed by Supabase Auth; we never see them in plain text. Your profile photo is one you upload or one copied from your Google or Microsoft sign-in. With Sign in with Apple we keep a token in our encrypted vault, to revoke it with Apple when you delete your account. Two-step sign-in uses an authenticator app (TOTP). Cards are entered with Stripe; we do not store card numbers.
 
-### 2.2 Information We Do NOT Collect
+### 2.1 The phone app
 
-Unlike many services, we do not collect:
+- **Sign-in** - as in the web app, plus Sign in with Apple.
+- **Biometric unlock** - a convenience alongside e-mail and password: if you turn it on, your e-mail and password are kept on your phone, readable only after your fingerprint or face is recognised, and used only to sign you in. If the biometric check fails or you are signed out, you sign in with e-mail and password.
+- **Recording** - the app can record and upload in the background. Recordings are Customer content ([Section 6](#customer-data)).
+- **Your phone** - push token, phone model, operating system and app version, registered when you allow notifications.
+- **Push notifications** - sent through Apple (APNs) or Google (Firebase Cloud Messaging) in the USA, which receive only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link ([sub-processor list](/en/subprocessors/#eu-processing)).
+- **Fonts** - bundled in the app, not downloaded from Google.
 
-- Personal identifying information beyond your email address
-- Behavioral tracking data
-- Analytics or usage patterns for marketing purposes
-- Third-party cookies or tracking pixels
-- Device fingerprinting data
-- Location data
+### 2.2 Cookies, and what we do not collect
 
-### 2.3 Cookies and Local Storage
+Logi AI sets only first-party cookies: Supabase sign-in cookies (`sb-*`) and a few of its own (language, theme, time zone, recent organizations and Microsoft administrator consent). Each one, and what the app keeps in your browser's storage, is in our [Cookie Notice](/en/cookie-notice/).
 
-The platform (app.logicnodes.ai) uses only strictly necessary cookies to maintain your authenticated session. These are session cookies set by Supabase Authentication (`sb-*`), which are HTTP-only, Secure, and SameSite. They expire when you log out or when your session token expires. No third-party cookies are set by the application. For a full description of all cookies and our analytics approach, see our [Cookie Notice](/en/cookie-notice/).
+We collect no advertising or tracking data, no marketing analytics, no third-party cookies or pixels, no device fingerprints and no precise location. Your browser's time zone is kept only in a cookie on your device; we do keep IP addresses in our logs.
 
-## 3. How We Use Your Information
+## 3. Purposes and legal bases {#legal-bases}
 
-We use the minimal information we collect solely for the following purposes:
+We use this data to sign you in, run Logi AI, tailor Logi's answers, bill the workspace, protect accounts and prevent abuse, support Customers, send essential messages (service updates, security alerts, replies; never marketing) and meet legal duties.
 
-- **Authentication** - To verify your identity and provide secure access to your account
-- **Service delivery** - To enable the core functionality of our platform
-- **Security** - To protect your account from unauthorized access
-- **Essential communications** - To send critical service updates, security alerts, or responses to your inquiries (we do not send marketing emails)
+| What we do | Data | Legal basis | Kept |
+|---|---|---|---|
+| Account, preferences, access and phone | E-mail, name, photo, hashed password, sign-in identity (Google, Microsoft, Apple), two-step factor, session tokens; preferences (language, theme, notifications); seats, access, teams, usage tier, invitations; guides seen, reward tasks, credits; push token, phone model, operating system, app version | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below) | Until the account is deleted. Sessions: 30 days unused. Access: until you leave the workspace. Invitations: 7 days after acceptance or expiry. Phone details: 270 days after last seen |
+| Billing, through Stripe | Billing contact, workspace and business name, address, VAT number, plan, usage, invoices; card details (entered with Stripe) | Contract, Art. 6(1)(b), or legitimate interests, Art. 6(1)(f) (below); legal obligation, Art. 6(1)(c) (bogføringsloven § 12(1)) | Billing periods and usage: 5 years from end of financial year. Credit ledger and Stripe events: 13 months. Stripe: its own terms ([Section 5](#recipients)) |
+| Sanctions screening ([Terms §3.5](/en/terms/#sanctions)) | Names of the workspace and its organizations; name, country and tax ID in the billing details | Legal obligation, Art. 6(1)(c) (Regulations (EU) No 269/2014 and 833/2014) | The customer relationship, then 5 years |
+| Support visits and staff access | Staff identity, who or what was visited, reason, conversations opened, changes made, IP address | Legitimate interests, Art. 6(1)(f) (support, platform integrity) | Audit records 5 years; list in Settings → Support 3 years; staff views 1 year |
+| Audit logs | User ID, IP address, browser, event, what it concerns; for a deleted account or a removed person, their e-mail and name | Legitimate interests, Art. 6(1)(f) (security, legal claims); erasure limited by Art. 17(3)(e) | 1 or 5 years ([data retention §6.1](/en/data-retention/#audit-log)) |
+| Record of a deleted account | E-mail, name, how and by whom it was deleted | Legitimate interests, Art. 6(1)(f) (fraud, legal claims); erasure limited by Art. 17(3)(e) | 1 year |
+| Sign-in log | Sign-in and account events, IP address | Legitimate interests, Art. 6(1)(f) (security) | With your account; 3 years at most |
+| Server logs | User IDs; e-mail addresses in some entries (account deletions, organization changes, invitations); IP addresses of refused or failed requests | Legitimate interests, Art. 6(1)(f) (operating and securing the service) | 3 years at most; a size limit can overwrite the oldest entries sooner |
+| Support requests and enquiries | Contact details, the request, messages, correspondence | Legitimate interests, Art. 6(1)(f) (answering you, documenting what was agreed) | Support requests: 3 years after closing ([Data Retention](/en/data-retention/#periods)); other correspondence: its duration plus a reasonable period |
+| Aggregate usage statistics | Platform metadata (such as AI model call records, without content) and Vercel Analytics | Legitimate interests, Art. 6(1)(f) (deciding what to build) | AI model call records 13 months |
 
-**Anonymised usage analytics.** We collect and use fully anonymised, aggregate platform usage statistics — such as feature adoption rates, model selection frequencies, and template usage — for internal product development and roadmap decisions. This data cannot be used to identify any individual user or organisation and is not subject to GDPR. It is never shared with third parties.
+Sanctions screening data goes to the competent authorities where the law requires a report. Usage statistics are made only from records of feature use, never from conversation or Customer content; only totals are reported, and they are never shared with third parties.
 
-We do not use your information for advertising, profiling, or any secondary purposes. We do not use your personal data to train, fine-tune, or evaluate AI or machine learning models.
+**Visitors to Customers' apps.** On a Customer's own domain, Vercel Web Analytics counts page views without cookies; we do this as the Customer's processor under the [DPA](/en/data-processing-agreement/).
 
-## 4. Data Retention
+We use no data for advertising or for purposes not listed here, and we do not use your personal data to train, fine-tune or evaluate AI models.
 
-We practice aggressive data minimization with the following retention policies:
+**Legitimate interests.** Where we rely on Art. 6(1)(f), we have weighed our interests against yours (the nature of the data, how little the processing intrudes, and what users of a business platform reasonably expect, including staff support), and your rights and freedoms do not override them. You may object at any time ([Section 10](#your-rights)).
 
-- **Session data** - Deleted upon logout or session expiration
-- **Temporary data** - Automatically purged on a daily basis according to our data retention policies
-- **Authentication data** - Retained only while your account is active
-- **Account deletion** - Upon account deletion, all associated data is immediately removed from production systems and purged from backups within 30 days
+**Contract or legitimate interests.** We rely on contract (Art. 6(1)(b)) where you are our contracting party yourself, for example as a sole trader holding the workspace. Where you use Logi AI as an employee or other person at a Customer, the contract is with the Customer, and we rely on our and the Customer's legitimate interest in providing the service it ordered for its people (Art. 6(1)(f)).
 
-You may request deletion of your account and all associated data at any time by contacting us at kontakt@logicnodes.ai.
+**Consent.** The processing in the table is not based on consent. Where we ask for your consent to something else, you can withdraw it at any time, as easily as you gave it, without affecting earlier processing.
 
-## 5. Information Sharing and Disclosure
+**Do you have to give us the data?** Your e-mail address is needed to create an account and sign in; without it you cannot use Logi AI. Billing data is needed for the Customer's contract, and the Bookkeeping Act requires us to keep it. No law or contract requires the rest: you choose to give it, or it arises as you use Logi AI.
 
-We do not sell, rent, trade, or otherwise share your personal information with third parties, except in the following limited circumstances:
+**Where the data comes from.** Mostly from you. Also: your identity from Google, Microsoft or Apple when you sign in with them; your name, e-mail, seat and access from the Customer's workspace admins and people who invite you or share with you; billing data from the Customer's billing contact and Stripe; and log entries from our systems as you, others in your workspace or LogicNodes staff act in your account.
 
-### 5.1 With Your Consent
+## 4. How long we keep data
 
-We will only share your information when you have given explicit, informed consent and there is a legitimate purpose — such as a functional requirement, legal obligation, or security necessity.
+Periods for the data we control are in the table above; content, deleted items and backups are on our [Data Retention](/en/data-retention/#periods) page.
 
-### 5.2 Legal Requirements
+## 5. Who we share data with {#recipients}
 
-We may disclose your information if required by law, court order, or governmental authority, or when we believe in good faith that such disclosure is necessary to:
+We do not sell, rent or trade personal data, and share none with advertising networks or data brokers. We share it only:
 
-- Comply with legal obligations
-- Protect our rights, property, or safety
-- Investigate fraud or security issues
-- Protect against legal liability
+- **With service providers (sub-processors)**, bound by contract to use the data only for their service to us, protect it, and delete or return it when the service ends: hosting, database, e-mail and billing. Billing runs through Stripe Payments Europe, Limited (Ireland) and Stripe, LLC (USA); Stripe is also an independent controller for fraud prevention, anti-money-laundering and its regulated payment services. The [sub-processor list](/en/subprocessors/) names the others, with purpose and location.
+- **Where the law requires it**, or where we believe in good faith it is needed to comply with the law, protect our rights, property or safety, investigate fraud or security issues, or guard against legal liability.
+- **At your request or on your instruction.**
+- **Within Logi AI.** People in your organization see what is shared with them ("Who can use it": Only me / Everyone at ‹organization› / Chosen people); workspace admins reach every organization of their workspace. Creator profiles in the Marketplace are public. A problem reported with an installed package reaches its **creator**'s organization as a masked issue report that never names who wrote the messages ([DPA](/en/data-processing-agreement/#package-issues)).
 
-### 5.3 Service Providers
+### 5.1 Integrations and connections
 
-We may use trusted third-party service providers to help operate our services (such as hosting infrastructure and AI model inference). These providers are contractually bound to:
+When a Customer's people connect an integration, data flows between Logi AI and that service at the Customer's direction. That service's own terms and privacy policy govern its processing, and LogicNodes is not responsible for it. An AI account a workspace connects works for the Customer, not for us.
 
-- Use your data only for the specific services they provide to us
-- Maintain the same level of data protection as outlined in this policy
-- Delete or return data when their services are no longer needed
+**If you connect your own account** (for example your mailbox), its data comes into the organization's conversations, visible to the people with access to them, and follows the organization's retention period ([Terms](/en/terms/#integrations)).
 
-A full list of our sub-processors, including hosting, infrastructure, and AI model providers, is available at [/en/subprocessors](/en/subprocessors/).
+**Google user data.** Logi AI's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Data from Google Workspace APIs is used only to provide the features you use it for, and passed to our sub-processors (such as the AI model provider) only for those features. It is not sold, not used for advertising, and not transferred or used to create, train or improve any machine learning or artificial intelligence model, generalised or non-personalised. LogicNodes staff read it only in support you agreed to by accepting the Terms, which your organization can switch off; in emergency access for security, abuse or legal reasons; or where the law requires ([Section 7](#staff-access)).
 
-We do not share data with advertising networks, analytics companies, or data brokers.
+### 5.2 Bank Connect
 
-### 5.4 Third-Party Connectors
+With **Bank Connect**, Logi AI fetches the organization's statements from its own bank and, when payments are used, sends payment files (payee's name, account number, amount, reference and date) to that bank within the organization's approval settings and limits ([Terms](/en/terms/#bank-connect)). Statements hold counterparties' names, account numbers, amounts and texts; transactions Logi looks up enter the conversation and so reach the AI provider in use. Retention: [Data Retention](/en/data-retention/#periods). The bank is an independent controller, not our sub-processor; the Customer is the controller for the people in its bank data.
 
-When you activate a connector, data is transmitted to that third-party service at your direction. That provider's own privacy policy governs how they handle your data — this Privacy Policy does not apply to their processing. LogicNodes is not responsible for the privacy practices of any third-party service you connect.
+## 6. Content in a Customer's workspace {#customer-data}
 
-## 6. Data Security
+Conversations, files, recordings and transcriptions, organization knowledge and memory (including what Logi remembers about you), data that integrations bring in, and e-mails and webhook calls sent to agents (with the sender's details) belong to the Customer. For this content the **Customer is the controller** and LogicNodes is its **processor** under our [Data Processing Agreement](/en/data-processing-agreement/), acting on the Customer's documented instructions and not for our own purposes. **Questions and requests about this content go to the Customer**, for example your employer. If you send one to us, we pass it to the Customer and tell you so.
 
-We implement industry-standard security measures to protect your information:
+The content can hold any personal data, including special categories (Art. 9 GDPR) and CPR numbers. We do not inspect it; the Customer needs its own legal basis and informs the people concerned ([DPA: special categories](/en/data-processing-agreement/#sensitive-data)). Where it is processed, and the rules for special category data: [Where processing happens](/en/subprocessors/#where-processing-happens).
 
-- **Encryption** - All data is encrypted in transit (TLS/SSL) and at rest
-- **Access controls** - Strict internal access policies limit who can access user data
-- **Secure authentication** - Passwords are hashed and salted using bcrypt via Supabase Auth (our sub-processor). Embedded users authenticate via partner-signed JWTs.
-- **Regular security audits** - We continuously monitor and improve our security practices
-- **Minimal data exposure** - By collecting minimal data, we minimize potential exposure in the event of a breach
-- **Staff access controls** - See [Section 6a](#6a-internal-staff-access) below.
+**People who use a Customer's apps** get the Customer's own privacy notice. How long we keep outsiders' sign-in accounts: [Data Retention](/en/data-retention/#periods); what a visitor's browser keeps: [Cookie Notice](/en/cookie-notice/).
 
-While we take reasonable precautions, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security.
+## 7. Security and staff access {#staff-access}
 
-## 6a. Internal Staff Access
+Data is encrypted in transit (TLS) and at rest, including nightly database backups, and row-level security separates organizations. No internet transmission is completely secure. Details: [Security Architecture](/en/security-architecture/).
 
-### What Staff Can Access
+A limited number of authorised staff, under NDA and trained in handling customer data, read customer content only:
 
-A limited number of authorised LogicNodes staff have operational access to customer data. Access is restricted to personnel who have signed an NDA and completed mandatory security and personal data/GDPR training. All staff actions are tied to an accountable staff member and audit-logged. Access is used solely for the following purposes:
+- in support the user agreed to by accepting the Terms, which the organization can switch off ("Logi AI support may come in when it helps you" in Settings → Support), and then only where strictly necessary;
+- in emergency access (break-glass) for security, abuse or legal reasons: 1 to 24 hours, with a written reason, notified by e-mail, also when support access is off;
+- where the law requires.
 
-- **Technical support** — diagnosing issues upon Partner or user request
-- **Bug investigation** — where LogicNodes encounters or identifies unintended platform behaviour, authorised staff may inspect the relevant agent run(s) solely to identify the root cause and resolve the platform issue
-- **Billing and account management** — resolving disputes and verifying usage
-- **Platform integrity** — investigating suspected abuse or Terms of Service violations
-- **Legal compliance** — responding to lawful government or regulatory requests
+Every action is tied to a named staff member, audit-logged and listed in Settings → Support. Staff use Claude Code through Anthropic only for platform work, never with customer data or production logs; where support needs customer data, they use Claude Code through Google Cloud Vertex AI in the EU. Full terms, which the Customer agrees to by accepting the Terms: [DPA on staff access](/en/data-processing-agreement/#staff-access).
 
-### Account Support Access
+## 8. International transfers {#transfers}
 
-In limited circumstances, authorised staff may access and act within a user's account (including sending messages, triggering runs, and modifying settings on their behalf) to provide effective technical support. Every such access event is audit-logged with staff identity, target user ID, source IP address, and timestamp.
+We store personal data in the EU and do not transfer it outside the EEA for storage; each provider's location is on the [sub-processor list](/en/subprocessors/). Some providers are US companies or US-owned, so remote access from outside the EEA (for example support) and US law can mean a transfer, covered by the mechanisms below.
 
-Where run content is inspected as part of support, it may include special category data (Art. 9 GDPR). Such access is strictly limited to the support or platform integrity purpose that justified it and is not used for any other purpose.
+Where a provider processes data we control outside the EEA, the transfer relies on the **EU-US Data Privacy Framework** (adequacy decision of 10 July 2023) where the provider is certified, and otherwise on the **Standard Contractual Clauses** (Decision (EU) 2021/914), Module 2. Billing data Stripe, LLC processes in the USA relies on the Data Privacy Framework, under which it is certified. Customer content that a Customer's choice under standard processing sends outside the EEA uses the mechanism listed for that choice in [Where processing happens](/en/subprocessors/#where-processing-happens) and the [DPA on transfers](/en/data-processing-agreement/#transfers). Copies of the clauses are available on request.
 
-When a user account is deleted, a single identity record (user ID, email, display name) is written to the audit log immediately before deletion and retained for 5 years for fraud investigation purposes (Art. 17(3)(e) GDPR, Forældelsesloven §3, stk. 1). Audit logs (authentication events, IP addresses, browser and device information) are also retained for 5 years for the same purpose. Both are permanently deleted at the end of the 5-year period. No pseudonymisation takes place.
+**Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never content. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
 
-The legal basis for this processing is our **legitimate interests** (Art. 6(1)(f) GDPR) in providing contracted support services and maintaining platform integrity. A balancing test was conducted; we concluded that staff support access is reasonably expected in commercial B2B SaaS relationships and is proportionate to the support need.
+Under UK law we use the UK International Data Transfer Agreement or the UK Addendum to the EU clauses; under the Swiss FADP, the clauses apply with references to the GDPR read as the FADP and Swiss law.
 
-You may object to this processing under Art. 21 GDPR by contacting legal@logicnodes.ai.
+## 9. Automated decisions {#automated-decisions}
 
-## 7. Your Rights and Choices
+LogicNodes makes no decisions about you by automated means that have legal or similarly significant effects (Art. 22 GDPR).
 
-You have the following rights regarding your personal information:
+Automations in Logi AI are set up by the Customer and act only within its set-up and approval settings ([Terms](/en/terms/#ai-outputs)); Bank Connect payments follow the Customer's approval settings and limits ([Terms §9.3](/en/terms/#bank-connect)). Where a Customer's automations may significantly affect people, the Customer, as controller, is responsible for Art. 22, including human review, explanations and a way to contest; LogicNodes does not provide these safeguards for it ([DPA](/en/data-processing-agreement/#sensitive-data)).
 
-### 7.1 Access and Portability
+## 10. Your rights {#your-rights}
 
-You may request a copy of the personal information we hold about you at any time.
+Under the GDPR, subject to its conditions and exemptions, you have the right to:
 
-### 7.2 Correction
+- **Access (Art. 15)** - a copy of your data and how we process it.
+- **Rectification (Art. 16)** - correct or complete your data.
+- **Erasure (Art. 17)** - except where the law requires us to keep data (such as billing records under the Bookkeeping Act) or for legal claims.
+- **Restriction (Art. 18)** - have us store but not use your data while its accuracy or your objection is checked, or where you need it for a legal claim.
+- **Portability (Art. 20)** - receive data you gave us under contract in a structured, machine-readable format, and pass it to another controller.
+- **Object (Art. 21)** - to processing based on legitimate interests; we then stop unless we have compelling grounds or need it for legal claims. You can always object to direct marketing; we send none.
+- **Not be subject to automated decisions (Art. 22)** - see [Section 9](#automated-decisions).
+- **Complain** to a supervisory authority ([Section 11](#complaint)).
 
-You may update or correct your email address through your account settings or by contacting us.
+**In your settings** you can:
 
-### 7.3 Deletion
+- **"Download everything about me"**: one ZIP file with your profile, conversations and other data about you ([Data Retention](/en/data-retention/), section 4). A Customer can ask us to export an organization's data (such as JSON or CSV).
+- Change your name, photo and language; times are shown in your browser's time zone. For anything else, contact us.
+- **"What Logi remembers about me"**: see and delete Logi's notes about you, or "Forget everything…" in every organization.
+- **"Delete your account"** (or ask kontakt@logicnodes.ai); how and when: [Data Retention](/en/data-retention/#deletion), section 5. We keep only the audit and billing records, support requests and server logs in [Section 3](#legal-bases). Content in an organization belongs to the Customer: ask the Customer to delete it.
 
-You may request deletion of your account and all associated data at any time. We will delete data immediately from production systems and purge from backups within 30 days.
+You can opt out of non-essential messages; we may still send those your account's security needs.
 
-### 7.4 Data Minimization
+**Asking us.** E-mail legal@logicnodes.ai, subject "GDPR Rights Request", with the right you want to use and enough to identify you. We may verify your identity and use that information for nothing else. We answer without undue delay and within **30 calendar days** (Art. 12(3)); for complex or numerous requests we may extend by two months, telling you why within the first 30 days. It is free, but we may charge a reasonable fee for, or refuse, manifestly unfounded or excessive requests.
 
-We automatically minimize data retention. Temporary data is purged daily without requiring action on your part.
+## 11. Complaints {#complaint}
 
-### 7.5 Opt-Out
+You can complain to a supervisory authority, in particular where you live or work or where the alleged breach took place. Our lead authority is Datatilsynet (Danish Data Protection Agency), Carl Jacobsens Vej 35, 2500 Valby, Denmark; [datatilsynet.dk](https://www.datatilsynet.dk), dt@datatilsynet.dk. UK: Information Commissioner's Office (ICO), Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF; ico.org.uk. Switzerland: Federal Data Protection and Information Commissioner (FDPIC); edoeb.admin.ch.
 
-You may opt out of non-essential communications at any time. Note that we may still send critical service-related notifications necessary for account security.
+## 12. Changes to this policy
 
-## 8. International Data Transfers
+We tell you about material changes at least **14 days** before they take effect, by e-mail to each workspace's admins and billing contact and with a notice on our website, and update the date at the top. Changes that do not affect your rights, such as typo fixes, may be made without notice. Using Logi AI after a change takes effect means you accept it.
 
-Personal data is stored primarily in the European Union (AWS eu-central-1, Frankfurt, via Supabase). Standard use of the platform involves agent prompts and responses being transmitted to AI model inference providers. Some of these providers — including OpenAI, Anthropic, and xAI — have servers in the USA, and processing by them constitutes an international data transfer. ElevenLabs (used for voice transcription and, optionally, text-to-speech readout of agent messages) also processes data in the USA. These transfers are protected by Standard Contractual Clauses (EU Commission Decision 2021/914). A full list of sub-processors and their locations is available at [/en/subprocessors](/en/subprocessors/).
+## 13. Contact
 
-**EU-only data processing:** Users who require that all data stays within the EU can have EU-only data processing turned on in the platform's settings (by a workspace administrator) or request it by contacting kontakt@logicnodes.ai. When active, AI inference is restricted to models processed in the EU, and no data is transferred outside the EU.
+**legal@logicnodes.ai**; DPO: dpo@logicnodes.ai. We aim to answer privacy questions within 5 business days (rights requests: [Section 10](#your-rights)).
 
-## 9. Children's Privacy
-
-Our services are intended exclusively for business users. LogicNodes is a B2B platform; organisations are responsible for ensuring that their end-users meet any applicable age requirements. We do not knowingly collect personal data from individuals under the age of 16. If we become aware that data from a person under 16 has been processed through our platform, we will take appropriate steps to delete it.
-
-## 10. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. We will notify you of any material changes at least **7 days** before they take effect by:
-
-- Updating the "Last Updated" date at the top of this policy
-- Sending an email notification to your registered email address (for significant changes)
-- Displaying a prominent notice on our website
-
-Your continued use of our services after changes become effective constitutes acceptance of the updated policy.
-
-## 11. European Privacy Rights (GDPR)
-
-LogicNodes ApS is established in Denmark and processes personal data as a data controller under the General Data Protection Regulation (EU) 2016/679 (GDPR). Our lead supervisory authority is the **Datatilsynet** (Danish Data Protection Agency), Carl Jacobsens Vej 35, 2500 Valby, Denmark, dt@datatilsynet.dk.
-
-**Data Protection Officer:** For all privacy and data protection inquiries, contact our DPO at dpo@logicnodes.ai.
-
-### Legal Bases for Processing
-
-We rely on the following legal bases under GDPR Article 6 (and Article 9 where applicable):
-
-- **Contractual necessity (Art. 6(1)(b))** — Processing required to deliver and maintain the LogicNodes platform in accordance with our Terms of Service (e.g., account authentication, service delivery).
-- **Legitimate interests (Art. 6(1)(f))** — Processing necessary for our legitimate interests in platform security, fraud prevention, maintaining audit logs, and limited internal staff access for support and platform integrity purposes, where these interests are not overridden by your rights.
-- **Legal obligation (Art. 6(1)(c))** — Retention of billing and invoicing records as required by the Danish Bookkeeping Act (Bogføringsloven).
-- **Account holder responsibility (Art. 9(2) and applicable national law)** — Account holders may introduce any personal data into the platform, including special category personal data under GDPR Art. 9(1) and personal data subject to specific national law requirements. The account holder is the data controller for all such data and is solely responsible for establishing a valid legal basis under Art. 6(1), Art. 9(2), and applicable national law before introducing such data. LogicNodes processes this data solely as data processor on the account holder's documented instructions and does not verify the lawfulness of those instructions. For voiceprints specifically: you accept that LogicNodes processes biometric data as part of delivering the speaker identification service; voiceprint data can be deleted at any time via the agent trigger on the chat page.
-
-### Automated Decision-Making
-
-LogicNodes does not use automated decision-making that produces legal effects or similarly significant effects concerning data subjects (GDPR Art. 22). Where account holders configure automated workflows through the platform, they are responsible as data controllers for ensuring those workflows comply with Art. 22 requirements applicable to their own use cases. LogicNodes does not provide Art. 22 safeguards on behalf of account holders.
-
-### Your GDPR Rights
-
-If you are located in the European Economic Area (EEA), you have the following rights:
-
-- **Right of access (Art. 15)** — Request a copy of the personal data we hold about you.
-- **Right to rectification (Art. 16)** — Request correction of inaccurate or incomplete personal data.
-- **Right to erasure (Art. 17)** — Request deletion of your personal data, subject to any overriding legal obligations.
-- **Right to restriction of processing (Art. 18)** — Request that we limit how we use your data in certain circumstances.
-- **Right to data portability (Art. 20)** — Receive your personal data in a structured, commonly used, machine-readable format.
-- **Right to object (Art. 21)** — Object to processing carried out on the basis of legitimate interests.
-- **Rights regarding voiceprints** — Voiceprint data can be deleted at any time via the agent trigger on the chat page. Individuals whose voices have been recorded should direct any GDPR rights requests to the user who created the voiceprint, as that user is responsible for the legal basis and compliance obligations for that processing.
-- **Right to lodge a complaint** — You may file a complaint with Datatilsynet (dt@datatilsynet.dk) or any other competent supervisory authority in the EEA.
-
-For a more detailed explanation of how we handle these rights, including response timelines and identity verification procedures, see our [GDPR Notice](/en/gdpr-notice/).
-
-## 12. Contact Us
-
-If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:
-
-**Email:** legal@logicnodes.ai
-**Response time:** We aim to respond to all privacy inquiries within 5 business days.
-
-For GDPR-related requests, you may also contact us via: legal@logicnodes.ai (subject line: 'GDPR Rights Request'). Response within 30 calendar days.
-
-**Company Information:**
-LogicNodes ApS
-Sletvej 2D
-8310 Tranbjerg
-Denmark
+LogicNodes ApS  
+Sletvej 2D  
+8310 Tranbjerg  
+Denmark  
 CVR: DK45318362
 
 ---
@@ -235,12 +181,4 @@ CVR: DK45318362
 
 | Date | Section |
 |---|---|
-| 2026-12-01 | §8 |
-| 2026-10-15 | §8 |
-| 2026-07-07 | §2.3; §3; §5; §5.1; §6; §6a; §9; §11 |
-| 2026-04-21 | Initial publication |
-
----
-
-
-*This Privacy Policy is effective as of the date listed above and applies to all users of LogicNodes services.*
+| 2026-12-07 | Full rewrite; restructured. |
