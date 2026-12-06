@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Databehandleraftale
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/data-processing-agreement/
 description: "Databehandleraftale mellem LogicNodes ApS (databehandler) og Kunden (dataansvarlig), bygget på Europa-Kommissionens standardkontraktbestemmelser efter GDPR artikel 28, stk. 7 (afgørelse (EU) 2021/915). Accepteres sammen med Vilkår & Betingelser."
@@ -14,7 +14,7 @@ Mellem Kunden (dataansvarlig) og **LogicNodes ApS** (databehandler)
 ---
 
 **Databehandler:** LogicNodes ApS, CVR DK45318362  
-**Version:** 2. december 2026  
+**Version:** 7. december 2026  
 **Indgås:** når Kunden accepterer [Vilkår & Betingelser](/da/vilkaar/), uden underskrift ([B.2](#acceptance))
 
 ---
@@ -668,7 +668,7 @@ Kun de tjenester, der står her, er LogicNodes' underdatabehandlere ([B.12](#sub
 
 | Dato | Afsnit |
 |---|---|
-| 2026-12-03 | Fuld omskrivning; omstruktureret. |
+| 2026-12-07 | Fuld omskrivning; omstruktureret. |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Responsible Disclosure Policy
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/ansvarlig-offentliggorelse/
 ---

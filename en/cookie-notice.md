@@ -3,7 +3,7 @@ layout: legal
 title: Cookie Notice
 lang: en
 lang_equivalent: /da/cookie-notice
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Cookie Notice

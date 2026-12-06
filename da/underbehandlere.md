@@ -3,7 +3,7 @@ layout: legal
 title: Underdatabehandlere
 lang: da
 lang_equivalent: /en/subprocessors
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 description: "Komplet liste over tredjepartsunderdatabehandlere, som LogicNodes ApS anvender til at levere Logi AI. GDPR-notifikationsside."
 ---
 
@@ -118,7 +118,7 @@ Mindst **14 dage før** en underdatabehandler tilføjes eller ændres væsentlig
 
 | Dato | Ændring |
 |---|---|
-| 2026-12-03 | Fuld omskrivning; omstruktureret. |
+| 2026-12-07 | Fuld omskrivning; omstruktureret. |
 
 ---
 

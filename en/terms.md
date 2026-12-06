@@ -3,7 +3,7 @@ layout: legal
 title: Terms & Conditions
 lang: en
 lang_equivalent: /da/vilkaar
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Terms & Conditions
@@ -288,7 +288,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Date | Section |
 |---|---|
-| 2026-12-03 | Full rewrite; restructured. |
+| 2026-12-07 | Full rewrite; restructured. |
 
 ---
 

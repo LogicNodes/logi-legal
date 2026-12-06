@@ -3,7 +3,7 @@ layout: legal
 title: Politik for Acceptabel Brug
 lang: da
 lang_equivalent: /en/acceptable-use-policy
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Politik for acceptabel brug

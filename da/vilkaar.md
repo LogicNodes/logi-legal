@@ -3,7 +3,7 @@ layout: legal
 title: Vilkår & Betingelser
 lang: da
 lang_equivalent: /en/terms
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Vilkår & Betingelser
@@ -288,7 +288,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 
 | Dato | Afsnit |
 |---|---|
-| 2026-12-03 | Fuld omskrivning; omstruktureret. |
+| 2026-12-07 | Fuld omskrivning; omstruktureret. |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Sub-Processor List
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/underbehandlere
 description: "Complete list of third-party sub-processors engaged by LogicNodes ApS to deliver Logi AI. GDPR notification page."
@@ -118,7 +118,7 @@ At least **14 days before** adding a sub-processor, materially changing one or c
 
 | Date | Change |
 |---|---|
-| 2026-12-03 | Full rewrite; restructured. |
+| 2026-12-07 | Full rewrite; restructured. |
 
 ---
 

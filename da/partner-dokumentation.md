@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Dokumentation om sikkerhed og compliance
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/partner-docs/
 ---

@@ -3,7 +3,7 @@ layout: legal
 title: Support
 lang: da
 lang_equivalent: /en/support/
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Support

@@ -3,7 +3,7 @@ layout: legal
 title: Dataopbevaring og sletning
 lang: da
 lang_equivalent: /en/data-retention
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Dataopbevaring og sletning

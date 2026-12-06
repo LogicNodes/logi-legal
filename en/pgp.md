@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: PGP Encryption Key
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/pgp/
 description: "LogicNodes Security Team PGP/GPG public key for encrypted communication"

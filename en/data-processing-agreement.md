@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Data Processing Agreement
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/databehandleraftale/
 description: "Data Processing Agreement between LogicNodes ApS (processor) and the Customer (controller), built on the European Commission's standard contractual clauses under GDPR Art. 28(7) (Decision (EU) 2021/915). Accepted with the Terms & Conditions."
@@ -14,7 +14,7 @@ Between the Customer (controller) and **LogicNodes ApS** (processor)
 ---
 
 **Processor:** LogicNodes ApS, CVR DK45318362  
-**Version:** 2 December 2026  
+**Version:** 7 December 2026  
 **Concluded:** when the Customer accepts the [Terms & Conditions](/en/terms/), without a signature ([B.2](#acceptance))
 
 ---
@@ -668,7 +668,7 @@ Only the services listed here are LogicNodes' sub-processors ([B.12](#sub-proces
 
 | Date | Section |
 |---|---|
-| 2026-12-03 | Full rewrite; restructured. |
+| 2026-12-07 | Full rewrite; restructured. |
 
 ---
 

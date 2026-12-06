@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privacy Policy
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/privatlivspolitik/
 ---
@@ -181,4 +181,4 @@ CVR: DK45318362
 
 | Date | Section |
 |---|---|
-| 2026-12-03 | Full rewrite; restructured. |
+| 2026-12-07 | Full rewrite; restructured. |

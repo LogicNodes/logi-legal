@@ -3,7 +3,7 @@ layout: legal
 title: GDPR Notice
 lang: en
 lang_equivalent: /da/gdpr-notice
-last_updated: 2026-11-18
+last_updated: 2026-12-07
 ---
 
 # GDPR Notice

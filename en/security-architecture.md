@@ -2,7 +2,7 @@
 layout: legal
 title: Security Architecture
 description: "Logi AI – security architecture, data protection and compliance commitments of LogicNodes ApS."
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: en
 lang_equivalent: /da/sikkerhedsarkitektur/
 ---

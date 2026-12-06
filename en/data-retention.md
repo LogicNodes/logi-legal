@@ -3,7 +3,7 @@ layout: legal
 title: Data Retention & Deletion
 lang: en
 lang_equivalent: /da/data-retention
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Data Retention & Deletion

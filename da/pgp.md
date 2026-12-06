@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: PGP-krypteringsnøgle
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 lang: da
 lang_equivalent: /en/pgp/
 description: "LogicNodes sikkerhedsteams offentlige PGP/GPG-nøgle til krypteret kommunikation"

@@ -3,7 +3,7 @@ layout: legal
 title: Acceptable Use Policy
 lang: en
 lang_equivalent: /da/acceptable-use-policy
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Acceptable Use Policy

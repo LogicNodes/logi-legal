@@ -3,7 +3,7 @@ layout: legal
 title: Cookiepolitik
 lang: da
 lang_equivalent: /en/cookie-notice
-last_updated: 2026-12-02
+last_updated: 2026-12-07
 ---
 
 # Cookiepolitik
