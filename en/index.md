@@ -56,7 +56,7 @@ lang: en
 
         <div class="doc-card">
             <h2>Sub-processors</h2>
-            <p>Every sub-processor LogicNodes uses, what each does and where it processes data: the default AI model in the EU, and which choices move processing outside the EU.</p>
+            <p>Every sub-processor LogicNodes uses, what each does and where it processes data, and what EU processing changes.</p>
             <a href="{{ '/en/subprocessors/' | relative_url }}" class="btn">View Sub-processors</a>
         </div>
 

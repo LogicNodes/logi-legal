@@ -56,7 +56,7 @@ lang: da
 
         <div class="doc-card">
             <h2>Underdatabehandlere</h2>
-            <p>Alle underdatabehandlere, LogicNodes bruger, hvad hver gør, og hvor den behandler data: standard-AI-modellen i EU, og hvilke valg der flytter behandlingen uden for EU.</p>
+            <p>Alle underdatabehandlere, LogicNodes bruger, hvad hver gør, og hvor den behandler data, og hvad EU-behandling ændrer.</p>
             <a href="{{ '/da/underbehandlere/' | relative_url }}" class="btn">Se Underdatabehandlere</a>
         </div>
 
