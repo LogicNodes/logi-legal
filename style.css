@@ -1,32 +1,32 @@
 /* ============================================================
-   LogicNodes Legal — Platform-aligned document stylesheet
-   Palette source: LogicNodes-Platform (neutral gray/slate + orange accent)
-   Fonts: Plus Jakarta Sans (headings), DM Sans (body)
-   Header: light bar matching the platform TopBar | Footer: dark neutral
+   Logi AI Legal — stylesheet in the green brand
+   Palette and type: brand/tokens/marketing.css (the website, logiai.dk)
+   Fonts: Lato (headings and body)
+   Header: white bar with the logo | Footer: brand green
    ============================================================ */
 
 :root {
-    --color-purple:       #111827;
-    --color-purple-dark:  #0B1220;
-    --color-orange:       #D9690C;
-    --color-orange-dark:  #B8560A;
+    --color-green:        #123B2D;
+    --color-green-light:  #24594A;
+    --color-green-ink:    #EEF2EC;
+    --color-pale:         #F2F5F0;
+    --color-pale-green:   #B9D8C7;
 
-    --color-text:         #111827;
-    --color-text-body:    #374151;
-    --color-text-muted:   #6B7280;
-    --color-border:       #E5E7EB;
-    --color-bg:           #F9FAFB;
-    --color-white:        #ffffff;
-    --color-footer-bg:    #111827;
-    --color-gray:         #D1D5DB;
-    --color-cream:        #F3EEE3;
-    --color-orange-tint:  #FDF1E7;
+    --color-text:         #0D0E10;
+    --color-text-body:    #0D0E10;
+    --color-text-muted:   #565B62;
+    --color-text-faint:   #8A8F96;
+    --color-border:       #E6E7E9;
+    --color-border-2:     #CFD2D6;
+    --color-bg:           #FFFFFF;
+    --color-white:        #FFFFFF;
+    --color-footer-bg:    #123B2D;
 
-    --font-heading: 'Plus Jakarta Sans', Helvetica, Arial, sans-serif;
-    --font-body:    'DM Sans', Helvetica, Arial, sans-serif;
+    --font-heading: 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-body:    'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-    --radius: 6px;
-    --shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+    --radius: 8px;
+    --shadow: 0 1px 3px rgba(13, 14, 16, 0.06);
 }
 
 *, *::before, *::after {
@@ -42,6 +42,7 @@ body {
     line-height: 1.7;
     color: var(--color-text-body);
     background-color: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
 }
 
 .container {
@@ -51,7 +52,7 @@ body {
 }
 
 /* ============================================================
-   Header — light bar, matches the platform TopBar
+   Header — white bar with the logo, as on logiai.dk
    ============================================================ */
 header {
     background: var(--color-white);
@@ -68,14 +69,25 @@ header {
     gap: 1rem;
 }
 
+.header-logo {
+    display: inline-flex;
+    flex: none;
+}
+
+.header-logo img {
+    display: block;
+    height: 40px;
+    width: auto;
+}
+
 .header-text { flex: 1; }
 
 header h1 {
     font-family: var(--font-heading);
-    font-weight: 700;
+    font-weight: 400;
     font-size: 1.5rem;
     color: var(--color-text);
-    letter-spacing: -0.3px;
+    letter-spacing: -0.01em;
 }
 
 header p {
@@ -95,7 +107,7 @@ header p {
     color: var(--color-text-muted);
     text-decoration: none;
     font-size: 0.875rem;
-    font-weight: 500;
+    font-weight: 400;
 }
 
 .breadcrumb a:hover {
@@ -113,7 +125,7 @@ header p {
 .language-selector .lang-link {
     color: var(--color-text-muted);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 400;
     font-size: 0.85rem;
     padding: 0.2rem 0.55rem;
     border-radius: var(--radius);
@@ -152,17 +164,17 @@ main {
     margin-bottom: 3rem;
     background-color: var(--color-white);
     border-radius: var(--radius);
-    border-top: 3px solid var(--color-purple);
+    border-top: 3px solid var(--color-green);
     box-shadow: var(--shadow);
 }
 
 .hero h2 {
     font-family: var(--font-heading);
-    font-weight: 700;
+    font-weight: 400;
     font-size: 2.1rem;
     color: var(--color-text);
     margin-bottom: 0.75rem;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.01em;
 }
 
 .hero p {
@@ -179,18 +191,18 @@ main {
 }
 
 .language-switch a {
-    color: var(--color-purple);
+    color: var(--color-green);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 400;
     padding: 0.35rem 0.85rem;
     border-radius: var(--radius);
-    border: 1px solid var(--color-purple);
+    border: 1px solid var(--color-green);
     font-size: 0.9rem;
 }
 
 .language-switch a:hover,
 .language-switch a.active {
-    background-color: var(--color-purple);
+    background-color: var(--color-green);
     color: var(--color-white);
 }
 
@@ -208,13 +220,13 @@ main {
 .section-title {
     font-family: var(--font-heading);
     font-size: 1.4rem;
-    font-weight: 700;
+    font-weight: 400;
     color: var(--color-text);
     margin-bottom: 1.5rem;
     padding-bottom: 0.5rem;
-    border-bottom: 2px solid var(--color-purple);
+    border-bottom: 2px solid var(--color-green);
     display: inline-block;
-    letter-spacing: -0.2px;
+    letter-spacing: -0.01em;
 }
 
 .legal-docs {
@@ -233,13 +245,13 @@ main {
 }
 
 .doc-card.highlight {
-    border-left: 4px solid var(--color-purple);
+    border-left: 4px solid var(--color-green);
 }
 
 .doc-card h2 {
     font-family: var(--font-heading);
     font-size: 1.15rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--color-text);
     margin-bottom: 0.75rem;
 }
@@ -255,34 +267,34 @@ main {
 .badge {
     display: inline-block;
     padding: 0.2rem 0.65rem;
-    background-color: var(--color-purple);
+    background-color: var(--color-green);
     color: var(--color-white);
     font-size: 0.7rem;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     border-radius: 20px;
     margin-bottom: 0.75rem;
     letter-spacing: 0.5px;
 }
 
-/* Primary CTA button — black/gray/cream/white scale, orange outline accent, used ONLY here */
+/* Primary CTA button — green outline, pale green on hover */
 .btn {
     display: inline-block;
     padding: 0.5rem 1.2rem;
     background: var(--color-white);
     color: var(--color-text);
     text-decoration: none;
-    border: 1.5px solid var(--color-orange);
+    border: 1.5px solid var(--color-green);
     border-radius: var(--radius);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.9rem;
     transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 .btn:hover {
-    background-color: var(--color-orange-tint);
+    background-color: var(--color-pale);
     color: var(--color-text);
-    border-color: var(--color-orange-dark);
+    border-color: var(--color-green-light);
 }
 
 /* ============================================================
@@ -299,11 +311,11 @@ main {
 
 .legal-document h1 {
     font-family: var(--font-heading);
-    font-weight: 700;
+    font-weight: 400;
     font-size: 2.1rem;
     color: var(--color-text);
     margin-bottom: 0.5rem;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.01em;
 }
 
 .last-updated {
@@ -321,19 +333,19 @@ main {
 
 .legal-document h2 {
     font-family: var(--font-heading);
-    font-weight: 600;
+    font-weight: 400;
     font-size: 1.4rem;
     color: var(--color-text);
     margin-bottom: 0.75rem;
     margin-top: 2.25rem;
     padding-left: 0.75rem;
-    border-left: 3px solid var(--color-purple);
-    letter-spacing: -0.2px;
+    border-left: 3px solid var(--color-green);
+    letter-spacing: -0.01em;
 }
 
 .legal-document h3 {
     font-family: var(--font-heading);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 1.05rem;
     color: var(--color-text);
     margin-bottom: 0.5rem;
@@ -358,11 +370,11 @@ main {
 
 .legal-document strong {
     color: var(--color-text);
-    font-weight: 600;
+    font-weight: 700;
 }
 
 .legal-document a {
-    color: var(--color-orange-dark);
+    color: var(--color-green-light);
     text-decoration: none;
 }
 
@@ -396,19 +408,19 @@ main {
     background: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-heading);
-    font-weight: 600;
+    font-weight: 700;
     white-space: nowrap;
 }
 
 .legal-document tbody tr:nth-child(even) td {
-    background: #FCFCFD;
+    background: var(--color-pale);
 }
 
 /* Policy Notice Box */
 .policy-notice {
-    background-color: #F3F4F6;
-    border: 1px solid #E5E7EB;
-    border-left: 4px solid var(--color-orange);
+    background-color: var(--color-pale);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-green);
     border-radius: var(--radius);
     padding: 1.25rem 1.5rem;
     margin-bottom: 2rem;
@@ -426,7 +438,7 @@ main {
 }
 
 .policy-notice a {
-    color: var(--color-orange-dark);
+    color: var(--color-green-light);
     text-decoration: none;
 }
 
@@ -447,7 +459,7 @@ main {
 
 .quick-links h3 {
     font-family: var(--font-heading);
-    font-weight: 700;
+    font-weight: 400;
     font-size: 1.4rem;
     color: var(--color-text);
     margin-bottom: 2rem;
@@ -469,7 +481,7 @@ main {
 
 .role-card h4 {
     font-family: var(--font-heading);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 1rem;
     color: var(--color-text);
     margin-bottom: 0.75rem;
@@ -488,19 +500,19 @@ main {
 }
 
 .role-card a {
-    color: var(--color-orange-dark);
+    color: var(--color-green-light);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 400;
     font-size: 0.95rem;
 }
 
 .role-card a:hover {
-    color: var(--color-orange);
+    color: var(--color-green);
     text-decoration: underline;
 }
 
 /* ============================================================
-   Footer
+   Footer — brand green, white logo
    ============================================================ */
 footer {
     background: var(--color-footer-bg);
@@ -525,19 +537,19 @@ footer {
 }
 
 .footer-copy {
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(238, 242, 236, 0.7);
     font-size: 0.825rem;
     text-align: center;
 }
 
 .footer-contact {
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(238, 242, 236, 0.7);
     font-size: 0.825rem;
     text-decoration: none;
 }
 
 .footer-contact:hover {
-    color: rgba(255, 255, 255, 0.75);
+    color: #EEF2EC;
 }
 
 @media (max-width: 768px) {
@@ -552,6 +564,15 @@ footer {
    Responsive
    ============================================================ */
 @media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-logo img { height: 32px; }
+
+    .header-nav { align-items: flex-start; }
+
     .hero h2 { font-size: 1.65rem; }
 
     .legal-document {

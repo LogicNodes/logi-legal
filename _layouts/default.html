@@ -6,14 +6,18 @@
     <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
-    <link rel="icon" href="https://logiai.dk/favicon.png" type="image/png">
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+    <meta name="theme-color" content="#123B2D">
 </head>
 <body>
     <header>
         <div class="container">
             <div class="header-content">
+                <a href="https://logiai.dk" class="header-logo"><img src="{{ '/assets/brand/logi-ai-logo-on-light.svg' | relative_url }}" alt="Logi AI" width="160" height="43"></a>
                 <div class="header-text">
                     <h1>{{ site.title }}</h1>
                     <p>{{ site.description }}</p>
@@ -62,7 +66,7 @@
         <div class="container">
             <div class="footer-inner">
                 <div class="footer-col footer-col--left">
-                    <a href="https://logiai.dk"><img src="https://logiai.dk/images/logo/logo-white.png" alt="Logi" class="footer-logo"></a>
+                    <a href="https://logiai.dk"><img src="{{ '/assets/brand/logi-ai-logo-white.svg' | relative_url }}" alt="Logi AI" class="footer-logo" width="120" height="32"></a>
                 </div>
                 <div class="footer-col footer-col--center">
                     <p class="footer-copy">Copyright &copy; {{ 'now' | date: "%Y" }} &ndash; Logi. Alle rettigheder reserveret</p>
