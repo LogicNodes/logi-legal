@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Databehandleraftale
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 lang: da
 lang_equivalent: /en/data-processing-agreement/
 description: "Databehandleraftale mellem LogicNodes ApS (databehandler) og Kunden (dataansvarlig), bygget på Europa-Kommissionens standardkontraktbestemmelser efter GDPR artikel 28, stk. 7 (afgørelse (EU) 2021/915). Accepteres sammen med Vilkår & Betingelser."
@@ -238,7 +238,7 @@ Udtryk, der er defineret i GDPR (forordning (EU) 2016/679), har den betydning, d
 - **"Faktureringskontakt"**: workspacets e-mailadresse for fakturering.
 - **"Ydelserne"**: Logi AI og dets funktioner.
 - **"Underdatabehandler"**: en tredjepart, som LogicNodes anvender til at behandle personoplysninger på Kundens vegne.
-- **"Standardbehandling"** (standard) og **"EU-behandling"**: de to indstillinger for, hvor behandlingen sker ([B.5](#processing-modes)).
+- **"Tjenester uden for EU"**: de tre kontakter i workspacet, **AI uden for EU**, **Transskription og oplæsning** og **Websøgning**, der bestemmer, hvilke tjenester uden for EU der må bruges ([B.5](#processing-modes)).
 
 ### B.4 Roller {#roles}
 
@@ -259,20 +259,20 @@ LogicNodes' aftale er kun med Kunden, og meddelelser efter denne aftale sendes t
 
 Hvor de samme oplysninger også behandles for Kunden, behandler LogicNodes dem som databehandler til Kundens formål og er kun dataansvarlig til formålene ovenfor. Udtræk af revisionsloggen for Kundens organisationer ([bilag III](#annex-iii), punkt 9) leveres som databehandler.
 
-### B.5 Behandlingsformer {#processing-modes}
+### B.5 Hvor behandlingen sker {#processing-modes}
 
 Hvilken funktion der behandles hvor, står på underdatabehandlerlisten under [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens), som er en del af denne aftale. Er de forskellige, har denne aftale forrang. LogicNodes ændrer kun afsnittet efter [B.12](#sub-processor-terms) og [B.22](#amendments).
 
-1. **Standardbehandling gælder som udgangspunkt.** Standard-AI-modellen er Claude via Anthropics API (USA). Websøgning (Brave, USA) og stemmefunktionerne transskription, livediktering og oplæsning (ElevenLabs, USA, hvis vilkår ikke tillader særlige kategorier af personoplysninger) er slået til under standardbehandling; en workspace-admin slår dem kun fra ved at slå EU-behandling til. Kunden kan vælge AI-udbydere uden for EU ([bilag IV](#annex-iv)). Under begge indstillinger indeholder push-beskeder via Apple og Google (USA) kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig navne, organisationens navn, titler på godkendelser eller indhold.
-2. **EU-behandling.** AI-modeller kører kun via EU-ruterne i [bilag IV](#annex-iv), som standard Claude via Google Cloud Vertex AI (EU), og Mistral AI (Frankrig)<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->. Et modelkald uden en EU-rute afvises og flyttes aldrig ud af EU. Websøgning og stemmefunktionerne er slået fra. Workspacets egne AI-konti ([B.12](#sub-processor-terms)) bruges kun, hvor kontoen er sat til en EU-region (for en egen deployment som oplyst af Kunden).
-3. **Indstillingen.** EU-behandling gælder for en organisation, når den selv eller dens workspace er sat til det. Kun workspace-admins ændrer indstillingen, i indstillingerne eller ved at bede Logi om det. At slå EU-behandling fra venter altid på en person på et kort, også når nogen har valgt ikke at blive spurgt ([Vilkår §8.3](/da/vilkaar/#ai-outputs)), og kortet og indstillingerne advarer om, at særlige kategorier af oplysninger og oplysninger om strafbare forhold kun hører hjemme under EU-behandling. Ændringer registreres i revisionsloggen.
-4. **Valget er en instruks.** Under standardbehandling er hver brug af en underdatabehandler, der kun er tilgængelig under standardbehandling, Kundens dokumenterede instruks (bestemmelse 7.1 og 7.8, punkt a)) om at bruge den og overføre personoplysninger til den til behandling i USA efter EU-US Data Privacy Framework eller SCC ([B.13](#transfer-terms)). Kunden har ansvaret for ikke at sende særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser ([B.6](#sensitive-data)) eller oplysninger, som udbyderens vilkår ikke tillader, gennem dem, og for, om standardbehandling passer til Kundens data.
+1. **Logi AI kører i EU.** Data opbevares og hostes i EU, og standard-AI-modellen for et nyt workspace er Claude via Google Cloud Vertex AI (EU). Uanset kontakterne indeholder push-beskeder via Apple og Google (USA) kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig navne, organisationens navn, titler på godkendelser eller indhold.
+2. **Tjenester uden for EU.** Tre kontakter i hvert workspace, som hver er slået til, indtil en workspace-admin slår den fra, bestemmer, hvilke underdatabehandlere uden for EU i [bilag IV](#annex-iv) der må bruges: **AI uden for EU** (Claude global via Anthropics API, Gemini global via Google Cloud, OpenAI og xAI; fra: AI-modeller kører kun via EU-ruterne i bilag IV, Claude og Gemini via Google Cloud Vertex AI (EU) og Mistral AI (Frankrig), og et modelkald uden en EU-rute afvises og flyttes aldrig ud af EU), **Transskription og oplæsning** (transskription, livediktering og oplæsning hos ElevenLabs, USA, hvis vilkår ikke tillader særlige kategorier af personoplysninger; fra: ingen af dem) og **Websøgning** (kun de søgeord, en agent skriver, går til Brave eller Google, USA; fra: ingen websøgning). Kontakterne gælder ikke workspacets egne AI-konti eller eksterne AI-assistenter ([B.12](#sub-processor-terms)), som kører der, hvor Kunden har sat dem op.
+3. **Kontakterne.** De gælder for alle organisationer i workspacet. Kun workspace-admins ændrer dem, i indstillingerne eller ved at bede Logi om det. At slå AI uden for EU eller Transskription og oplæsning til venter altid på en person på et kort, også når nogen har valgt ikke at blive spurgt ([Vilkår §8.3](/da/vilkaar/#ai-outputs)), og kortet og indstillingerne advarer om, at særlige kategorier af oplysninger og oplysninger om strafbare forhold ikke må behandles uden for EU. Ændringer registreres i revisionsloggen.
+4. **Valget er en instruks.** Mens en kontakt er slået til, er hver brug af en underdatabehandler, som kontakten tillader, Kundens dokumenterede instruks (bestemmelse 7.1 og 7.8, punkt a)) om at bruge den og overføre personoplysninger til den til behandling i USA efter EU-US Data Privacy Framework eller SCC ([B.13](#transfer-terms)). Kunden har ansvaret for ikke at sende særlige kategorier af personoplysninger eller oplysninger om straffedomme og lovovertrædelser ([B.6](#sensitive-data)) eller oplysninger, som udbyderens vilkår ikke tillader, gennem dem, og for, om tjenester uden for EU passer til Kundens data.
 
 ### B.6 Følsomme oplysninger og Kundens ansvar (bestemmelse 7.5) {#sensitive-data}
 
-**Følsomme oplysninger kun under EU-behandling.** Kunden kan behandle særlige kategorier af personoplysninger (GDPR artikel 9) og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 10) i organisationer med EU-behandling, med de begrænsninger og garantier, der står i [bilag II](#annex-ii).
+**Følsomme oplysninger kun, når AI uden for EU og Transskription og oplæsning er slået fra.** Kunden kan behandle særlige kategorier af personoplysninger (GDPR artikel 9) og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 10) i workspaces, hvor begge kontakter er slået fra, med de begrænsninger og garantier, der står i [bilag II](#annex-ii).
 
-**Ikke via funktioner kun under standardbehandling og ikke med e-mail.** Kunden må ikke sende sådanne oplysninger gennem udbydere eller funktioner, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)), herunder websøgning og stemmefunktionerne, eller med e-mail via Logi AI. Personer, der bruger websøgning, holder følsomme oplysninger ude af søgeforespørgsler. Det er Kundens ansvar: LogicNodes gennemser ikke indhold, så platformen kontrollerer det ikke.
+**Ikke via tjenester uden for EU og ikke med e-mail.** Kunden må ikke sende sådanne oplysninger gennem udbydere eller funktioner uden for EU ([B.5](#processing-modes)), herunder websøgning og stemmefunktionerne, eller med e-mail via Logi AI. Personer, der bruger websøgning, holder følsomme oplysninger ude af søgeforespørgsler. Det er Kundens ansvar: LogicNodes gennemser ikke indhold, så platformen kontrollerer det ikke.
 
 **Kundens retsgrundlag.** Kunden er som dataansvarlig eneansvarlig for et gyldigt retsgrundlag efter GDPR og national ret (i Danmark databeskyttelsesloven) for alle personoplysninger, der lægges ind i Ydelserne, herunder en betingelse i artikel 9, stk. 2, og overholdelse af artikel 10, og for at overholde GDPR artikel 22, hvor Kundens brug indebærer automatiserede afgørelser; LogicNodes gennemfører ikke garantier efter artikel 22 på Kundens vegne.
 
@@ -355,7 +355,7 @@ Kun de tjenester, der står i [bilag IV](#annex-iv), er LogicNodes' underdatabeh
 
 **Mellem parterne.** Begge parter er etableret i EØS, så der kræves intet overførselsgrundlag mellem dem.
 
-**Hvilke data der forlader EØS.** Under standardbehandling forlader personoplysninger EØS, når de på Kundens instruks sendes til udbydere, der kun er tilgængelige under standardbehandling ([B.5](#processing-modes)). For underdatabehandlere, der er amerikanskejede eller yder support fra USA, kan fjernadgang fra uden for EØS og amerikansk lovgivning udgøre en overførsel; det grundlag, der står i [bilag IV](#annex-iv), dækker den.
+**Hvilke data der forlader EØS.** Personoplysninger forlader EØS, når de på Kundens instruks sendes til de tjenester uden for EU, som workspacets kontakter tillader ([B.5](#processing-modes)). For underdatabehandlere, der er amerikanskejede eller yder support fra USA, kan fjernadgang fra uden for EØS og amerikansk lovgivning udgøre en overførsel; det grundlag, der står i [bilag IV](#annex-iv), dækker den.
 
 **Overførselsgrundlag.** LogicNodes overfører kun personoplysninger uden for EØS til underdatabehandlere i [bilag IV](#annex-iv) og, bortset fra undtagelserne nedenfor, kun efter GDPR kapitel V:
 
@@ -524,16 +524,16 @@ LogicNodes kan opdatere Del B og bilagene, herunder de afsnit om dataopbevaring,
 
 **Følsomme oplysninger, der behandles (hvis relevant), og anvendte begrænsninger eller garantier**
 
-Kunden kan lægge særlige kategorier af personoplysninger og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 9 og 10) ind i organisationer med EU-behandling ([B.6](#sensitive-data)). Begrænsninger og garantier:
+Kunden kan lægge særlige kategorier af personoplysninger og oplysninger om straffedomme og lovovertrædelser (GDPR artikel 9 og 10) ind i workspaces, hvor AI uden for EU og Transskription og oplæsning er slået fra ([B.6](#sensitive-data)). Begrænsninger og garantier:
 
-- **EU-behandling:** AI-modeller kører kun via EU-ruter ([B.5](#processing-modes)). Sådanne oplysninger må ikke sendes gennem udbydere eller funktioner, der kun er tilgængelige under standardbehandling, eller med e-mail via Logi AI.
+- **Ingen behandling uden for EU:** i de workspaces kører AI-modeller kun via EU-ruter, og der er ingen transskription eller oplæsning ([B.5](#processing-modes)). Sådanne oplysninger må ikke sendes gennem tjenester uden for EU, heller ikke websøgning, eller med e-mail via Logi AI.
 - **Medarbejderes adgang:** kun via Supportbesøg til de tilladte formål, hvert registreret; Kunden kan slå supportadgang fra ([B.11](#staff-access)).
 - **Sikkerhed:** foranstaltningerne i [bilag III](#annex-iii), herunder kryptering og adskillelse af organisationer.
 - **Ingen træning:** LogicNodes bruger ikke kundedata til at træne AI-modeller.
 
 **Behandlingens art**
 
-Hosting og opbevaring; login; kørsel af Logi, agenter, apps og triggers, herunder afsendelse af indhold til den anvendte AI-modeludbyder; transskription, oplæsning og websøgning (kun standardbehandling); agenters e-mail og webhooks; hentning af data fra og handlinger i tjenester og websteder, Kunden forbinder, herunder Bank Connect; adgang for eksterne AI-assistenter, som Kunden forbinder; forbindelse til Kundens egne databaser og netværk; hukommelse og viden; afsendelse af Pakkesager til skabere; support, sikkerhedskopiering, sikkerhed og sletning.
+Hosting og opbevaring; login; kørsel af Logi, agenter, apps og triggers, herunder afsendelse af indhold til den anvendte AI-modeludbyder; transskription, oplæsning og websøgning (mens kontakten for dem er slået til); agenters e-mail og webhooks; hentning af data fra og handlinger i tjenester og websteder, Kunden forbinder, herunder Bank Connect; adgang for eksterne AI-assistenter, som Kunden forbinder; forbindelse til Kundens egne databaser og netværk; hukommelse og viden; afsendelse af Pakkesager til skabere; support, sikkerhedskopiering, sikkerhed og sletning.
 
 **Formål, hvortil personoplysningerne behandles på vegne af den dataansvarlige**
 
@@ -632,7 +632,7 @@ LogicNodes bistår uden unødig forsinkelse og besvarer anmodninger inden for 5 
 
 Kunden har givet tilladelse til følgende underdatabehandlere (bestemmelse 7.7, punkt a), alternativ 2). Den løbende [underdatabehandlerliste](/da/underbehandlere/) angiver hver enkelts personoplysninger og kontaktoplysninger, og [hvor hver funktion behandles](/da/underbehandlere/#where-processing-happens); dette bilag, som opdateret efter bestemmelse 7.7 og [B.12](#sub-processor-terms), har forrang. Overførselsgrundlag ([B.13](#transfer-terms)): "SCC" er afgørelse (EU) 2021/914, modul 3; "DPF" er EU-US Data Privacy Framework.
 
-**Bruges under begge indstillinger**
+**Bruges altid**
 
 | Underdatabehandler | Formål | Placering | Overførsel |
 |---|---|---|---|
@@ -640,25 +640,22 @@ Kunden har givet tilladelse til følgende underdatabehandlere (bestemmelse 7.7, 
 | Vercel Inc. | Webhosting og analyse | Frankfurt, Tyskland, og globalt edge-netværk; amerikanskejet | DPF |
 | Hetzner Online GmbH | Servere og sikkerhedskopier | Tyskland og Finland | Ingen (EU) |
 | Mailgun Technologies, Inc. (Sinch AB) | Afsendelse og modtagelse af e-mail | EU (Belgien); support fra USA | DPF |
-| Google Cloud EMEA Limited (Vertex AI) | AI-modeller (Claude, drevet af Google; Anthropic modtager ingen data) | EU | Ingen (aftalepart i EØS); Googles videreoverførsler efter DPF |
+| Google Cloud EMEA Limited (Vertex AI) | AI-modeller i EU (Claude og Gemini, drevet af Google; for Claude modtager Anthropic ingen data) | EU | Ingen (aftalepart i EØS); Googles videreoverførsler efter DPF |
 | Mistral AI SAS | AI-modeller (Mistral) | Frankrig | Ingen (EU) |
 | Apple Inc. | Push-beskeder (kun push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem) | USA | Ingen (Apple tilbyder intet) |
 | Google LLC (Firebase Cloud Messaging) | Push-beskeder (som for Apple) | USA | DPF |
 
-<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
-| Microsoft Ireland Operations Limited (Azure OpenAI Service) | AI-modeller (OpenAI) | EU | Ingen ved normal brug; fjernadgang efter DPF |
--->
-
-**Kun tilgængelige under standardbehandling**
+**Bruges kun, mens kontakten er slået til (Tjenester uden for EU)**
 
 | Underdatabehandler | Formål | Placering | Overførsel |
 |---|---|---|---|
-| Anthropic Ireland, Limited (modtager Anthropic, PBC) | AI-modeller (Claude) | USA (global routing) | Ingen (aftalepart i EØS); Anthropics videreoverførsel efter SCC |
-| OpenAI Ireland Ltd (modtager OpenAI OpCo, LLC) | AI-modeller | USA | Ingen (aftalepart i EØS); videreoverførsel efter SCC |
-| Google Cloud EMEA Limited (Gemini API; modtager Google LLC) | AI-modeller (Gemini) | USA og andre lande | DPF |
-| SpaceX Super Intelligence LLC (xAI) | AI-modeller (Grok), nul-datalagring | USA (ingen garanti for behandlingsregion) | SCC |
-| Brave Software, Inc. | Websøgning (forespørgsler, som AI'en skriver ud fra samtaler, opbevares i op til 90 dage) | USA | SCC, som efter Braves oplysninger ikke omfatter søgeforespørgsler |
-| Eleven Labs Inc. | Transskription, diktering og oplæsning | USA | DPF |
+| Anthropic Ireland, Limited (modtager Anthropic, PBC) | AI-modeller (Claude global; AI uden for EU) | USA (global routing) | Ingen (aftalepart i EØS); Anthropics videreoverførsel efter SCC |
+| OpenAI Ireland Ltd (modtager OpenAI OpCo, LLC) | AI-modeller (OpenAI; AI uden for EU) | USA | Ingen (aftalepart i EØS); videreoverførsel efter SCC |
+| Google Cloud EMEA Limited (Vertex AI, globalt endpoint; modtager Google LLC) | AI-modeller (Gemini global; AI uden for EU) | USA og andre lande | DPF |
+| SpaceX Super Intelligence LLC (xAI) | AI-modeller (Grok; AI uden for EU), nul-datalagring | USA (ingen garanti for behandlingsregion) | SCC |
+| Brave Software, Inc. | Websøgning (kun de søgeord, som AI'en skriver ud fra samtaler, opbevares i op til 90 dage) | USA | SCC, som efter Braves oplysninger ikke omfatter søgeforespørgsler |
+| Google Cloud EMEA Limited (Custom Search JSON API; modtager Google LLC) | Websøgning (kun de søgeord, som AI'en skriver ud fra samtaler) | USA | DPF |
+| Eleven Labs Inc. | Transskription, diktering og oplæsning (Transskription og oplæsning) | USA | DPF |
 
 Kun de tjenester, der står her, er LogicNodes' underdatabehandlere ([B.12](#sub-processor-terms)).
 
@@ -669,6 +666,7 @@ Kun de tjenester, der står her, er LogicNodes' underdatabehandlere ([B.12](#sub
 | Dato | Afsnit |
 |---|---|
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
+| 2026-12-09 | B.3, B.5, B.6, B.13, bilag II og bilag IV: den ene EU-indstilling erstattet af de tre kontakter under Tjenester uden for EU; Gemini i EU og global via Google Cloud Vertex AI; Google (websøgning) tilføjet. |
 
 ---
 

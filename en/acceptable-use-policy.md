@@ -3,7 +3,7 @@ layout: legal
 title: Acceptable Use Policy
 lang: en
 lang_equivalent: /da/acceptable-use-policy
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Acceptable Use Policy
@@ -81,7 +81,7 @@ If your use involves any of these areas, you are solely responsible for keeping 
 
 ## 7. Personal Data
 
-You are the controller of the personal data you bring into the platform, and LogicNodes is your processor ([DPA B.4](/en/data-processing-agreement/#roles)). You may keep special category or criminal-offence data (GDPR Articles 9 and 10) only in organizations under EU processing, and must not send it by e-mail through Logi AI ([where processing happens](/en/subprocessors/#where-processing-happens), [DPA B.6](/en/data-processing-agreement/#sensitive-data)).
+You are the controller of the personal data you bring into the platform, and LogicNodes is your processor ([DPA B.4](/en/data-processing-agreement/#roles)). You may keep special category or criminal-offence data (GDPR Articles 9 and 10) only in workspaces with AI outside the EU and Transcription and reading aloud switched off, must keep it out of web searches, and must not send it by e-mail through Logi AI ([where processing happens](/en/subprocessors/#where-processing-happens), [DPA B.6](/en/data-processing-agreement/#sensitive-data)).
 
 ---
 

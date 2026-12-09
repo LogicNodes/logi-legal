@@ -3,7 +3,7 @@ layout: legal
 title: Data Retention & Deletion
 lang: en
 lang_equivalent: /da/data-retention
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Data Retention & Deletion
@@ -87,7 +87,7 @@ A resolved support request closes 14 days after its last message, which ends sta
 |---|---|
 | Short-lived technical records | App notification sends 24 hours; who is viewing a conversation 1 day; unused Marketplace images 30 days. |
 | Incoming e-mail to customers' own mail domains, at Mailgun | Up to **3 days**. |
-| Copies held by AI providers and web search | AI providers: see [Sub-processors](/en/subprocessors/). Web search queries (Brave Software, Inc., USA, under standard processing): kept up to **90 days** for billing, troubleshooting and abuse prevention ([where processing happens](/en/subprocessors/#where-processing-happens)). |
+| Copies held by AI providers and web search | AI providers: see [Sub-processors](/en/subprocessors/). Web search words (Brave Software, Inc., USA, while Web search is on): kept up to **90 days** for billing, troubleshooting and abuse prevention; Google (USA): Google's terms do not state a period ([where processing happens](/en/subprocessors/#where-processing-happens)). |
 
 Logs are in [section 6](#logs) and backups in [section 7](#backups).
 

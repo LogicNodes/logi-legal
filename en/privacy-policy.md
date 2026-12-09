@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privacy Policy
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 lang: en
 lang_equivalent: /da/privatlivspolitik/
 ---
@@ -121,7 +121,7 @@ Every action is tied to a named staff member, audit-logged and listed in Setting
 
 We store personal data in the EU and do not transfer it outside the EEA for storage; each provider's location is on the [sub-processor list](/en/subprocessors/). Some providers are US companies or US-owned, so remote access from outside the EEA (for example support) and US law can mean a transfer, covered by the mechanisms below.
 
-Where a provider processes data we control outside the EEA, the transfer relies on the **EU-US Data Privacy Framework** (adequacy decision of 10 July 2023) where the provider is certified, and otherwise on the **Standard Contractual Clauses** (Decision (EU) 2021/914), Module 2. Billing data Stripe, LLC processes in the USA relies on the Data Privacy Framework, under which it is certified. Customer content that a Customer's choice under standard processing sends outside the EEA uses the mechanism listed for that choice in [Where processing happens](/en/subprocessors/#where-processing-happens) and the [DPA on transfers](/en/data-processing-agreement/#transfers). Copies of the clauses are available on request.
+Where a provider processes data we control outside the EEA, the transfer relies on the **EU-US Data Privacy Framework** (adequacy decision of 10 July 2023) where the provider is certified, and otherwise on the **Standard Contractual Clauses** (Decision (EU) 2021/914), Module 2. Billing data Stripe, LLC processes in the USA relies on the Data Privacy Framework, under which it is certified. Customer content that a workspace's switches for services outside the EU send outside the EEA uses the mechanism listed for that choice in [Where processing happens](/en/subprocessors/#where-processing-happens) and the [DPA on transfers](/en/data-processing-agreement/#transfers). Copies of the clauses are available on request.
 
 **Two exceptions.** Push notifications through Apple (APNs) in the USA have no transfer mechanism, as Apple offers none; they carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never content. Web search queries go to Brave Software, Inc. in the USA under the SCC in Brave's addendum, which Brave says does not cover the queries; keep sensitive data out of searches.
 
@@ -182,3 +182,4 @@ CVR: DK45318362
 | Date | Section |
 |---|---|
 | 2026-12-07 | Full rewrite; restructured. |
+| 2026-12-09 | §8: services outside the EU are now three workspace switches. |

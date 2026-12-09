@@ -3,7 +3,7 @@ layout: legal
 title: Vilkår & Betingelser
 lang: da
 lang_equivalent: /en/terms
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Vilkår & Betingelser
@@ -121,7 +121,7 @@ LogicNodes anvender ikke Kundeindhold eller Output til at træne, finjustere, be
 
 ### 6.3 Hvor data behandles {#processing-modes}
 
-Under standardindstillingen, **standardbehandling**, er standard-AI-modellen Claude via Anthropics API, og websøgning, stemmefunktionerne og andre AI-udbydere uden for EU er også tilgængelige; Kunden er ansvarlig for at bruge dem og for, hvad der sendes gennem dem, og accepterer, at data kan blive behandlet i USA. En workspace-admin kan slå **EU-behandling** til, hvorunder kun AI-udbydere i EU bruges (som standard Claude via Google Cloud Vertex AI i EU), og websøgning og stemmefunktionerne er slået fra. Hvert valg, indstillingen og hvor data behandles, står under [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens). **Kunden skal holde særlige kategorier af oplysninger og oplysninger om strafbare forhold (GDPR artikel 9 og 10) i organisationer med EU-behandling og må ikke sende dem med e-mail via Logi AI** ([databehandleraftalen](/da/databehandleraftale/#sensitive-data)).
+Logi AI kører i EU: data opbevares der, og Claude i EU (via Google Cloud Vertex AI) er standard-AI'en for nye workspaces. Nogle tjenester kører uden for EU, og en workspace-admin bestemmer for hvert workspace, hvilke af dem der må bruges, under Workspace → AI → **Tjenester uden for EU**: **AI uden for EU** (Claude og Gemini global, OpenAI og xAI), **Transskription og oplæsning** (ElevenLabs, USA) og **Websøgning** (kun søgeordene går til Brave eller Google, USA). Hver kontakt er slået til, indtil en workspace-admin slår den fra. Mens en kontakt er slået til, er Kunden ansvarlig for at bruge dens tjenester og for, hvad der sendes gennem dem, og accepterer, at data kan blive behandlet i USA. Hvad hver kontakt tillader, og hvor data behandles, står under [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens). **Kunden skal holde særlige kategorier af oplysninger og oplysninger om strafbare forhold (GDPR artikel 9 og 10) i workspaces, hvor AI uden for EU og Transskription og oplæsning er slået fra, holde dem ude af websøgninger og må ikke sende dem med e-mail via Logi AI** ([databehandleraftalen](/da/databehandleraftale/#sensitive-data)).
 
 ### 6.4 Stemmeoptagelser og automatiserede afgørelser
 
@@ -166,7 +166,7 @@ Logi og agenter handler gennem integrationerne og forbindelserne i den organisat
 
 ### 8.3 Godkendelser
 
-Ændringer i selve Logi AI i samtalens egen organisation (f.eks. i indstillinger, agenter, apps og viden, herunder sletning og udgivelse) udføres uden at spørge, med adgangsniveauet hos den person, Logi eller agenten arbejder for (§8.2). Andre ændringer kan bede om godkendelse på et kort, før de udføres, medmindre en person med ret til at beslutte det har valgt ikke at blive spurgt: for samtalen (**"Spørg ikke igen i denne samtale"** på et kort eller **Godkend automatisk**) eller, på en agent, for valgte ændringer (**"Spørg ikke før ændringer"**) eller for alt, hvad den gør (**Godkend automatisk**). Kode, der køres fra et godkendt kort (et script eller et eget værktøj), kan også skrive gennem en integration på måder, kortet ikke nævnte; de skrivninger udføres og logges. Apps spørger aldrig (§8.4). Visse handlinger, f.eks. et login, indtastning af en hemmelighed, betalingskortoplysninger eller en DNS-post eller at slå EU-behandling fra (§6.3), venter altid på en person. Betalinger via Bank Connect følger den almindelige godkendelse (§9.3). Det, der udføres uden at spørge, binder Kunden, som om det var godkendt.
+Ændringer i selve Logi AI i samtalens egen organisation (f.eks. i indstillinger, agenter, apps og viden, herunder sletning og udgivelse) udføres uden at spørge, med adgangsniveauet hos den person, Logi eller agenten arbejder for (§8.2). Andre ændringer kan bede om godkendelse på et kort, før de udføres, medmindre en person med ret til at beslutte det har valgt ikke at blive spurgt: for samtalen (**"Spørg ikke igen i denne samtale"** på et kort eller **Godkend automatisk**) eller, på en agent, for valgte ændringer (**"Spørg ikke før ændringer"**) eller for alt, hvad den gør (**Godkend automatisk**). Kode, der køres fra et godkendt kort (et script eller et eget værktøj), kan også skrive gennem en integration på måder, kortet ikke nævnte; de skrivninger udføres og logges. Apps spørger aldrig (§8.4). Visse handlinger, f.eks. et login, indtastning af en hemmelighed, betalingskortoplysninger eller en DNS-post eller at slå AI uden for EU eller Transskription og oplæsning til (§6.3), venter altid på en person. Betalinger via Bank Connect følger den almindelige godkendelse (§9.3). Det, der udføres uden at spørge, binder Kunden, som om det var godkendt.
 
 Logi AI registrerer, hvem der godkendte hvad og hvornår, i samtalen og i revisionsloggen. Parterne anerkender disse registreringer som bevis for den givne instruks, medmindre det godtgøres, at de er forkerte.
 
@@ -289,6 +289,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 | Dato | Afsnit |
 |---|---|
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
+| 2026-12-09 | §6.3 og §8.3: tjenester uden for EU er nu tre kontakter i workspacet. |
 
 ---
 

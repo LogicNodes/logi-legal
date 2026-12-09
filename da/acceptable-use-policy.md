@@ -3,7 +3,7 @@ layout: legal
 title: Politik for Acceptabel Brug
 lang: da
 lang_equivalent: /en/acceptable-use-policy
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Politik for acceptabel brug
@@ -81,7 +81,7 @@ Anvender du platformen inden for disse områder, er du eneansvarlig for til enhv
 
 ## 7. Personoplysninger
 
-Du er dataansvarlig for de personoplysninger, du bringer ind i platformen, og LogicNodes er din databehandler ([databehandleraftalen B.4](/da/databehandleraftale/#roles)). Du må kun have særlige kategorier af personoplysninger eller oplysninger om strafbare forhold (GDPR artikel 9 og 10) i organisationer med EU-behandling og må ikke sende dem med e-mail via Logi AI ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens), [databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)).
+Du er dataansvarlig for de personoplysninger, du bringer ind i platformen, og LogicNodes er din databehandler ([databehandleraftalen B.4](/da/databehandleraftale/#roles)). Du må kun have særlige kategorier af personoplysninger eller oplysninger om strafbare forhold (GDPR artikel 9 og 10) i workspaces, hvor AI uden for EU og Transskription og oplæsning er slået fra, skal holde dem ude af websøgninger og må ikke sende dem med e-mail via Logi AI ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens), [databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)).
 
 ---
 

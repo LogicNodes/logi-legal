@@ -3,7 +3,7 @@ layout: legal
 title: Dataopbevaring og sletning
 lang: da
 lang_equivalent: /en/data-retention
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Dataopbevaring og sletning
@@ -87,7 +87,7 @@ En løst supportanmodning lukkes 14 dage efter den seneste besked, og så ophør
 |---|---|
 | Kortlivede tekniske registreringer | Udsendelser af app-notifikationer 24 timer; hvem der ser en samtale 1 dag; ubrugte billeder i Marketplace 30 dage. |
 | Indgående e-mail til kunders egne maildomæner, hos Mailgun | Op til **3 dage**. |
-| Kopier hos AI-udbydere og websøgning | AI-udbydere: se [Underdatabehandlere](/da/underbehandlere/). Søgeforespørgsler ved websøgning (Brave Software, Inc., USA, under standardbehandling): opbevares op til **90 dage** til fakturering, fejlfinding og forebyggelse af misbrug ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens)). |
+| Kopier hos AI-udbydere og websøgning | AI-udbydere: se [Underdatabehandlere](/da/underbehandlere/). Søgeord ved websøgning (Brave Software, Inc., USA, mens Websøgning er slået til): opbevares op til **90 dage** til fakturering, fejlfinding og forebyggelse af misbrug; hos Google (USA): Googles vilkår angiver ingen periode ([hvor behandlingen sker](/da/underbehandlere/#where-processing-happens)). |
 
 Logge står i [afsnit 6](#logs) og sikkerhedskopier i [afsnit 7](#backups).
 

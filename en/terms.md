@@ -3,7 +3,7 @@ layout: legal
 title: Terms & Conditions
 lang: en
 lang_equivalent: /da/vilkaar
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 ---
 
 # Terms & Conditions
@@ -121,7 +121,7 @@ LogicNodes will not use Customer Content or Outputs to train, fine-tune, benchma
 
 ### 6.3 Where Data Is Processed {#processing-modes}
 
-Under the default setting, **standard processing**, the default AI model is Claude through Anthropic's API, and web search, the voice features and other AI providers outside the EU are also available; the Customer is responsible for using them and for what it sends through them, and accepts that the data may be processed in the USA. A workspace admin can switch on **EU processing**, under which only EU AI providers are used (Claude through Google Cloud Vertex AI in the EU by default) and web search and the voice features are off. Each choice, the setting and where the data goes are set out under [Where processing happens](/en/subprocessors/#where-processing-happens). **The Customer must keep special category or criminal-offence data (GDPR Articles 9 and 10) in organizations under EU processing and must not send it by e-mail through Logi AI** ([DPA](/en/data-processing-agreement/#sensitive-data)).
+Logi AI runs in the EU: data is stored there, and Claude in the EU (through Google Cloud Vertex AI) is the default AI for new workspaces. Some services run outside the EU, and a workspace admin decides for each workspace which of them may be used, under Workspace → AI → **Services outside the EU**: **AI outside the EU** (Claude and Gemini global, OpenAI and xAI), **Transcription and reading aloud** (ElevenLabs, USA) and **Web search** (only the search words go to Brave or Google, USA). Each is on until a workspace admin turns it off. While one is on, the Customer is responsible for using its services and for what it sends through them, and accepts that the data may be processed in the USA. What each switch allows and where the data goes are set out under [Where processing happens](/en/subprocessors/#where-processing-happens). **The Customer must keep special category or criminal-offence data (GDPR Articles 9 and 10) in workspaces with AI outside the EU and Transcription and reading aloud switched off, keep it out of web searches, and must not send it by e-mail through Logi AI** ([DPA](/en/data-processing-agreement/#sensitive-data)).
 
 ### 6.4 Voice Recordings and Automated Decisions
 
@@ -166,7 +166,7 @@ Logi and agents act through the integrations and connections of the organization
 
 ### 8.3 Approvals
 
-Changes in Logi AI itself in the conversation's own organization (such as to settings, agents, apps and knowledge, including deleting and publishing) run without asking, at the access level of the person Logi or the agent works for (§8.2). Other changes may ask for approval on a card before they run, unless someone with the right to decide chose not to be asked: for the conversation (**"Don't ask again in this conversation"** on a card, or **Auto-approve**) or, on an agent, for chosen changes (**"Don't ask for changes"**) or for everything it does (**Auto-approve**). Code run from an approved card (a script or a custom tool) can also write through an integration in ways the card did not list; those writes run and are logged. Apps never ask (§8.4). Some acts, such as a sign-in, entering a secret, payment card details or a DNS record, or switching EU processing off (§6.3), always wait for a person. Payments through Bank Connect follow the standard approval (§9.3). What runs without asking binds the Customer as if it had been approved.
+Changes in Logi AI itself in the conversation's own organization (such as to settings, agents, apps and knowledge, including deleting and publishing) run without asking, at the access level of the person Logi or the agent works for (§8.2). Other changes may ask for approval on a card before they run, unless someone with the right to decide chose not to be asked: for the conversation (**"Don't ask again in this conversation"** on a card, or **Auto-approve**) or, on an agent, for chosen changes (**"Don't ask for changes"**) or for everything it does (**Auto-approve**). Code run from an approved card (a script or a custom tool) can also write through an integration in ways the card did not list; those writes run and are logged. Apps never ask (§8.4). Some acts, such as a sign-in, entering a secret, payment card details or a DNS record, or turning on AI outside the EU or Transcription and reading aloud (§6.3), always wait for a person. Payments through Bank Connect follow the standard approval (§9.3). What runs without asking binds the Customer as if it had been approved.
 
 Logi AI records who approved what, and when, in the conversation and the audit log. The parties accept these records as evidence of the instruction given, unless they are shown to be wrong.
 
@@ -289,6 +289,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 | Date | Section |
 |---|---|
 | 2026-12-07 | Full rewrite; restructured. |
+| 2026-12-09 | §6.3 and §8.3: services outside the EU are now three workspace switches. |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privatlivspolitik
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 lang: da
 lang_equivalent: /en/privacy-policy/
 ---
@@ -123,7 +123,7 @@ Hver handling er knyttet til en navngiven medarbejder, revisionslogges og vises 
 
 Vi opbevarer personoplysninger i EU og overfører dem ikke ud af EØS med henblik på opbevaring; hver udbyders placering står på [listen over underdatabehandlere](/da/underbehandlere/). Nogle udbydere er amerikanske eller amerikanskejede, så fjernadgang uden for EØS (f.eks. ved support) og amerikansk lovgivning kan indebære en overførsel, som dækkes af grundlagene nedenfor.
 
-Hvor en udbyder behandler oplysninger, vi er dataansvarlige for, uden for EØS, bygger overførslen på **EU-US Data Privacy Framework** (tilstrækkelighedsafgørelsen af 10. juli 2023), hvor udbyderen er certificeret, og ellers på **standardkontraktbestemmelserne** (afgørelse (EU) 2021/914), modul 2. Faktureringsoplysninger, som Stripe, LLC behandler i USA, bygger på Data Privacy Framework, som Stripe, LLC er certificeret under. Kundeindhold, som et valg fra Kunden under standardbehandling sender ud af EØS, overføres efter det grundlag, der står for valget i [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) og i [databehandleraftalen om overførsler](/da/databehandleraftale/#transfers). Kopi af bestemmelserne udleveres på anmodning.
+Hvor en udbyder behandler oplysninger, vi er dataansvarlige for, uden for EØS, bygger overførslen på **EU-US Data Privacy Framework** (tilstrækkelighedsafgørelsen af 10. juli 2023), hvor udbyderen er certificeret, og ellers på **standardkontraktbestemmelserne** (afgørelse (EU) 2021/914), modul 2. Faktureringsoplysninger, som Stripe, LLC behandler i USA, bygger på Data Privacy Framework, som Stripe, LLC er certificeret under. Kundeindhold, som et workspaces kontakter for tjenester uden for EU sender ud af EØS, overføres efter det grundlag, der står for valget i [Hvor behandlingen sker](/da/underbehandlere/#where-processing-happens) og i [databehandleraftalen om overførsler](/da/databehandleraftale/#transfers). Kopi af bestemmelserne udleveres på anmodning.
 
 **To undtagelser.** Push-notifikationer via Apple (APNs) i USA har intet overførselsgrundlag, da Apple ikke tilbyder et; de indeholder kun push-tokenet, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem, aldrig indhold. Søgeforespørgsler ved websøgning går til Brave Software, Inc. i USA under standardkontraktbestemmelserne i Braves tillæg, som efter Braves eget udsagn ikke dækker forespørgslerne; hold følsomme oplysninger ude af søgninger.
 
@@ -184,3 +184,4 @@ CVR: DK45318362
 | Dato | Afsnit |
 |---|---|
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
+| 2026-12-09 | §8: tjenester uden for EU er nu tre kontakter i workspacet. |

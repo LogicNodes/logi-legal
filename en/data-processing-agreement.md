@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Data Processing Agreement
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 lang: en
 lang_equivalent: /da/databehandleraftale/
 description: "Data Processing Agreement between LogicNodes ApS (processor) and the Customer (controller), built on the European Commission's standard contractual clauses under GDPR Art. 28(7) (Decision (EU) 2021/915). Accepted with the Terms & Conditions."
@@ -238,7 +238,7 @@ Terms defined in the GDPR (Regulation (EU) 2016/679) have the meaning given ther
 - **"Billing Contact"**: the workspace's billing contact e-mail address.
 - **"Services"**: Logi AI and its features.
 - **"Sub-processor"**: a third party engaged by LogicNodes to process personal data on behalf of the Customer.
-- **"Standard processing"** (the default) and **"EU processing"**: the two settings for where processing happens ([B.5](#processing-modes)).
+- **"Services outside the EU"**: the three workspace switches, **AI outside the EU**, **Transcription and reading aloud** and **Web search**, that decide which services outside the EU may be used ([B.5](#processing-modes)).
 
 ### B.4 Roles {#roles}
 
@@ -259,20 +259,20 @@ LogicNodes' contract is with the Customer only, and notices under this DPA go to
 
 Where the same data is also processed for the Customer, LogicNodes processes it as processor for the Customer's purposes, and is controller only for the purposes above. Audit-log extracts for the Customer's organizations ([Annex III](#annex-iii), section 9) are provided as processor.
 
-### B.5 Processing modes {#processing-modes}
+### B.5 Where processing happens {#processing-modes}
 
 Which feature is processed where is set out on the sub-processor list under [Where processing happens](/en/subprocessors/#where-processing-happens), which is part of this DPA. Where they differ, this DPA prevails. LogicNodes changes that section only under [B.12](#sub-processor-terms) and [B.22](#amendments).
 
-1. **Standard processing is the default.** The default AI model is Claude through Anthropic's API (USA). Web search (Brave, USA) and the voice features transcription, live dictation and read-aloud (ElevenLabs, USA, whose terms do not allow special category data) are on under standard processing; a Workspace Admin turns them off only by switching on EU processing. The Customer can choose AI providers outside the EU ([Annex IV](#annex-iv)). Under either setting, push notifications through Apple and Google (USA) carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never names, the organization's name, approval titles or content.
-2. **EU processing.** AI models run only on the EU routes in [Annex IV](#annex-iv), by default Claude through Google Cloud Vertex AI (EU), and Mistral AI (France)<!-- Azure OpenAI (EU), when in use: "; and OpenAI's GPT models through Azure OpenAI Service (EU region)" -->. A model call with no EU route is refused, never moved outside the EU. Web search and the voice features are off. The workspace's own AI accounts ([B.12](#sub-processor-terms)) are used only where set to an EU region (for a custom deployment, as the Customer declares).
-3. **The setting.** EU processing applies to an organization when it or its workspace is set to it. Only Workspace Admins change the setting, in the settings or by asking Logi. Switching EU processing off always waits for a person on a card, also when someone chose not to be asked ([Terms §8.3](/en/terms/#ai-outputs)), and the card and the settings warn that special category and criminal-offence data belong only under EU processing. Changes are audit-logged.
-4. **The choice is an instruction.** Under standard processing, each use of a sub-processor available only under standard processing is the Customer's documented instruction (Clauses 7.1 and 7.8(a)) to use it and to transfer personal data to it, for processing in the USA under the EU-US Data Privacy Framework or the SCCs ([B.13](#transfer-terms)). The Customer is responsible for not sending through them special category or criminal-offence data ([B.6](#sensitive-data)) or data the provider's terms do not allow, and for whether standard processing suits its data.
+1. **Logi AI runs in the EU.** Data is stored and hosted in the EU, and the default AI model for a new workspace is Claude through Google Cloud Vertex AI (EU). Whatever the switches say, push notifications through Apple and Google (USA) carry only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link, never names, the organization's name, approval titles or content.
+2. **Services outside the EU.** Three switches on each workspace, each on until a Workspace Admin turns it off, decide which sub-processors outside the EU in [Annex IV](#annex-iv) may be used: **AI outside the EU** (Claude global through Anthropic's API, Gemini global through Google Cloud, OpenAI and xAI; off: AI models run only on the EU routes in Annex IV, Claude and Gemini through Google Cloud Vertex AI (EU) and Mistral AI (France), and a model call with no EU route is refused, never moved outside the EU), **Transcription and reading aloud** (transcription, live dictation and read-aloud by ElevenLabs, USA, whose terms do not allow special category data; off: none of them) and **Web search** (only the search words an agent writes go to Brave or Google, USA; off: no web search). The switches do not apply to the workspace's own AI accounts or to outside AI assistants ([B.12](#sub-processor-terms)), which run where the Customer set them up.
+3. **The switches.** They apply to every organization in the workspace. Only Workspace Admins change them, in the settings or by asking Logi. Turning on AI outside the EU or Transcription and reading aloud always waits for a person on a card, also when someone chose not to be asked ([Terms §8.3](/en/terms/#ai-outputs)), and the card and the settings warn that special category and criminal-offence data must not be processed outside the EU. Changes are audit-logged.
+4. **The choice is an instruction.** While a switch is on, each use of a sub-processor it allows is the Customer's documented instruction (Clauses 7.1 and 7.8(a)) to use it and to transfer personal data to it, for processing in the USA under the EU-US Data Privacy Framework or the SCCs ([B.13](#transfer-terms)). The Customer is responsible for not sending through them special category or criminal-offence data ([B.6](#sensitive-data)) or data the provider's terms do not allow, and for whether services outside the EU suit its data.
 
 ### B.6 Sensitive data and the Customer's responsibility (Clause 7.5) {#sensitive-data}
 
-**Sensitive data only under EU processing.** The Customer may process special category data (Article 9 GDPR) and criminal-offence data (Article 10 GDPR) in organizations under EU processing, with the restrictions and safeguards in [Annex II](#annex-ii).
+**Sensitive data only with AI outside the EU and Transcription and reading aloud off.** The Customer may process special category data (Article 9 GDPR) and criminal-offence data (Article 10 GDPR) in workspaces where both switches are off, with the restrictions and safeguards in [Annex II](#annex-ii).
 
-**Not through standard-only features, and not by e-mail.** The Customer must not send such data through providers or features available only under standard processing ([B.5](#processing-modes)), including web search and the voice features, or by e-mail through Logi AI. People using web search keep sensitive data out of search queries. This is the Customer's responsibility: LogicNodes does not inspect content, so the platform does not check it.
+**Not through services outside the EU, and not by e-mail.** The Customer must not send such data through providers or features outside the EU ([B.5](#processing-modes)), including web search and the voice features, or by e-mail through Logi AI. People using web search keep sensitive data out of search queries. This is the Customer's responsibility: LogicNodes does not inspect content, so the platform does not check it.
 
 **The Customer's legal basis.** The Customer, as controller, is solely responsible for a valid legal basis under the GDPR and national law (in Denmark the Danish Data Protection Act) for all personal data put into the Services, including a condition in Article 9(2) and compliance with Article 10, and for compliance with Article 22 GDPR where its use involves automated decision-making; LogicNodes does not implement Article 22 safeguards on the Customer's behalf.
 
@@ -355,7 +355,7 @@ Only the services in [Annex IV](#annex-iv) are LogicNodes' sub-processors. Servi
 
 **Between the parties.** Both parties are established in the EEA, so no transfer mechanism is needed between them.
 
-**Which data leaves the EEA.** Under standard processing, personal data leaves the EEA when it is sent, on the Customer's instruction, to providers available only under standard processing ([B.5](#processing-modes)). For sub-processors that are US-owned or give support from the USA, remote access from outside the EEA and US law can mean a transfer; the mechanism in [Annex IV](#annex-iv) covers it.
+**Which data leaves the EEA.** Personal data leaves the EEA when it is sent, on the Customer's instruction, to the services outside the EU that the workspace's switches allow ([B.5](#processing-modes)). For sub-processors that are US-owned or give support from the USA, remote access from outside the EEA and US law can mean a transfer; the mechanism in [Annex IV](#annex-iv) covers it.
 
 **Transfer mechanisms.** LogicNodes transfers personal data outside the EEA only to sub-processors in [Annex IV](#annex-iv) and, except as below, only under Chapter V GDPR:
 
@@ -524,16 +524,16 @@ LogicNodes may update Part B and the Annexes, including the Data Retention secti
 
 **Sensitive data processed (if applicable) and applied restrictions or safeguards**
 
-The Customer may put special category and criminal-offence data (Articles 9 and 10 GDPR) into organizations under EU processing ([B.6](#sensitive-data)). Restrictions and safeguards:
+The Customer may put special category and criminal-offence data (Articles 9 and 10 GDPR) into workspaces with AI outside the EU and Transcription and reading aloud switched off ([B.6](#sensitive-data)). Restrictions and safeguards:
 
-- **EU processing:** AI models run only on EU routes ([B.5](#processing-modes)). Such data must not be sent through providers or features available only under standard processing, or by e-mail through Logi AI.
+- **No processing outside the EU:** in those workspaces AI models run only on EU routes and there is no transcription or reading aloud ([B.5](#processing-modes)). Such data must not be sent through services outside the EU, web search included, or by e-mail through Logi AI.
 - **Staff access:** only through Support Visits for the permitted purposes, each recorded; the Customer can switch support access off ([B.11](#staff-access)).
 - **Security:** the measures in [Annex III](#annex-iii), including encryption and isolation of organizations.
 - **No training:** LogicNodes does not use customer data to train AI models.
 
 **Nature of the processing**
 
-Hosting and storage; sign-in; running Logi, agents, apps and triggers, including sending content to the AI model provider used; transcription, read-aloud and web search (standard processing only); agents' e-mail and webhooks; fetching data from and acting in services and websites the Customer connects, including Bank Connect; access by outside AI assistants the Customer connects; connecting to the Customer's own databases and networks; memory and knowledge; sending Package Issues to creators; support, backups, security and deletion.
+Hosting and storage; sign-in; running Logi, agents, apps and triggers, including sending content to the AI model provider used; transcription, read-aloud and web search (while their switch is on); agents' e-mail and webhooks; fetching data from and acting in services and websites the Customer connects, including Bank Connect; access by outside AI assistants the Customer connects; connecting to the Customer's own databases and networks; memory and knowledge; sending Package Issues to creators; support, backups, security and deletion.
 
 **Purpose(s) for which the personal data is processed on behalf of the controller**
 
@@ -632,7 +632,7 @@ LogicNodes assists without undue delay and answers requests within 5 business da
 
 The Customer authorises the following sub-processors (Clause 7.7(a), Option 2). The live [sub-processor list](/en/subprocessors/) gives each one's personal data and contact details, and [where each feature is processed](/en/subprocessors/#where-processing-happens); this Annex, as updated under Clause 7.7 and [B.12](#sub-processor-terms), prevails. Transfer mechanisms ([B.13](#transfer-terms)): "SCC" is Decision (EU) 2021/914, Module 3; "DPF" is the EU-US Data Privacy Framework.
 
-**Used under either setting**
+**Always used**
 
 | Sub-processor | Purpose | Location | Transfer |
 |---|---|---|---|
@@ -640,25 +640,22 @@ The Customer authorises the following sub-processors (Clause 7.7(a), Option 2). 
 | Vercel Inc. | Web hosting and analytics | Frankfurt, Germany, and global edge; US-owned | DPF |
 | Hetzner Online GmbH | Servers and backups | Germany and Finland | None (EU) |
 | Mailgun Technologies, Inc. (Sinch AB) | Sending and receiving e-mail | EU (Belgium); support from the USA | DPF |
-| Google Cloud EMEA Limited (Vertex AI) | AI models (Claude, run by Google; Anthropic receives no data) | EU | None (EEA party); Google's onward transfers under DPF |
+| Google Cloud EMEA Limited (Vertex AI) | AI models in the EU (Claude and Gemini, run by Google; for Claude, Anthropic receives no data) | EU | None (EEA party); Google's onward transfers under DPF |
 | Mistral AI SAS | AI models (Mistral) | France | None (EU) |
 | Apple Inc. | Push notifications (only the push token, a fixed text and random identifiers of the item and its organization that only Logi AI can link) | USA | None (Apple offers none) |
 | Google LLC (Firebase Cloud Messaging) | Push notifications (as for Apple) | USA | DPF |
 
-<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
-| Microsoft Ireland Operations Limited (Azure OpenAI Service) | AI models (OpenAI) | EU | None in normal use; remote access under DPF |
--->
-
-**Available only under standard processing**
+**Used only while its switch is on (Services outside the EU)**
 
 | Sub-processor | Purpose | Location | Transfer |
 |---|---|---|---|
-| Anthropic Ireland, Limited (recipient Anthropic, PBC) | AI models (Claude) | USA (global routing) | None (EEA party); Anthropic's onward transfer under SCC |
-| OpenAI Ireland Ltd (recipient OpenAI OpCo, LLC) | AI models | USA | None (EEA party); onward transfer under SCC |
-| Google Cloud EMEA Limited (Gemini API; recipient Google LLC) | AI models (Gemini) | USA and other countries | DPF |
-| SpaceX Super Intelligence LLC (xAI) | AI models (Grok), zero data retention | USA (no processing-region guarantee) | SCC |
-| Brave Software, Inc. | Web search (queries the AI writes from conversations, kept up to 90 days) | USA | SCC, which Brave says does not cover search queries |
-| Eleven Labs Inc. | Transcription, dictation and read-aloud | USA | DPF |
+| Anthropic Ireland, Limited (recipient Anthropic, PBC) | AI models (Claude global; AI outside the EU) | USA (global routing) | None (EEA party); Anthropic's onward transfer under SCC |
+| OpenAI Ireland Ltd (recipient OpenAI OpCo, LLC) | AI models (OpenAI; AI outside the EU) | USA | None (EEA party); onward transfer under SCC |
+| Google Cloud EMEA Limited (Vertex AI, global endpoint; recipient Google LLC) | AI models (Gemini global; AI outside the EU) | USA and other countries | DPF |
+| SpaceX Super Intelligence LLC (xAI) | AI models (Grok; AI outside the EU), zero data retention | USA (no processing-region guarantee) | SCC |
+| Brave Software, Inc. | Web search (only the search words the AI writes from conversations, kept up to 90 days) | USA | SCC, which Brave says does not cover search queries |
+| Google Cloud EMEA Limited (Custom Search JSON API; recipient Google LLC) | Web search (only the search words the AI writes from conversations) | USA | DPF |
+| Eleven Labs Inc. | Transcription, dictation and read-aloud (Transcription and reading aloud) | USA | DPF |
 
 Only the services listed here are LogicNodes' sub-processors ([B.12](#sub-processor-terms)).
 
@@ -669,6 +666,7 @@ Only the services listed here are LogicNodes' sub-processors ([B.12](#sub-proces
 | Date | Section |
 |---|---|
 | 2026-12-07 | Full rewrite; restructured. |
+| 2026-12-09 | B.3, B.5, B.6, B.13, Annex II and Annex IV: the single EU setting replaced by the three switches under Services outside the EU; Gemini in the EU and global on Google Cloud Vertex AI; Google (web search) added. |
 
 ---
 

@@ -3,7 +3,7 @@ layout: legal
 title: Underdatabehandlere
 lang: da
 lang_equivalent: /en/subprocessors
-last_updated: 2026-12-07
+last_updated: 2026-12-09
 description: "Komplet liste over tredjepartsunderdatabehandlere, som LogicNodes ApS anvender til at levere Logi AI. GDPR-notifikationsside."
 ---
 
@@ -21,20 +21,21 @@ Kun de tjenester, der står her, er LogicNodes' underdatabehandlere. Tjenester, 
 
 ## Hvor behandlingen sker {#where-processing-happens}
 
-**Som standard (standardbehandling) går samtaleindhold til Claude via Anthropics API (anden tabel), og Logi AI's data opbevares i EU**, hos underdatabehandlerne i den første tabel. Nogle af dem er amerikanskejede eller yder support fra USA; hver række nævner sit overførselsgrundlag. Push-beskeder til telefonappen går gennem Apple og Google i USA under begge indstillinger og indeholder kun et push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem.
+**Logi AI kører i EU.** Data opbevares i EU, og Claude i EU (via Google Cloud Vertex AI) er standard-AI'en for nye workspaces, hos underdatabehandlerne i den første tabel. Nogle af dem er amerikanskejede eller yder support fra USA; hver række nævner sit overførselsgrundlag. Push-beskeder til telefonappen går gennem Apple og Google i USA, uanset hvordan kontakterne nedenfor står, og indeholder kun et push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem.
 
-**Standardbehandling bruger også tjenesterne i den anden tabel:** websøgning (Brave) og stemmefunktionerne (ElevenLabs), som er slået til og kun er slået fra under EU-behandling, Claude via Anthropics API som standard-AI-model og enhver anden AI-udbyder uden for EU, som Kunden vælger (OpenAI, Gemini API, xAI). Brugen af dem er Kundens dokumenterede instruks om at bruge disse underdatabehandlere og om at overføre data til dem, hvor de kan blive behandlet i USA efter EU-US Data Privacy Framework eller SCC. Kunden må ikke sende data, som den valgte udbyders vilkår ikke tillader ([databehandleraftalen B.5](/da/databehandleraftale/#processing-modes)).
+**Tjenester uden for EU.** Tjenesterne i den anden tabel kører uden for EU. En workspace-admin bestemmer for hvert workspace, hvilke af dem der må bruges, under Workspace → AI → **Tjenester uden for EU** i platformen eller ved at bede Logi om det. Hver kontakt er slået til, indtil en workspace-admin slår den fra, og gælder for alle organisationer i workspacet:
 
-**EU-behandling.** En workspace-admin kan slå **EU-behandling** til for workspacet eller for én organisation i platformens indstillinger eller ved at bede Logi om det. Den gælder for en organisation, når enten workspacet eller organisationen selv er sat til det, så et workspace med standardbehandling kan holde enkelte organisationer på EU-behandling, men aldrig omvendt. Under EU-behandling:
+- **AI uden for EU**: Claude global (Anthropics API), Gemini global (Google Cloud), OpenAI og xAI behandler samtaler uden for EU. Fra: kun AI i EU kan vælges (Claude og Gemini i EU via Google Cloud Vertex AI samt Mistral), et valg uden for EU skifter til sin EU-udgave, og et modelkald uden en EU-rute afvises og flyttes aldrig ud af EU.
+- **Transskription og oplæsning**: det, der siges i mikrofonen, og tekst, der læses højt, behandles af ElevenLabs i USA. Fra: ingen diktering, ingen transskription af optagelser og ingen oplæsning.
+- **Websøgning**: når en agent søger på internettet, sendes kun dens søgeord til Brave eller Google i USA, intet andet fra samtalerne. Fra: agenter kan ikke søge på nettet.
 
-- bruges kun AI-udbyderne i EU i den første tabel: Claude via Google Cloud Vertex AI (standard) og Mistral via Mistral AI<!-- Azure OpenAI (EU), når i brug: "; og OpenAI's GPT-modeller via Azure OpenAI Service (EU-region)" -->; et modelkald uden EU-rute afvises, det flyttes aldrig uden for EU, og en samtale, der læser indhold fra en organisation under EU-behandling, kører på en EU-rute;
-- bruges workspacets egne AI-konti ([databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms)) kun, hvor de er sat til en EU-region;
-- afvises eksterne AI-assistenter (f.eks. Claude.ai eller ChatGPT);
-- er websøgning og stemmefunktionerne slået fra.
+Mens en kontakt er slået til, er hver brug af dens tjenester Kundens dokumenterede instruks om at bruge disse underdatabehandlere og om at overføre data til dem, hvor de kan blive behandlet i USA efter EU-US Data Privacy Framework eller SCC. Kunden må ikke sende data, som den valgte udbyders vilkår ikke tillader ([databehandleraftalen B.5](/da/databehandleraftale/#processing-modes)). Er alle tre slået fra, bruges ingen af tjenesterne i den anden tabel.
 
-**Særlige kategorier af personoplysninger og oplysninger om strafbare forhold (GDPR art. 9 og 10) hører kun hjemme i organisationer med EU-behandling** ([databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)). Send dem aldrig gennem tjenesterne i den anden tabel eller med e-mail gennem Logi AI (Mailgun yder support fra USA). **ElevenLabs' vilkår tillader ikke sådanne data.** Hold følsomme oplysninger ude af søgeforespørgsler. LogicNodes kontrollerer ikke indholdet, så det er Kundens ansvar at overholde reglerne.
+Kontakterne begrænser ikke workspacets egne AI-konti ([databehandleraftalen B.12](/da/databehandleraftale/#sub-processor-terms)) eller eksterne AI-assistenter (f.eks. Claude.ai eller ChatGPT), som Kundens personer forbinder: de kører der, hvor Kunden har sat dem op, og mens AI uden for EU er slået fra, advarer Logi AI, når en sådan forbindes. En samtale følger kontakterne i sit eget workspace, også når den læser indhold fra et andet workspace.
 
-### Bruges under begge indstillinger (EU/EØS, undtagen push-beskeder) {#eu-processing}
+**Særlige kategorier af personoplysninger og oplysninger om strafbare forhold (GDPR art. 9 og 10) hører kun hjemme i workspaces, hvor AI uden for EU og Transskription og oplæsning er slået fra** ([databehandleraftalen B.6](/da/databehandleraftale/#sensitive-data)). Send dem aldrig gennem tjenesterne i den anden tabel eller med e-mail gennem Logi AI (Mailgun yder support fra USA). **ElevenLabs' vilkår tillader ikke sådanne data.** Hold følsomme oplysninger ude af søgeforespørgsler. LogicNodes kontrollerer ikke indholdet, så det er Kundens ansvar at overholde reglerne.
+
+### Bruges altid (EU/EØS, undtagen push-beskeder) {#eu-processing}
 
 | Underdatabehandler (enhed) | Formål | Personoplysninger | Placering | Overførselsgrundlag |
 |---|---|---|---|---|
@@ -42,31 +43,28 @@ Kun de tjenester, der står her, er LogicNodes' underdatabehandlere. Tjenester, 
 | [**Vercel Inc.**](https://vercel.com/legal/dpa) | Hosting af webappen og webanalyse | IP-adresse, forespørgselsdata, sidevisninger | EU (Frankfurt, Tyskland); globalt edge-netværk | EU-US Data Privacy Framework |
 | [**Hetzner Online GmbH**](https://www.hetzner.com/AV/DPA_en.pdf) | Servere og sikkerhedskopier | Alle personoplysninger på platformen | Nürnberg, Tyskland; Helsinki, Finland | EU-enhed, ingen overførsel |
 | [**Mailgun Technologies, Inc.**](https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/data-protection-agreement/) (del af Sinch AB) | Afsendelse og modtagelse af e-mail | E-mailadresser, navne, beskedindhold og vedhæftede filer; e-mail til kunders egne domæner opbevares i op til 3 dage | EU (Belgien); support fra USA | EU-US Data Privacy Framework |
-| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI-modeller (Claude) | Samtaleindhold | EU-multiregion | Ingen overførsel; efter Googles vilkår modtager Anthropic ikke data; en eventuel videreoverførsel er Googles (Google LLC er DPF-certificeret) |
+| [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI) | AI-modeller i EU (Claude og Gemini) | Samtaleindhold | EU-multiregion | Ingen overførsel; for Claude modtager Anthropic efter Googles vilkår ikke data; en eventuel videreoverførsel er Googles (Google LLC er DPF-certificeret) |
 | [**Mistral AI SAS**](https://mistral.ai/terms/#privacy-policy) | AI-modeller (Mistral) | Samtaleindhold | Frankrig | EU-enhed, ingen overførsel |
 | [**Apple Inc.**](https://developer.apple.com/support/terms/) (Apple Push Notification service) | Push-beskeder (iPhone-appen) | Kun push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem; en ikke-leveret besked opbevares højst 24 timer | USA | Intet: ikke DPF-certificeret, og der tilbydes ikke SCC for denne tjeneste |
 | [**Google LLC**](https://firebase.google.com/terms/data-processing-terms) (Firebase Cloud Messaging) | Push-beskeder (Android-appen) | Kun push-token, en fast tekst og tilfældige id'er for elementet og dets organisation, som kun Logi AI kan koble til dem | USA | EU-US Data Privacy Framework |
-
-<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
-| [**Microsoft Ireland Operations Limited**](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) (Azure OpenAI Service, EU-region) | AI-modeller (OpenAIs modeller) via en EU-rute | Samtaleindhold (prompter og svar) | EU-region | Microsofts databeskyttelsesvilkår; ingen ved normal brug (EU-region); ved fjernadgang EU-US Data Privacy Framework (Microsoft Corporation er certificeret) |
--->
 
 Logi AI's lagrede data og hosting bliver i EU, uanset hvad der vælges, i én produktionsdatabase i Frankfurt. Opbevaring af sikkerhedskopier fremgår af siden om [dataopbevaring](/da/data-retention/#backups).
 
 Medarbejderne bruger kun Claude Code via Anthropic til arbejde på platformen, aldrig med kundedata eller produktionslogge, så Anthropic er ikke underdatabehandler for det. Support, der kræver kundedata, bruger Claude Code via Google Cloud Vertex AI i EU ([databehandleraftalen B.11](/da/databehandleraftale/#staff-access)).
 
-### Kun tilgængelige under standardbehandling {#global-processing}
+### Bruges kun, mens kontakten er slået til (Tjenester uden for EU) {#global-processing}
 
 Aldrig til art. 9- eller art. 10-oplysninger. Hvor aftalen er med en udbyders enhed i Irland, foretager den enhed videreoverførslen efter det viste grundlag.
 
 | Formål | Personoplysninger | Underdatabehandler (enhed) | Placering | Overførselsgrundlag |
 |---|---|---|---|---|
-| AI-modeller (Claude, Anthropics API) | Samtaleindhold | [**Anthropic Ireland, Limited**](https://www.anthropic.com/legal/data-processing-addendum), med Anthropic, PBC (USA) som modtager | USA / globalt | SCC. Ikke DPF-certificeret. |
-| AI-modeller (OpenAI) | Samtaleindhold | [**OpenAI Ireland Ltd**](https://openai.com/policies/data-processing-addendum/), med OpenAI OpCo, LLC (USA) som modtager | USA | SCC (EU 2021/914). Ikke DPF-certificeret. |
-| AI-modeller (Gemini API) | Samtaleindhold | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Gemini API), med Google LLC (USA) som modtager | USA og andre lande, hvor Google har faciliteter | EU-US Data Privacy Framework |
-| AI-modeller (xAIs Grok) | Samtaleindhold | [**SpaceX Super Intelligence LLC**](https://x.ai/legal/data-processing-addendum) (xAI; tidligere X.AI LLC) | USA (ingen garanti for region) | SCC (EU 2021/914), modul 3. Ikke DPF-certificeret. |
-| Websøgning | Søgeforespørgsler, som kan indeholde personoplysninger | [**Brave Software, Inc.**](https://trust.brave.app/resources) | USA | SCC (EU 2021/914), som efter Braves oplysninger ikke omfatter søgeforespørgsler. Ikke DPF-certificeret. |
-| Stemme: transskription, diktering og oplæsning | Lyd (optagelser og livediktering), transskriptioner, beskedtekst | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | EU-US Data Privacy Framework |
+| AI-modeller (Claude global, Anthropics API); kontakt: AI uden for EU | Samtaleindhold | [**Anthropic Ireland, Limited**](https://www.anthropic.com/legal/data-processing-addendum), med Anthropic, PBC (USA) som modtager | USA / globalt | SCC. Ikke DPF-certificeret. |
+| AI-modeller (OpenAI); kontakt: AI uden for EU | Samtaleindhold | [**OpenAI Ireland Ltd**](https://openai.com/policies/data-processing-addendum/), med OpenAI OpCo, LLC (USA) som modtager | USA | SCC (EU 2021/914). Ikke DPF-certificeret. |
+| AI-modeller (Gemini global, Google Cloud); kontakt: AI uden for EU | Samtaleindhold | [**Google Cloud EMEA Limited**](https://cloud.google.com/privacy) (Vertex AI, globalt endpoint), med Google LLC (USA) som modtager | USA og andre lande, hvor Google har faciliteter | EU-US Data Privacy Framework |
+| AI-modeller (xAIs Grok); kontakt: AI uden for EU | Samtaleindhold | [**SpaceX Super Intelligence LLC**](https://x.ai/legal/data-processing-addendum) (xAI; tidligere X.AI LLC) | USA (ingen garanti for region) | SCC (EU 2021/914), modul 3. Ikke DPF-certificeret. |
+| Websøgning (Brave); kontakt: Websøgning | Kun søgeord, som kan indeholde personoplysninger; intet andet fra samtaler | [**Brave Software, Inc.**](https://trust.brave.app/resources) | USA | SCC (EU 2021/914), som efter Braves oplysninger ikke omfatter søgeforespørgsler. Ikke DPF-certificeret. |
+| Websøgning (Google); kontakt: Websøgning | Kun søgeord, som kan indeholde personoplysninger; intet andet fra samtaler | [**Google Cloud EMEA Limited**](https://developers.google.com/custom-search/terms) (Programmable Search Engine, Custom Search JSON API), med Google LLC (USA) som modtager | USA | EU-US Data Privacy Framework |
+| Stemme: transskription, diktering og oplæsning; kontakt: Transskription og oplæsning | Lyd (optagelser og livediktering), transskriptioner, beskedtekst | [**Eleven Labs Inc.**](https://compliance.elevenlabs.io/) | USA | EU-US Data Privacy Framework |
 
 ---
 
@@ -78,16 +76,14 @@ LogicNodes bruger ikke Kundeindhold til at træne AI-modeller. Den enkelte udbyd
 |---|---|---|
 | OpenAI | Bruges ikke til træning | Nul-datalagring |
 | Anthropic (API) | Bruges ikke til træning | Slettes inden for 30 dage |
-| Google (Gemini API) | Bruges ikke til at forbedre Googles produkter (betalt plan) | Opbevares i op til 55 dage til misbrugsovervågning |
-| Google Cloud (Vertex AI, Claude) | Bruges ikke til træning | Logning af forespørgsler og svar slået fra; prompt-cache i EU, højst én time |
+| Google Cloud (Vertex AI, Gemini global) | Bruges ikke til træning | Logning af forespørgsler og svar slået fra; caches i op til 24 timer, i en hvilken som helst region; prompts, som Googles misbrugskontrol markerer, opbevares i op til 90 dage |
+| Google Cloud (Vertex AI, Claude i EU) | Bruges ikke til træning | Logning af forespørgsler og svar slået fra; prompt-cache i EU, højst én time |
+| Google Cloud (Vertex AI, Gemini i EU) | Bruges ikke til træning | Logning af forespørgsler og svar slået fra; caches i EU i op til 24 timer; prompts, som Googles misbrugskontrol markerer, opbevares i EU i op til 90 dage |
 | Brave (websøgning) | Bruges kun til fakturering, fejlfinding og forebyggelse af misbrug | Forespørgsler opbevares i op til 90 dage |
+| Google (websøgning) | Google må bruge søgeord efter sin egen privatlivspolitik | Googles vilkår angiver ingen periode |
 | xAI | Bruges ikke til træning | Nul-datalagring: slettes inden for en time |
 | Mistral AI | Bruges ikke til træning (fravalg sat) | Opbevares i 30 dage til misbrugsovervågning |
 | ElevenLabs | Bruges ikke til at forbedre ElevenLabs' tjenester (fravalg sat) | Nul-datalagring ikke valgt |
-
-<!-- Azure OpenAI (EU): move this row back into the table above when it is in use.
-| Microsoft (Azure OpenAI, EU) | Bruges ikke til træning (Microsofts produktvilkår) | Misbrugsovervågning som beskrevet i Microsofts vilkår |
--->
 
 ---
 
@@ -119,6 +115,7 @@ Mindst **14 dage før** en underdatabehandler tilføjes eller ændres væsentlig
 | Dato | Ændring |
 |---|---|
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
+| 2026-12-09 | Den ene EU-indstilling erstattet af tre kontakter i workspacet under Tjenester uden for EU (AI uden for EU, Transskription og oplæsning, Websøgning); Claude i EU er standard for nye workspaces; Gemini i EU tilføjet via Google Cloud Vertex AI; Gemini global flyttet fra Gemini API til Google Cloud Vertex AI; Google (websøgning) tilføjet. |
 
 ---
 
