@@ -3,7 +3,7 @@ layout: legal
 title: Terms & Conditions
 lang: en
 lang_equivalent: /da/vilkaar
-last_updated: 2026-12-09
+last_updated: 2026-12-12
 ---
 
 # Terms & Conditions
@@ -81,7 +81,7 @@ You confirm that no organization in your workspace is one of them, and you will 
 - **Plans.** Logi AI offers a Free plan and paid plans, and LogicNodes may agree a plan individually. A plan includes seats, organization slots and a monthly amount of credits. Paid plans are billed monthly, by the subscription's own month. An upgrade applies at once, with the prorated difference charged then; a downgrade applies at the end of the billing period. Prices are shown at checkout and in the billing settings.
 - **Credits.** Metered use (AI models, transcription, read-aloud and web search) is counted in credits and deducted from the plan's included credits, which restart each billing period.
 - **Overage.** On a paid plan that sells extra credits, use beyond the included credits is billed at the plan's extra credit rate on the next invoice, up to the **workspace credit limit** if a workspace admin set one. The Free plan, and agreed plans without an extra credit rate, stop at the included credits. A workspace admin may also cap each organization's use per billing period.
-- **Seats and organization slots.** People and organizations beyond the plan are added as extra seats and slots, prorated, and given back, prorated, when they go. On a plan priced per client organization, an extra slot is charged for a full month when added, and nothing is given back when it goes. Pending invitations hold seats; a dormant organization holds no slot.
+- **Seats and organization slots.** People and organizations beyond the plan are added as extra seats and slots, prorated, and given back, prorated, when they go. On a plan priced per client organization, each client organization is paid for every month it is on, for the whole month: one turned on during a month is charged for that whole month at once, and nothing is given back when it is turned off or archived. A scheduled client organization is on only in the months chosen for it and costs nothing in the others. Pending invitations hold seats; an archived organization holds no slot and costs nothing.
 - **Own AI accounts.** A workspace admin may connect the workspace's own AI accounts. Use through them counts at one third of the credits the same use costs on LogicNodes' AI accounts, is not stopped by credit limits, and is charged by the provider under the Customer's own agreement with it.
 - **Support visits.** LogicNodes bears the cost of AI used during support visits, except a visit that staff make as one of the Customer's people and mark as counting toward its credits, as shown in Settings → Support.
 
@@ -89,7 +89,7 @@ You confirm that no organization in your workspace is one of them, and you will 
 
 Payments are processed by **Stripe**. By giving payment details, you authorise LogicNodes to charge your payment method monthly, including for overage and extra seats and slots. Charges are non-refundable unless the law requires otherwise.
 
-If a payment fails, the workspace keeps running while Stripe retries, but nothing can be added (people, organizations, seats or slots) and the plan cannot be changed until it is paid. If Stripe stops retrying, the subscription ends and the workspace moves to the Free plan. Organizations beyond what the Free plan holds become **dormant**: everything in them is kept but nothing runs until a workspace admin turns them on again within the plan. Amounts owed remain payable. Persistent non-payment may also lead to suspension or termination (§11.1).
+If a payment fails, the workspace keeps running while Stripe retries, but nothing can be added (people, organizations, seats or slots) and the plan cannot be changed until it is paid. If Stripe stops retrying, the subscription ends and the workspace moves to the Free plan. Organizations beyond what the Free plan holds are **archived**: everything in them is kept, but nobody can open them and nothing runs in them until a workspace admin reactivates them, which needs a plan with room for them. Amounts owed remain payable. Persistent non-payment may also lead to suspension or termination (§11.1).
 
 ### 4.3 Changes to Pricing
 
@@ -290,6 +290,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 |---|---|
 | 2026-12-07 | Full rewrite; restructured. |
 | 2026-12-09 | §6.3 and §8.3: services outside the EU are now three workspace switches. |
+| 2026-12-12 | §4.1 and §4.2: a client organization is paid for each month it is on; scheduled client organizations; dormant organizations are now archived. |
 
 ---
 

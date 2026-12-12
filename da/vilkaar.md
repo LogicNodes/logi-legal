@@ -3,7 +3,7 @@ layout: legal
 title: Vilkår & Betingelser
 lang: da
 lang_equivalent: /en/terms
-last_updated: 2026-12-09
+last_updated: 2026-12-12
 ---
 
 # Vilkår & Betingelser
@@ -81,7 +81,7 @@ Du bekræfter, at ingen organisation i dit workspace er blandt dem, og du giver 
 - **Planer.** Logi AI tilbyder en gratis plan (Free) og betalte planer, og LogicNodes kan aftale en plan individuelt. En plan omfatter pladser, organisationspladser og et månedligt antal credits. Betalte planer faktureres månedligt efter abonnementets egen måned. En opgradering gælder straks, og den forholdsmæssige forskel opkræves med det samme; en nedgradering gælder fra udgangen af faktureringsperioden. Priserne fremgår ved checkout og i faktureringsindstillingerne.
 - **Credits.** Forbrug (AI-modeller, transskription, oplæsning og websøgning) opgøres i credits og trækkes fra planens inkluderede credits, som nulstilles ved hver faktureringsperiode.
 - **Overforbrug.** På en betalt plan, der sælger ekstra credits, faktureres forbrug ud over de inkluderede credits til planens pris for ekstra credits på næste faktura, op til **workspacets kreditgrænse**, hvis en workspace-admin har sat en. Free-planen og aftalte planer uden en pris for ekstra credits stopper ved de inkluderede credits. En workspace-admin kan også begrænse hver organisations forbrug pr. faktureringsperiode.
-- **Pladser og organisationspladser.** Personer og organisationer ud over planen tilføjes som ekstra pladser og organisationspladser, forholdsmæssigt, og gives tilbage, forholdsmæssigt, når de fjernes. På en plan med pris pr. klientorganisation opkræves en ekstra organisationsplads for en hel måned, når den tilføjes, og intet gives tilbage, når den fjernes. Afventende invitationer optager pladser; en organisation i dvale optager ingen organisationsplads.
+- **Pladser og organisationspladser.** Personer og organisationer ud over planen tilføjes som ekstra pladser og organisationspladser, forholdsmæssigt, og gives tilbage, forholdsmæssigt, når de fjernes. På en plan med pris pr. klientorganisation betales hver klientorganisation for hver måned, den er slået til, for hele måneden: en, der slås til i løbet af en måned, opkræves for hele den måned med det samme, og intet gives tilbage, når den slås fra eller arkiveres. En planlagt klientorganisation er kun slået til i de måneder, der er valgt for den, og koster intet i de andre. Afventende invitationer optager pladser; en arkiveret organisation optager ingen organisationsplads og koster intet.
 - **Egne AI-konti.** En workspace-admin kan forbinde workspacets egne AI-konti. Forbrug gennem dem tæller med en tredjedel af de credits, samme forbrug koster på LogicNodes' AI-konti, stoppes ikke af kreditgrænser og faktureres af udbyderen efter Kundens egen aftale med den.
 - **Supportbesøg.** LogicNodes betaler for AI, der bruges under supportbesøg, undtagen et besøg, som medarbejdere foretager som en af Kundens personer og markerer som talt med i Kundens credits, som vist under Indstillinger → Support.
 
@@ -89,7 +89,7 @@ Du bekræfter, at ingen organisation i dit workspace er blandt dem, og du giver 
 
 Betalinger behandles af **Stripe**. Ved at angive betalingsoplysninger giver du LogicNodes tilladelse til at opkræve dit betalingsmiddel månedligt, herunder for overforbrug og ekstra pladser og organisationspladser. Opkrævninger refunderes ikke, medmindre loven kræver det.
 
-Hvis en betaling fejler, kører workspacet videre, mens Stripe forsøger igen, men intet kan tilføjes (personer, organisationer, pladser eller organisationspladser), og planen kan ikke ændres, før der er betalt. Hvis Stripe opgiver, ophører abonnementet, og workspacet overgår til Free-planen. Organisationer ud over det, Free-planen rummer, går **i dvale**: alt i dem bevares, men intet kører, indtil en workspace-admin slår dem til igen inden for planen. Skyldige beløb skal fortsat betales. Vedvarende manglende betaling kan desuden føre til suspension eller opsigelse (§11.1).
+Hvis en betaling fejler, kører workspacet videre, mens Stripe forsøger igen, men intet kan tilføjes (personer, organisationer, pladser eller organisationspladser), og planen kan ikke ændres, før der er betalt. Hvis Stripe opgiver, ophører abonnementet, og workspacet overgår til Free-planen. Organisationer ud over det, Free-planen rummer, **arkiveres**: alt i dem bevares, men ingen kan åbne dem, og intet kører i dem, indtil en workspace-admin genaktiverer dem, hvilket kræver en plan med plads til dem. Skyldige beløb skal fortsat betales. Vedvarende manglende betaling kan desuden føre til suspension eller opsigelse (§11.1).
 
 ### 4.3 Prisændringer
 
@@ -290,6 +290,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 |---|---|
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
 | 2026-12-09 | §6.3 og §8.3: tjenester uden for EU er nu tre kontakter i workspacet. |
+| 2026-12-12 | §4.1 og §4.2: en klientorganisation betales for hver måned, den er slået til; planlagte klientorganisationer; organisationer i dvale er nu arkiverede. |
 
 ---
 
