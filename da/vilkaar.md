@@ -3,7 +3,7 @@ layout: legal
 title: Vilkår & Betingelser
 lang: da
 lang_equivalent: /en/terms
-last_updated: 2026-12-12
+last_updated: 2026-12-22
 ---
 
 # Vilkår & Betingelser
@@ -204,7 +204,7 @@ Visse forbindelser lader Logi AI handle som Kunden hos en ekstern tjeneste: en g
 
 ### 9.3 Bank Connect {#bank-connect}
 
-Bank Connect lader Logi læse organisationens bankkonti og sende betalinger fra dem (kontooverførsler og FI-betalinger i danske kroner) via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Den læser daglige kontoudtog, kontorapporter i løbet af dagen og, hvor banken tilbyder dem, debet- og kreditadviseringer. Adgang gives efter anmodning i Logi AI, efter LogicNodes' skøn. Den er kun til erhvervskonti: en organisation må kun forbinde konti, som dens egen virksomhed har, eller som et andet selskab i dens koncern har (f.eks. i en cash pool), med kontohaverens tilladelse, aldrig en forbrugers private konto.
+Bank Connect lader Logi læse organisationens bankkonti og sende betalinger fra dem (kontooverførsler og FI-betalinger i danske kroner) via Bank Connect, de danske bankers fælles kanal for virksomheders systemer. Den læser daglige kontoudtog, kontorapporter i løbet af dagen og, hvor banken tilbyder dem, debet- og kreditadviseringer. Enhver organisation kan tilføje den i Logi AI. Den er kun til erhvervskonti: en organisation må kun forbinde konti, som dens egen virksomhed har, eller som et andet selskab i dens koncern har (f.eks. i en cash pool), med kontohaverens tilladelse, aldrig en forbrugers private konto.
 
 - **Kundens bankaftale og certifikat.** Kontoudtog hentes og betalinger sendes under Kundens aftale med sin bank til dette formål, som Kunden selv indgår og er ansvarlig for. Banken er ikke LogicNodes' underdatabehandler; den behandler Kundens kontooplysninger som selvstændig dataansvarlig. Personer, der kan redigere organisationen, forbinder integrationen med bankens aktiveringskode; Logi AI danner derefter en signeringsnøgle, som banken udsteder et certifikat til Kunden for. LogicNodes opbevarer nøglen krypteret, viser den aldrig og bruger den kun til at signere Kundens egne betalinger og forespørgsler til banken. Certifikatet fornyes automatisk med en ny nøgle, før det udløber; banken tilbagekalder derefter det gamle.
 - **Kontoudtog.** Logi AI henter bankens beskeder ved aktiveringen, derefter cirka hver sjette time (hver time, mens forbindelsen melder en fejl) og på forespørgsel, og gemmer dem i organisationen, hvor alle med adgang til den kan læse dem. Posteringer, som Logi slår op, indgår i samtalen og behandles af dens AI-model. At afbryde Bank Connect sletter ikke kontoudtogene ([Dataopbevaring](/da/data-retention/#periods)).
@@ -291,6 +291,7 @@ E-mail: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 | 2026-12-07 | Fuld omskrivning; omstruktureret. |
 | 2026-12-09 | §6.3 og §8.3: tjenester uden for EU er nu tre kontakter i workspacet. |
 | 2026-12-12 | §4.1 og §4.2: en klientorganisation betales for hver måned, den er slået til; planlagte klientorganisationer; organisationer i dvale er nu arkiverede. |
+| 2026-12-22 | §9.3: Bank Connect er åben for alle organisationer; adgang gives ikke længere efter anmodning. |
 
 ---
 

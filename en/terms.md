@@ -3,7 +3,7 @@ layout: legal
 title: Terms & Conditions
 lang: en
 lang_equivalent: /da/vilkaar
-last_updated: 2026-12-12
+last_updated: 2026-12-22
 ---
 
 # Terms & Conditions
@@ -204,7 +204,7 @@ Some connections let Logi AI act as the Customer at an outside service: a stored
 
 ### 9.3 Bank Connect {#bank-connect}
 
-Bank Connect lets Logi read the organization's bank accounts and send payments from them (account transfers and FI payments in Danish kroner) through Bank Connect, the Danish banks' shared channel for business systems. It reads daily statements, intraday account reports and, where the bank offers them, debit and credit notifications. Access is given on request in Logi AI, at LogicNodes' discretion. It is for business accounts only: an organization may connect only accounts held by its own business or, with the account holder's authorisation, by another company in its group (for example in a cash pool), never a consumer's personal account.
+Bank Connect lets Logi read the organization's bank accounts and send payments from them (account transfers and FI payments in Danish kroner) through Bank Connect, the Danish banks' shared channel for business systems. It reads daily statements, intraday account reports and, where the bank offers them, debit and credit notifications. Any organization can add it in Logi AI. It is for business accounts only: an organization may connect only accounts held by its own business or, with the account holder's authorisation, by another company in its group (for example in a cash pool), never a consumer's personal account.
 
 - **Your bank agreement and certificate.** Statements are fetched and payments sent under the Customer's agreement with its bank for this purpose, which the Customer obtains and is responsible for. The bank is not LogicNodes' sub-processor; it holds the Customer's account data as its own controller. People who can edit the organization connect the integration with the bank's activation code; Logi AI then creates a signing key, for which the bank issues the Customer a certificate. LogicNodes keeps the key encrypted, never shows it, and uses it only to sign the Customer's own payments and requests to its bank. The certificate is renewed automatically with a new key before it expires; the bank then revokes the old one.
 - **Statements.** Logi AI fetches the bank's messages at activation, then about every six hours (hourly while the connection reports a problem) and when asked, and stores them in the organization, where everyone with access to it can read them. Transactions Logi looks up enter the conversation and are processed by its AI model. Disconnecting does not delete statements ([Data Retention](/en/data-retention/#periods)).
@@ -291,6 +291,7 @@ Email: [legal@logicnodes.ai](mailto:legal@logicnodes.ai)
 | 2026-12-07 | Full rewrite; restructured. |
 | 2026-12-09 | §6.3 and §8.3: services outside the EU are now three workspace switches. |
 | 2026-12-12 | §4.1 and §4.2: a client organization is paid for each month it is on; scheduled client organizations; dormant organizations are now archived. |
+| 2026-12-22 | §9.3: Bank Connect is open to every organization; access is no longer given on request. |
 
 ---
 
