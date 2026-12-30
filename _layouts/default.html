@@ -69,7 +69,7 @@
                     <a href="https://logiai.dk"><img src="{{ '/assets/brand/logi-ai-logo-white.svg' | relative_url }}" alt="Logi AI" class="footer-logo" width="120" height="32"></a>
                 </div>
                 <div class="footer-col footer-col--center">
-                    <p class="footer-copy">Copyright &copy; {{ 'now' | date: "%Y" }} &ndash; Logi. Alle rettigheder reserveret</p>
+                    <p class="footer-copy">Copyright &copy; <span id="footer-year">{{ 'now' | date: "%Y" }}</span> &ndash; Logi. Alle rettigheder reserveret</p>
                 </div>
                 <div class="footer-col footer-col--right">
                     <a href="mailto:legal@logicnodes.ai" class="footer-contact">legal@logicnodes.ai</a>
@@ -77,5 +77,6 @@
             </div>
         </div>
     </footer>
+    <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
