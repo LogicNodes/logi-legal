@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privatlivspolitik
-last_updated: 2026-12-09
+last_updated: 2027-01-02
 lang: da
 lang_equivalent: /en/privacy-policy/
 ---
@@ -40,6 +40,17 @@ Vi er etableret i Danmark og underlagt GDPR; vores ledende tilsynsmyndighed er D
 Logi AI sætter kun førstepartscookies: Supabase-login-cookies (`sb-*`) og nogle få af sine egne (sprog, tema, tidszone, seneste organisationer og samtykke fra en Microsoft-administrator). Hver enkelt, og hvad appen gemmer i din browsers lager, står i vores [cookiepolitik](/da/cookie-notice/).
 
 Vi indsamler ikke data til annoncering eller sporing, analyser til marketing, tredjepartscookies eller pixels, enhedsfingeraftryk eller præcis placering. Din browsers tidszone gemmes kun i en cookie på din enhed; vi gemmer dog IP-adresser i vores logge.
+
+### 2.3 Chrome-udvidelsen {#chrome-extension}
+
+Logi AI til Chrome lader Logi AI arbejde på hjemmesider for dine organisationer, i sit eget vindue i din Chrome. Den er valgfri og virker kun, mens du er logget ind i den.
+
+- **Hvad den læser** - adressen, teksten og billeder af de sider, der er åbne i Logis eget vindue, og de svar, hjemmesiderne giver, når Logi AI er bedt om at arbejde der. Felter med adgangskoder og koder er dækket til på billederne. Dine egne faner læses aldrig.
+- **Login til hjemmesider** - et brugernavn, en adgangskode og en kode, du har gemt i Logi AI, sendes krypteret til din Chrome og skrives kun på hjemmesidens egne login-sider. De gemmes aldrig i Chrome. For e-conomic læser udvidelsen også den sessionsnøgle, som e-conomics egen side bruger, og sender den kun til Logi AI til den forespørgsel, den er bedt om.
+- **Hvad der bliver i din Chrome** - din Logi AI-session, hvilken fane der er Logis, og en nøgle, der hører til netop den installation. Når du logger ud, fjernes sessionen og nøglen.
+- **Hvor det sendes hen** - til Logi AI, som Kundens indhold ([afsnit 6](#customer-data)). Vi sælger det ikke og bruger det ikke til reklame eller kreditvurdering.
+
+Brugen af de oplysninger, udvidelsen modtager, følger [Chrome Web Stores politik for brugerdata](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), herunder kravene om begrænset brug (Limited Use).
 
 ## 3. Formål og retsgrundlag {#legal-bases}
 

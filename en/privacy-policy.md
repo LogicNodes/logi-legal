@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Privacy Policy
-last_updated: 2026-12-09
+last_updated: 2027-01-02
 lang: en
 lang_equivalent: /da/privatlivspolitik/
 ---
@@ -38,6 +38,17 @@ We are established in Denmark and subject to the GDPR; our lead supervisory auth
 Logi AI sets only first-party cookies: Supabase sign-in cookies (`sb-*`) and a few of its own (language, theme, time zone, recent organizations and Microsoft administrator consent). Each one, and what the app keeps in your browser's storage, is in our [Cookie Notice](/en/cookie-notice/).
 
 We collect no advertising or tracking data, no marketing analytics, no third-party cookies or pixels, no device fingerprints and no precise location. Your browser's time zone is kept only in a cookie on your device; we do keep IP addresses in our logs.
+
+### 2.3 The Chrome extension {#chrome-extension}
+
+Logi AI for Chrome lets Logi AI work on websites for your organizations, in a window of its own in your Chrome. It is optional, and works only while you are signed in to it.
+
+- **What it reads** - the address, text and pictures of the pages open in Logi's own window, and the answers those websites give, when Logi AI has been asked to work there. Password and code fields are painted over in the pictures. Your own tabs are never read.
+- **Website sign-ins** - a user name, password and code you have saved in Logi AI are sent encrypted to your Chrome and typed only on that website's own sign-in pages. They are never stored in Chrome. For e-conomic, the extension also reads the session token its own page uses, and sends it to Logi AI only for the request it was asked to make.
+- **What stays in your Chrome** - your Logi AI session, which tab is Logi's, and a key that belongs to that installation. Signing out removes the session and the key.
+- **Where it goes** - to Logi AI, as Customer content ([Section 6](#customer-data)). We do not sell it, and we do not use it for advertising or credit checks.
+
+The use of information the extension receives follows the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
 
 ## 3. Purposes and legal bases {#legal-bases}
 
